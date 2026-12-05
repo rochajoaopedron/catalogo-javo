@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-04T18:06:38.667808+00:00",
+  "atualizado_em": "2026-12-05T09:47:34.748570+00:00",
   "eventos": [
     {
       "id": "F005:roda-aberta-de-dança-circular-gota-sou-rio-somos",
@@ -339,7 +339,7 @@
       "id": "F003:26657",
       "nome": "Exposição “Memórias em Cena: Pérolas de Naum no Municipal”",
       "categoria": "Exposições",
-      "descricao": "A exposição revisita o trabalho de Naum Alves de Souza como figurinista e cenógrafo no Theatro Municipal. A mostra reúne desenhos de figurinos, fotografias, cartazes e programas de óperas e balés em que ele trabalhou. Uma das peças em destaque é a concha cenográfica usada na montagem de Os Pescadores de Pérolas de 2017.\n\nA visita dura cerca de 30 minutos e acontece no saguão do Theatro.",
+      "descricao": "Memórias em Cena é um programa expositivo de longa duração do Centro de Documentação e Memória (CDM) que coloca o patrimônio documental e artístico do Complexo Theatro Municipal de São Paulo em diálogo com sua programação contemporânea. A cada edição, uma obra, espetáculo, artista ou tema da temporada atual conduz o público por uma incursão no acervo da instituição, revelando continuidades, transformações e diferentes modos de fazer e viver a cena ao longo de sua história.\n\nNesta edição, o público é convidado a descobrir a contribuição de Naum Alves de Souza para a história do Theatro Municipal, dez anos após seu falecimento. A exposição reúne croquis de figurinos, fotografias, cartazes e programas de sala de óperas e balés que contaram com sua atuação como figurinista ou cenógrafo, revelando diferentes aspectos de sua criação artística. Entre os destaques, está uma concha cenográfica da montagem de Pescadores de Pérolas apresentada no Theatro em 2017. Por meio dessas peças, a mostra resgata a memória de um artista cuja obra também ajudou a dar forma ao universo visual das produções do Municipal.\n\nA exposição vai até 23 de janeiro de 2027.",
       "data_inicio": "2026-10-24",
       "data_encerramento": "2027-01-23",
       "local": "Theatro Municipal",
@@ -698,14 +698,6 @@
       "fonte": "Theatro Municipal",
       "sessoes": [
         {
-          "inicio": "2026-12-04T20:00:00-03:00",
-          "fim": null,
-          "local": "Theatro Municipal",
-          "gratuidade": false,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
-          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-        },
-        {
           "inicio": "2026-12-05T17:00:00-03:00",
           "fim": null,
           "local": "Theatro Municipal",
@@ -970,266 +962,6 @@
       ]
     },
     {
-      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
-      "nome": "Fiz um foguete imaginando que você vinha",
-      "categoria": "Cinema",
-      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
-      "data_inicio": "2026-12-04",
-      "data_encerramento": "2026-12-17",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-04T20:10:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-06T16:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-08T15:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-09T17:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-12T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-15T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-17T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/o-ser-querido:o ser querido",
-      "nome": "O ser querido",
-      "categoria": "Cinema",
-      "descricao": "O aclamado cineasta Esteban Martínez, interpretado por Javier Bardem, é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.\n\nO longa fez parte da programação do Festival de Cannes deste ano.",
-      "data_inicio": "2026-12-04",
-      "data_encerramento": "2026-12-29",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/O-ser-querido_DSC5046_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-04T16:10:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-08T17:20:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-10T14:10:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-11T19:20:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-22T14:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-23T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-29T17:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/os-demonios:os demônios",
-      "nome": "Os demônios",
-      "categoria": "Cinema",
-      "descricao": "Na França do século XVII, o padre Urbain Grandier entra em conflito com autoridades políticas e religiosas. Acusado de bruxaria em meio a uma crise num convento, torna-se alvo de manipulação, perseguição e violência.\n\nCondenado pelo Vaticano desde o lançamento, o filme teve as exibições no Festival de Veneza, onde Russell recebeu o prêmio de Melhor Diretor, restritas à imprensa. Depois disso, circulou em cópias mutiladas por cortes e censura. A nova restauração em 4K, na versão do diretor, estreou em 2026 no Festival de Cannes.\n\n“Na época em que fiz Os demônios , eu era um católico devoto e seguro da minha fé. Sabia que não estava fazendo um filme pornográfico. Longe disso”, declara Russell em um suplemento de 1995 sobre censura cinematográfica da revista Sight and Soun d. “Na verdade, o filme tinha a bênção dos jesuítas. Até hoje ele é ensinado na Universidade Loyola, em Chicago, como um bom filme católico. Pessoalmente, embora eu não seja um animal político, sempre vi Os demônios como o meu único filme político. Para mim, era sobre lavagem cerebral, sobre o Estado assumindo o controle. O filme se baseia inteiramente na peça The Devils , de John Whiting, e nos escritos de Aldous Huxley. Huxley não era, de forma alguma, um sensacionalista: era um historiador de certo renome.”\n\n“Quando o filme foi lançado na Grã-Bretanha, houve quem o achasse ‘repugnante’. Minha resposta era que eu sabia que aquele acontecimento era repugnante desde o início. Eu apenas o filmei. Estilizei, evidentemente, porque não acredito em filmar cidades antigas como um amontoado de pedras velhas cobertas de musgo. Para as pessoas que viviam em Loudun naquela época, a cidade não era antiga, era uma cidade moderna. Sei que a estilização desconcertou algumas pessoas, embora muitas das coisas realmente estranhas a que se opuseram, como o batom verde, fossem totalmente fiéis aos fatos. Na verdade, tivemos de colocar um aviso no início do filme, daqueles letreiros rolantes, antiquados e terríveis de A ilha do tesouro , que dizia: ‘Os acontecimentos que você está prestes a ver realmente aconteceram…’”\n\nDepoimento do diretor Ken Russell (na íntegra, em inglês) ►\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
-      "data_inicio": "2026-12-04",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/os-demonios/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/The-devils_1920x1080_-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-04T22:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-06T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-08T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-11T22:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T22:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-27T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F001:2029",
-      "nome": "Recital de Encerramento de Semestre",
-      "categoria": null,
-      "descricao": "Alunos da Academia de Música da Osesp encerram o semestre em um programa que passeia por Villa-Lobos, Mendelssohn, Beethoven, Debussy, Rossini, Schumann e Claude Bolling, entre vozes, clarinete, trompa, cordas e formações de câmara que vão do quinteto de cordas ao trio de jazz.",
-      "data_inicio": "2026-12-04",
-      "data_encerramento": null,
-      "local": "Sala São Paulo",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2029?date=2026-12-04T22:30:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/62306",
-      "url_imagem": "https://docs.osesp.net.br/2026_03_02_academia_classes_fotos_pedro_castro_4_2_6ddc164664.jpg",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-04T19:30:00-03:00",
-          "fim": "2026-12-04T20:51:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": true,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2029?date=2026-12-04T22:30:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/62306"
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:714cb99905d56a28970f",
       "nome": "Rincon Sapiência",
       "categoria": "Shows e espetáculos",
@@ -1267,83 +999,6 @@
       ]
     },
     {
-      "id": "F013:/filme/uma-em-mil:uma em mil",
-      "nome": "Uma em mil",
-      "categoria": "Cinema",
-      "descricao": "\"Somos dois irmãos, Jonatas, com 36 anos, e Tiago, que tem 27 anos e tem síndrome de Down. Estamos fazendo este filme para tentar entender quais são as diferenças que a deficiência intelectual faz emergir desde o ambiente familiar até a busca pela independência.\"\n\nCom farto material de arquivo e uma atenção para o cotidiano e a intimidade dos personagens, este é o primeiro longa brasileiro codirigido por uma pessoa com síndrome de Down. No Festival do Rio 2025, foi eleito o Melhor Longa da mostra Novos Rumos e, no Festival de Gramado, acumulou prêmios na Mostra Gaúcha.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
-      "data_inicio": "2026-12-04",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Uma-em-Mil_03_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-04T18:40:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-06T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-09T16:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-15T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-17T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-19T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:688f336aebfe6b9e6677",
       "nome": "Velha Guarda da Mangueira",
       "categoria": "Shows e espetáculos",
@@ -1368,43 +1023,6 @@
           "local": "Sesc Campo Limpo",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=16",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F006:visita:histórias latino-americanas",
-      "nome": "Visita mediada: Histórias latino-americanas",
-      "categoria": "Visita mediada",
-      "descricao": "O percurso propõe observar em grupo as obras de Histórias latino-americanas e discutir como elas narram diferentes experiências da América Latina. A equipe do MASP conduz a conversa e convida o público a compartilhar suas interpretações. O encontro acontece na entrada da exposição, mediante reserva.",
-      "data_inicio": "2026-12-04",
-      "data_encerramento": "2026-12-15",
-      "local": "MASP",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://masp.org.br/visite",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "MASP",
-      "sessoes": [
-        {
-          "inicio": "2026-12-04T19:00:00-03:00",
-          "fim": null,
-          "local": "MASP",
-          "gratuidade": true,
-          "url_oficial": "https://masp.org.br/visite",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-15T16:00:00-03:00",
-          "fim": null,
-          "local": "MASP",
-          "gratuidade": true,
-          "url_oficial": "https://masp.org.br/visite",
           "url_inscricao": null
         }
       ]
@@ -2144,6 +1762,35 @@
       ]
     },
     {
+      "id": "F010:/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
+      "nome": "CANCELADO | “Menu Cultural” de dezembro discute gastronomia periférica",
+      "categoria": null,
+      "descricao": "Feira gratuita acontece no dia 6 de dezembro, celebrando o alimento como linguagem, memória e cultura",
+      "data_inicio": "2026-12-06",
+      "data_encerramento": "2026-12-06",
+      "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
+      "url_inscricao": null,
+      "url_imagem": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/2154/file/optimized-0c34181f6478a4940afd48d2ad47ebb3.png",
+      "modalidade": "presencial",
+      "fonte": "Itaú Cultural",
+      "sessoes": [
+        {
+          "inicio": "2026-12-06T11:00:00-03:00",
+          "fim": "2026-12-06T17:00:00-03:00",
+          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F013:/mostra/abbas-kiarostami-em-retrospectiva:eu também consigo + cópia fiel",
       "nome": "Eu também consigo + Cópia fiel",
       "categoria": "Cinema",
@@ -2181,6 +1828,75 @@
       ]
     },
     {
+      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
+      "nome": "Fiz um foguete imaginando que você vinha",
+      "categoria": "Cinema",
+      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
+      "data_inicio": "2026-12-06",
+      "data_encerramento": "2026-12-17",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-06T16:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-08T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-09T17:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-12T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-15T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-17T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F001:1777",
       "nome": "Orquestra Jovem do Estado: Prêmio Ernani de Almeida Machado",
       "categoria": null,
@@ -2206,6 +1922,75 @@
           "gratuidade": false,
           "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1777?date=2026-12-06T19:00:00.000Z",
           "url_inscricao": "https://orquestrajovemdoestado.byinti.com/#/event/orquestra-jovem-do-estado-premio-ernani-de-almeida-machado"
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/os-demonios:os demônios",
+      "nome": "Os demônios",
+      "categoria": "Cinema",
+      "descricao": "Na França do século XVII, o padre Urbain Grandier entra em conflito com autoridades políticas e religiosas. Acusado de bruxaria em meio a uma crise num convento, torna-se alvo de manipulação, perseguição e violência.\n\nCondenado pelo Vaticano desde o lançamento, o filme teve as exibições no Festival de Veneza, onde Russell recebeu o prêmio de Melhor Diretor, restritas à imprensa. Depois disso, circulou em cópias mutiladas por cortes e censura. A nova restauração em 4K, na versão do diretor, estreou em 2026 no Festival de Cannes.\n\n“Na época em que fiz Os demônios , eu era um católico devoto e seguro da minha fé. Sabia que não estava fazendo um filme pornográfico. Longe disso”, declara Russell em um suplemento de 1995 sobre censura cinematográfica da revista Sight and Soun d. “Na verdade, o filme tinha a bênção dos jesuítas. Até hoje ele é ensinado na Universidade Loyola, em Chicago, como um bom filme católico. Pessoalmente, embora eu não seja um animal político, sempre vi Os demônios como o meu único filme político. Para mim, era sobre lavagem cerebral, sobre o Estado assumindo o controle. O filme se baseia inteiramente na peça The Devils , de John Whiting, e nos escritos de Aldous Huxley. Huxley não era, de forma alguma, um sensacionalista: era um historiador de certo renome.”\n\n“Quando o filme foi lançado na Grã-Bretanha, houve quem o achasse ‘repugnante’. Minha resposta era que eu sabia que aquele acontecimento era repugnante desde o início. Eu apenas o filmei. Estilizei, evidentemente, porque não acredito em filmar cidades antigas como um amontoado de pedras velhas cobertas de musgo. Para as pessoas que viviam em Loudun naquela época, a cidade não era antiga, era uma cidade moderna. Sei que a estilização desconcertou algumas pessoas, embora muitas das coisas realmente estranhas a que se opuseram, como o batom verde, fossem totalmente fiéis aos fatos. Na verdade, tivemos de colocar um aviso no início do filme, daqueles letreiros rolantes, antiquados e terríveis de A ilha do tesouro , que dizia: ‘Os acontecimentos que você está prestes a ver realmente aconteceram…’”\n\nDepoimento do diretor Ken Russell (na íntegra, em inglês) ►\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
+      "data_inicio": "2026-12-06",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/os-demonios/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/The-devils_1920x1080_-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-06T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-08T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-11T22:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-18T22:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-27T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-30T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
         }
       ]
     },
@@ -2350,6 +2135,75 @@
       ]
     },
     {
+      "id": "F013:/filme/uma-em-mil:uma em mil",
+      "nome": "Uma em mil",
+      "categoria": "Cinema",
+      "descricao": "\"Somos dois irmãos, Jonatas, com 36 anos, e Tiago, que tem 27 anos e tem síndrome de Down. Estamos fazendo este filme para tentar entender quais são as diferenças que a deficiência intelectual faz emergir desde o ambiente familiar até a busca pela independência.\"\n\nCom farto material de arquivo e uma atenção para o cotidiano e a intimidade dos personagens, este é o primeiro longa brasileiro codirigido por uma pessoa com síndrome de Down. No Festival do Rio 2025, foi eleito o Melhor Longa da mostra Novos Rumos e, no Festival de Gramado, acumulou prêmios na Mostra Gaúcha.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
+      "data_inicio": "2026-12-06",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Uma-em-Mil_03_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-06T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-09T16:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-15T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-17T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-19T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-30T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F004:emcartaz:9e049b498639a537b657",
       "nome": "Vinil na Chapa - Samba, Corpo e Movimento",
       "categoria": "Shows e espetáculos",
@@ -2374,35 +2228,6 @@
           "local": "Sesc Consolação",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=17",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
-      "nome": "“Menu Cultural” de dezembro discute gastronomia periférica",
-      "categoria": null,
-      "descricao": "Feira gratuita acontece no dia 6 de dezembro, celebrando o alimento como linguagem, memória e cultura",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": "2026-12-06",
-      "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
-      "url_inscricao": null,
-      "url_imagem": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/2154/file/optimized-0c34181f6478a4940afd48d2ad47ebb3.png",
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T11:00:00-03:00",
-          "fim": "2026-12-06T17:00:00-03:00",
-          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
           "url_inscricao": null
         }
       ]
@@ -2461,6 +2286,75 @@
           "local": "IMS Paulista",
           "gratuidade": true,
           "url_oficial": "https://ims.com.br/eventos/em-torno-do-lustre-clarice-lispector-2026/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/o-ser-querido:o ser querido",
+      "nome": "O ser querido",
+      "categoria": "Cinema",
+      "descricao": "O aclamado cineasta Esteban Martínez, interpretado por Javier Bardem, é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.\n\nO longa fez parte da programação do Festival de Cannes deste ano.",
+      "data_inicio": "2026-12-08",
+      "data_encerramento": "2026-12-29",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/O-ser-querido_DSC5046_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-08T17:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-10T14:10:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-11T19:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-22T14:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-23T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-29T17:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
           "url_inscricao": null
         }
       ]
@@ -4283,6 +4177,35 @@
           "local": "Sesc 24 de Maio",
           "gratuidade": null,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=15",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F006:visita:histórias latino-americanas",
+      "nome": "Visita mediada: Histórias latino-americanas",
+      "categoria": "Visita mediada",
+      "descricao": "O percurso propõe observar em grupo as obras de Histórias latino-americanas e discutir como elas narram diferentes experiências da América Latina. A equipe do MASP conduz a conversa e convida o público a compartilhar suas interpretações. O encontro acontece na entrada da exposição, mediante reserva.",
+      "data_inicio": "2026-12-15",
+      "data_encerramento": "2026-12-15",
+      "local": "MASP",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": true,
+      "preco_minimo": 0,
+      "preco_maximo": 0,
+      "url_oficial": "https://masp.org.br/visite",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "MASP",
+      "sessoes": [
+        {
+          "inicio": "2026-12-15T16:00:00-03:00",
+          "fim": null,
+          "local": "MASP",
+          "gratuidade": true,
+          "url_oficial": "https://masp.org.br/visite",
           "url_inscricao": null
         }
       ]
@@ -7942,5 +7865,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-04T23:42:56.407+00:00"
+  "publicado_em": "2026-12-05T09:49:55.423+00:00"
 }
