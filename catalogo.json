@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-05T10:01:52.149074+00:00",
+  "atualizado_em": "2026-12-06T10:02:15.658246+00:00",
   "eventos": [
     {
       "id": "F005:roda-aberta-de-dança-circular-gota-sou-rio-somos",
@@ -331,6 +331,26 @@
       "url_oficial": "https://pinacoteca.org.br/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-charlotte-moorman-vivian-caccuri/",
       "url_inscricao": null,
       "url_imagem": "https://pinacoteca.org.br/wp-content/uploads/2025/12/thumb_njp_out26.jpg",
+      "modalidade": "presencial",
+      "fonte": "Pinacoteca",
+      "sessoes": []
+    },
+    {
+      "id": "F007:/programacao/atividades/musica/ensaios-abertos-bloco-afro-ilu-oba-de-min-carnaval-2027",
+      "nome": "Ensaios abertos: Bloco Afro Ilú Obá De Min – Carnaval 2027",
+      "categoria": "Música",
+      "descricao": null,
+      "data_inicio": "2026-10-24",
+      "data_encerramento": "2027-01-17",
+      "local": "Edifício Pina Contemporânea",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://pinacoteca.org.br/programacao/atividades/musica/ensaios-abertos-bloco-afro-ilu-oba-de-min-carnaval-2027/",
+      "url_inscricao": null,
+      "url_imagem": "https://pinacoteca.org.br/wp-content/uploads/2026/09/LF_Pina_Aniversario-de-Sao-PauloEnsaios-abertos-Bloco-Afro-Ilu-Oba-de-Min-62-520x400.jpg",
       "modalidade": "presencial",
       "fonte": "Pinacoteca",
       "sessoes": []
@@ -698,14 +718,6 @@
       "fonte": "Theatro Municipal",
       "sessoes": [
         {
-          "inicio": "2026-12-05T17:00:00-03:00",
-          "fim": null,
-          "local": "Theatro Municipal",
-          "gratuidade": false,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
-          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-        },
-        {
           "inicio": "2026-12-06T17:00:00-03:00",
           "fim": null,
           "local": "Theatro Municipal",
@@ -1028,35 +1040,6 @@
       ]
     },
     {
-      "id": "F013:/eventos/blecaute-ao-vivo-no-cinema-do-ims-paulista:blecaute podcast ao vivo no cinema do ims",
-      "nome": "Blecaute Podcast ao vivo no Cinema do IMS",
-      "categoria": "Cinema",
-      "descricao": "Episódio ao vivo do podcast com Heitor Augusto e Grace Passô. Apresentação de André Félix e Gabriel Martins.",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": "2026-12-05",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/eventos/blecaute-ao-vivo-no-cinema-do-ims-paulista/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/blecaute-podcast_profile_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T16:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/eventos/blecaute-ao-vivo-no-cinema-do-ims-paulista/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:f0d7d9aa5f8ce43a2b4f",
       "nome": "Butterfly: Saindo do Casulo",
       "categoria": "Shows e espetáculos",
@@ -1152,64 +1135,6 @@
       ]
     },
     {
-      "id": "F001:1934",
-      "nome": "Cia. Ballet Paraisópolis do clássico ao neoclássico",
-      "categoria": null,
-      "descricao": "Um programa que percorre diferentes linguagens da dança, do balé clássico ao neoclássico, com as obras Raymonda , Grand Pas de Deux de Don Quixote e Quando Sou Muitos . No mesmo dia, a exposição fotográfica Ballet Paraisópolis – Voar é possível amplia o olhar sobre a companhia e sobre a dança.",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": null,
-      "local": "Estação Motiva Cultural",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1934?date=2026-12-05T23:30:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56371?hl=pt-PT",
-      "url_imagem": "https://docs.osesp.net.br/09_Quando_Sou_Muitos_Foto_Lygia_Contin_7367a1c9ca.jpg",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T20:30:00-03:00",
-          "fim": "2026-12-05T21:25:00-03:00",
-          "local": "Estação Motiva Cultural",
-          "gratuidade": true,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1934?date=2026-12-05T23:30:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56371?hl=pt-PT"
-        }
-      ]
-    },
-    {
-      "id": "F013:/eventos/desenhar-a-invisibilidade-ims-paulista:desenhar a invisibilidade",
-      "nome": "Desenhar a Invisibilidade",
-      "categoria": "Cursos & oficinas",
-      "descricao": "Oficina com Bruno Vital. Grátis, com lugares limitados.",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": "2026-12-05",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/eventos/desenhar-a-invisibilidade-ims-paulista/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/BIA032_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T15:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": true,
-          "url_oficial": "https://ims.com.br/eventos/desenhar-a-invisibilidade-ims-paulista/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:0a0df61384c42339a957",
       "nome": "Dorsal Atlântica",
       "categoria": "Shows e espetáculos",
@@ -1235,117 +1160,6 @@
           "gratuidade": null,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=16",
           "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:espaço de convivência",
-      "nome": "Espaço de convivência",
-      "categoria": null,
-      "descricao": "Espaço de convivência O Itaú Cultural conta com um espaço de convivência aberto todos os finais de semana, das 11h às 18h, no 9º andar do Itaú Cultural. Além do acolhimento, o espaço conta com exibição do Cine Curtinhas (coleção da Itau Cultural Play com curtas-metragens de animação brasileiros, produzidos por artistas de diferentes regiões do país, que apresentam às crianças histórias, personagens e universos cheios de imaginação) e com oficinas voltadas ao público infantil.",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": "2026-12-13",
-      "local": "Itaú Cultural — 9º andar",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T11:00:00-03:00",
-          "fim": "2026-12-05T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-06T11:00:00-03:00",
-          "fim": "2026-12-06T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-12T11:00:00-03:00",
-          "fim": "2026-12-12T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-13T11:00:00-03:00",
-          "fim": "2026-12-13T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F005:ii-feira-municipal-de-sementes-parelheiros-",
-      "nome": "II Feira Municipal de Sementes (Parelheiros)",
-      "categoria": "Exposição",
-      "descricao": "A Feira Municipal de Sementes de Parelheiros é um espaço de valorização da biodiversidade, da agricultura familiar e dos saberes tradicionais da região. A feira promove a troca, a exposição e a valorização de sementes crioulas e variedades de plantas, incentivando a conservação da diversidade genética, o cultivo de espécies locais e a preservação dos conhecimentos transmitidos entre gerações. Também fortalece a agricultura sustentável, a agroecologia e a conexão entre produtores rurais e a comunidade, contribuindo para a segurança alimentar e a conservação ambiental no território de Parelheiros.\n\nPromover a valorização e a conservação da biodiversidade por meio da troca e da disseminação de sementes, incentivando a agricultura familiar, a agroecologia e a preservação de variedades tradicionais. Fortalecer os conhecimentos sobre cultivo sustentável, segurança alimentar e preservação dos saberes tradicionais, estimulando a participação da comunidade e o desenvolvimento sustentável no território de Parelheiros.\n\nAmbientalista, graduado em ciências biológicas, meliponicultor, certificado pela USP em meliponicultura e ciência cidadã e pela EMBRAPA na criação de abelhas sem ferrão. Desde 2022, atua com educação ambiental na Secretaria do Verde e Meio Ambiente, na Divisão de Gestão de Parques Urbanos (DGPU) e atualmente está na UMAPAZ na Divisão de Projetos em Educação Ambiental, atuando como coordenador da Escola de Agroecologia de Parelheiros (EAP) (UMAPAZ) da SVMA/PMSP.",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": "2026-12-05",
-      "local": "EAP",
-      "endereco": "Estrada da Colonia Mário Reimberg Christe, 2500.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/ii-feira-municipal-de-sementes-parelheiros-",
-      "url_inscricao": "https://forms.gle/AACYpWcsQUMr8VnVA",
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/35820800/05_12_-_II_FEIRA_DE_SEMENTES_420x250.png/1b3cb8ba-be2d-0138-6e8e-9952cce3283b?version=1.0&t=1793703000962&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T09:00:00-03:00",
-          "fim": "2026-12-05T16:30:00-03:00",
-          "local": "EAP",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/ii-feira-municipal-de-sementes-parelheiros-",
-          "url_inscricao": "https://forms.gle/AACYpWcsQUMr8VnVA"
-        }
-      ]
-    },
-    {
-      "id": "F001:1791",
-      "nome": "Kell Smith e Daniel Jobim em Tributo a Tom Jobim",
-      "categoria": null,
-      "descricao": "Em 2026, a Sala São Paulo recebe a sétima edição dos Encontros Históricos, série que já reuniu grandes nomes da MPB em temporadas anteriores. Desta vez, Kell Smith e Daniel Jobim se apresentam ao lado da São Paulo Big Band.",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": null,
-      "local": "Sala São Paulo",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": false,
-      "preco_minimo": 50.0,
-      "preco_maximo": 380.0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1791?date=2026-12-06T00:00:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/52846?hl=pt-PT",
-      "url_imagem": "https://docs.osesp.net.br/EH_08_Kell_Smith_e_Daniel_Jobim_f38356b95d.png",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T21:00:00-03:00",
-          "fim": "2026-12-05T22:00:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1791?date=2026-12-06T00:00:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/52846?hl=pt-PT"
         }
       ]
     },
@@ -1461,80 +1275,6 @@
       ]
     },
     {
-      "id": "F013:/filme/nosso-segredo:nosso segredo",
-      "nome": "Nosso segredo",
-      "categoria": "Cinema",
-      "descricao": "Uma família tenta reconstruir sua rotina após uma perda recente. Enquanto cada um foge do luto à sua maneira, o filho caçula guarda um segredo capaz de fazê-los enfrentar a dor.\n\nNosso segredo é o primeiro longa-metragem da cineasta, atriz e dramaturga Grace Passô, diretora também do curta República (2020, produzido no contexto do programa IMS Convida) e do média Vaga Carne (2019, codirigido com Ricardo Alves Jr.). O filme teve sua estreia mundial na edição deste ano da Berlinale e conta com participações de Mateus Aleluia, Tássia Reis e trilha de Amaro Freitas.\n\n“ Nosso segredo é uma reescritura de uma das primeiras peças de teatro que eu escrevi, que se chamava Amores surdos ”, conta a diretora a Ian Capillé para o portal Krino IFILNOVA. “Eu achei que seria uma forma de trabalhar sobre um material que eu já tinha muito afeto e muitos desejos. Essa história é uma espécie de fonte para mim. Ela é plena de metáforas, de símbolos, que eu intuí que poderiam me dar material suficiente para criar uma boa história no cinema”.\n\n“Esse filme fala sobre muitas coisas. Normalmente, a gente pensa que as criações, que as elaborações artísticas, têm sempre um assunto. Eu acredito que algumas expressões, como, por exemplo, a poesia, ou a música, nos ensinam que nem tudo é sobre um assunto. Às vezes, a gente pega uma letra de música e fala que a letra é sobre isso – mas aquela música te bate num lugar onde ela acaba te falando sobre muitas outras coisas.\n\nE eu acredito mesmo que o Nosso segredo não é sobre uma coisa só, é sobre várias coisas. E uma dessas coisas tem a ver com essa família que está tentando passar por aquela famosa etapa do luto, onde eles não conseguem se expressar. É aquela etapa do luto onde todos estão fugindo, de alguma forma, de falar sobre isso. Porque não sabem como lidar com isso. Estão fugindo do indesviável, que é a morte, o luto. No início, eles falam muito pouco sobre isso. E aí cada um ali opera de uma forma essa não-expressão, esse não saber se expressar. A forma como cada um opera esse não saber se expressar, inclusive, tem muito a ver com questões culturais, e tem muito a ver com as vidas negras também. A forma como eles operam o afeto ali dentro. Um irmão que foge através do trabalho, trabalhando muito, que tenta de alguma forma ocupar o lugar do pai, consertando as coisas da casa, resolvendo os problemas. O outro que foge, que sai de casa, ninguém sabe para onde. A outra que separa do namorado e mergulha na sua música interna”.\n\nEm setembro de 2026, o Cinema do IMS exibiu também o filme Nosso segredo junto ao curta-metragem República , ambos da diretora Grace Passô.",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/08/Still-nosso-segredo_1200x675-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T19:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-13T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:oficina autômato com palito",
-      "nome": "Oficina Autômato com palito",
-      "categoria": null,
-      "descricao": "Oficina Autômato com palito Nesta oficina, o participante é convidado a criar um brinquedo autômato com palitos de sorvete. Desenvolvida a partir da exposição Oficina Molina – Palatnik, realizada no Sesc Paulista, tem como tema a ludicidade e construção de objetos, atividade simples foi desenvolvida e convida o participante a criar e desenvolver seu autômato.",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": "2026-12-05",
-      "local": "Itaú Cultural — 9º andar",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T16:00:00-03:00",
-          "fim": null,
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:1e59857698b75e01629c",
       "nome": "PRISMA: Eu Sou Assim",
       "categoria": "Shows e espetáculos",
@@ -1625,64 +1365,6 @@
           "local": "Sesc Casa Verde",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=24",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/vicentina-pede-desculpas:vicentina pede desculpas",
-      "nome": "Vicentina pede desculpas",
-      "categoria": "Cinema",
-      "descricao": "Numa manhã ensolarada em Belo Horizonte, um acidente de ônibus deixa dezenas de mortos. A tragédia domina os noticiários do país. Devastada, Vicentina, professora aposentada e mãe do motorista Wesley, decide procurar as famílias das vítimas para pedir desculpas.\n\nO filme estreou mundialmente na seção Plataforma do Festival de Toronto. No Festival do Rio deste ano, recebeu os prêmios de Melhor Direção de Ficção e Roteiro pelo júri oficial e Melhor Longa de Ficção pelo júri popular.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]\n\nEste filme integra a programação do Especial Novembro Negro 2026.",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": "2026-12-05",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/vicentina-pede-desculpas/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/10/Vicentina-pede-desculpas_DSC06300_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T21:40:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/vicentina-pede-desculpas/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F007:/programacao/atividades/visita-guiada/visita-mediada-em-libras-ismael-nery",
-      "nome": "Visita mediada em Libras: Ismael Nery",
-      "categoria": "Visita Guiada",
-      "descricao": "Visita mediada em Libras para público surdo e público ouvinte na exposição \"Ismael Nery: armadilha moderna\".",
-      "data_inicio": "2026-12-05",
-      "data_encerramento": "2026-12-05",
-      "local": "Edifício Pina Luz",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://pinacoteca.org.br/programacao/atividades/visita-guiada/visita-mediada-em-libras-ismael-nery/",
-      "url_inscricao": null,
-      "url_imagem": "https://pinacoteca.org.br/wp-content/uploads/2026/12/foto_visita_Libras_dez-520x400.jpg",
-      "modalidade": "presencial",
-      "fonte": "Pinacoteca",
-      "sessoes": [
-        {
-          "inicio": "2026-12-05T15:00:00-03:00",
-          "fim": null,
-          "local": "Edifício Pina Luz",
-          "gratuidade": null,
-          "url_oficial": "https://pinacoteca.org.br/programacao/atividades/visita-guiada/visita-mediada-em-libras-ismael-nery/",
           "url_inscricao": null
         }
       ]
@@ -1786,6 +1468,51 @@
           "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
           "gratuidade": null,
           "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:espaço de convivência",
+      "nome": "Espaço de convivência",
+      "categoria": null,
+      "descricao": "Espaço de convivência O Itaú Cultural conta com um espaço de convivência aberto todos os finais de semana, das 11h às 18h, no 9º andar do Itaú Cultural. Além do acolhimento, o espaço conta com exibição do Cine Curtinhas (coleção da Itau Cultural Play com curtas-metragens de animação brasileiros, produzidos por artistas de diferentes regiões do país, que apresentam às crianças histórias, personagens e universos cheios de imaginação) e com oficinas voltadas ao público infantil.",
+      "data_inicio": "2026-12-06",
+      "data_encerramento": "2026-12-13",
+      "local": "Itaú Cultural — 9º andar",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "Itaú Cultural",
+      "sessoes": [
+        {
+          "inicio": "2026-12-06T11:00:00-03:00",
+          "fim": "2026-12-06T18:00:00-03:00",
+          "local": "Itaú Cultural — 9º andar",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-12T11:00:00-03:00",
+          "fim": "2026-12-12T18:00:00-03:00",
+          "local": "Itaú Cultural — 9º andar",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-13T11:00:00-03:00",
+          "fim": "2026-12-13T18:00:00-03:00",
+          "local": "Itaú Cultural — 9º andar",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
           "url_inscricao": null
         }
       ]
@@ -3923,6 +3650,43 @@
       ]
     },
     {
+      "id": "F013:/filme/nosso-segredo:nosso segredo",
+      "nome": "Nosso segredo",
+      "categoria": "Cinema",
+      "descricao": "Uma família tenta reconstruir sua rotina após uma perda recente. Enquanto cada um foge do luto à sua maneira, o filho caçula guarda um segredo capaz de fazê-los enfrentar a dor.\n\nNosso segredo é o primeiro longa-metragem da cineasta, atriz e dramaturga Grace Passô, diretora também do curta República (2020, produzido no contexto do programa IMS Convida) e do média Vaga Carne (2019, codirigido com Ricardo Alves Jr.). O filme teve sua estreia mundial na edição deste ano da Berlinale e conta com participações de Mateus Aleluia, Tássia Reis e trilha de Amaro Freitas.\n\n“ Nosso segredo é uma reescritura de uma das primeiras peças de teatro que eu escrevi, que se chamava Amores surdos ”, conta a diretora a Ian Capillé para o portal Krino IFILNOVA. “Eu achei que seria uma forma de trabalhar sobre um material que eu já tinha muito afeto e muitos desejos. Essa história é uma espécie de fonte para mim. Ela é plena de metáforas, de símbolos, que eu intuí que poderiam me dar material suficiente para criar uma boa história no cinema”.\n\n“Esse filme fala sobre muitas coisas. Normalmente, a gente pensa que as criações, que as elaborações artísticas, têm sempre um assunto. Eu acredito que algumas expressões, como, por exemplo, a poesia, ou a música, nos ensinam que nem tudo é sobre um assunto. Às vezes, a gente pega uma letra de música e fala que a letra é sobre isso – mas aquela música te bate num lugar onde ela acaba te falando sobre muitas outras coisas.\n\nE eu acredito mesmo que o Nosso segredo não é sobre uma coisa só, é sobre várias coisas. E uma dessas coisas tem a ver com essa família que está tentando passar por aquela famosa etapa do luto, onde eles não conseguem se expressar. É aquela etapa do luto onde todos estão fugindo, de alguma forma, de falar sobre isso. Porque não sabem como lidar com isso. Estão fugindo do indesviável, que é a morte, o luto. No início, eles falam muito pouco sobre isso. E aí cada um ali opera de uma forma essa não-expressão, esse não saber se expressar. A forma como cada um opera esse não saber se expressar, inclusive, tem muito a ver com questões culturais, e tem muito a ver com as vidas negras também. A forma como eles operam o afeto ali dentro. Um irmão que foge através do trabalho, trabalhando muito, que tenta de alguma forma ocupar o lugar do pai, consertando as coisas da casa, resolvendo os problemas. O outro que foge, que sai de casa, ninguém sabe para onde. A outra que separa do namorado e mergulha na sua música interna”.\n\nEm setembro de 2026, o Cinema do IMS exibiu também o filme Nosso segredo junto ao curta-metragem República , ambos da diretora Grace Passô.",
+      "data_inicio": "2026-12-13",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/08/Still-nosso-segredo_1200x675-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-13T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-30T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F009:parceiro:f9e4ee5f-9c7a-486f-954d-b592b01396b7:o kamishibai vai começar!",
       "nome": "O Kamishibai vai começar!",
       "categoria": "Literatura",
@@ -4688,6 +4452,43 @@
           "local": "Sesc Pinheiros",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=18",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F003:27796",
+      "nome": "Balé da Cidade no CCSP – Laboratório de Criação",
+      "categoria": "Dança",
+      "descricao": "Uma companhia de dança é um ambiente em que tradição e inovação coabitam de maneira dinâmica. Ao longo da história do Balé da Cidade, muitos artistas do elenco tornaram-se coreógrafos e coreógrafas no cenário da dança. O contato com um repertório variado e dinâmico ao longo da carreira parece funcionar como catalisador para o desenvolvimento dos talentos coreográficos que a companhia tende a abrigar.\n\nO LaB.C — Laboratório de Criação do Balé da Cidade de São Paulo é uma iniciativa que honra esse legado e, simultaneamente, projeta um futuro. É um espaço de experimentação e criação em que o elenco atual da companhia investiga e aprofunda seus modos de criação artística e compartilham os resultados com o público.",
+      "data_inicio": "2026-12-19",
+      "data_encerramento": "2026-12-19",
+      "local": "Outros",
+      "endereco": null,
+      "cidade": null,
+      "gratuidade": true,
+      "preco_minimo": 0,
+      "preco_maximo": 0,
+      "url_oficial": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-lab-c/",
+      "url_inscricao": null,
+      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/11/img_5322-scaled.jpg",
+      "modalidade": null,
+      "fonte": "Theatro Municipal",
+      "sessoes": [
+        {
+          "inicio": "2026-12-19T19:30:00-03:00",
+          "fim": null,
+          "local": "Outros",
+          "gratuidade": true,
+          "url_oficial": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-lab-c/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-20T19:30:00-03:00",
+          "fim": null,
+          "local": "Outros",
+          "gratuidade": true,
+          "url_oficial": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-lab-c/",
           "url_inscricao": null
         }
       ]
@@ -7865,5 +7666,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-05T10:03:49.051+00:00"
+  "publicado_em": "2026-12-06T10:04:21.728+00:00"
 }
