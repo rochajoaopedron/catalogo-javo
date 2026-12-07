@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-06T10:02:15.658246+00:00",
+  "atualizado_em": "2026-12-07T10:03:35.442183+00:00",
   "eventos": [
     {
       "id": "F005:roda-aberta-de-dança-circular-gota-sou-rio-somos",
@@ -699,35 +699,6 @@
       "sessoes": []
     },
     {
-      "id": "F003:24586",
-      "nome": "Ópera Os Pescadores de Pérolas, de Georges Bizet",
-      "categoria": "Ópera",
-      "descricao": "A ópera Os Pescadores de Pérolas, de Georges Bizet, retorna ao palco do Theatro Municipal em uma montagem que reúne lirismo, drama e uma das partituras mais marcantes do compositor francês. Com libreto de Michael Carré e Eugène Cormon, a obra narrará uma história de amizade, amor, lealdade e conflitos, ambientada no Sri Lanka.\n\nSob direção cênica de João Malatian, a montagem revisitará os figurinos originais de Naum Alves de Souza, que ganharão novos complementos. A cenografia inédita será assinada por Giorgia Massetani, e o desenho de luz ficará a cargo de Nicolas Marchi.\n\nA produção terá regência de Roberto Minczuk, à frente da Orquestra Sinfônica Municipal, e contará também com a participação do Coro Lírico Municipal, sob regência de Hernán Sánchez Arteaga. A dimensão cênica da obra será ampliada ainda pela participação de bailarinos convidados, com coreografia de Luiz Fernando Bongiovanni.",
-      "data_inicio": "2026-11-27",
-      "data_encerramento": "2026-12-06",
-      "local": "Theatro Municipal",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": false,
-      "preco_minimo": 47.0,
-      "preco_maximo": 290.0,
-      "url_oficial": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
-      "url_inscricao": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp",
-      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/08/larissapaz-2-8-scaled.jpg",
-      "modalidade": "presencial",
-      "fonte": "Theatro Municipal",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T17:00:00-03:00",
-          "fim": null,
-          "local": "Theatro Municipal",
-          "gratuidade": false,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/opera-os-pescadores-de-perolas-de-georges-bizet/",
-          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/event/opera-pescadores-de-perolas-ctmsp"
-        }
-      ]
-    },
-    {
       "id": "F007:/programacao/exposicoes/via-satelite-dialogos-com-nam-june-paik-em-dialogo-com-biarritzz-christine-sun-kim-jane-jin-kaisen-e-vivian-caccuri",
       "nome": "Hyundai Translocal Series: Via Satélite – Diálogos com Nam June Paik – biarritzzz, Christine Sun Kim, Jane Jin Kaisen e Vivian Caccuri",
       "categoria": "Exposição",
@@ -1370,51 +1341,6 @@
       ]
     },
     {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:ateliê com natureza: colagem com arte orgânica",
-      "nome": "Ateliê com natureza: colagem com arte orgânica",
-      "categoria": null,
-      "descricao": "Ateliê com natureza: colagem com arte orgânica Encerrando o ano, voltamos o olhar para a riqueza estética da natureza. A oficina incentiva a coleta e observação de pequenos elementos naturais — folhas secas, galhos finos e outras formas encontradas no entorno — para compor colagens que celebram textura, volume e organicidade. Mais que um exercício artístico, a atividade promove conexão com o ambiente, cuidado com o uso dos materiais e a percepção da beleza presente no que é simples. Uma forma sensível e poética de fechar o ciclo anual do Domingo em Família.",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": "2026-12-20",
-      "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T11:00:00-03:00",
-          "fim": null,
-          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-13T11:00:00-03:00",
-          "fim": null,
-          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-20T11:00:00-03:00",
-          "fim": null,
-          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:1065b4a296a4fa73841a",
       "nome": "Batalha de Rimas",
       "categoria": "Shows e espetáculos",
@@ -1439,329 +1365,6 @@
           "local": "Sesc Santo André",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=19",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
-      "nome": "CANCELADO | “Menu Cultural” de dezembro discute gastronomia periférica",
-      "categoria": null,
-      "descricao": "Feira gratuita acontece no dia 6 de dezembro, celebrando o alimento como linguagem, memória e cultura",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": "2026-12-06",
-      "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
-      "url_inscricao": null,
-      "url_imagem": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/2154/file/optimized-0c34181f6478a4940afd48d2ad47ebb3.png",
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T11:00:00-03:00",
-          "fim": "2026-12-06T17:00:00-03:00",
-          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/menu-cultural-de-dezembro-discute-gastronomia-periferica",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:espaço de convivência",
-      "nome": "Espaço de convivência",
-      "categoria": null,
-      "descricao": "Espaço de convivência O Itaú Cultural conta com um espaço de convivência aberto todos os finais de semana, das 11h às 18h, no 9º andar do Itaú Cultural. Além do acolhimento, o espaço conta com exibição do Cine Curtinhas (coleção da Itau Cultural Play com curtas-metragens de animação brasileiros, produzidos por artistas de diferentes regiões do país, que apresentam às crianças histórias, personagens e universos cheios de imaginação) e com oficinas voltadas ao público infantil.",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": "2026-12-13",
-      "local": "Itaú Cultural — 9º andar",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T11:00:00-03:00",
-          "fim": "2026-12-06T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-12T11:00:00-03:00",
-          "fim": "2026-12-12T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-13T11:00:00-03:00",
-          "fim": "2026-12-13T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/mostra/abbas-kiarostami-em-retrospectiva:eu também consigo + cópia fiel",
-      "nome": "Eu também consigo + Cópia fiel",
-      "categoria": "Cinema",
-      "descricao": "A sessão dupla da retrospectiva de Abbas Kiarostami começa com um curta que mistura animação e cenas reais. Nele, um garoto imita movimentos de animais. Em Cópia fiel, um escritor inglês e uma galerista francesa se conhecem na Itália e percorrem juntos uma vila na Toscana.",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": "2026-12-22",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/07/AbbasKiarostami_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T17:50:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-22T19:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
-      "nome": "Fiz um foguete imaginando que você vinha",
-      "categoria": "Cinema",
-      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": "2026-12-17",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T16:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-08T15:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-09T17:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-12T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-15T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-17T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F001:1777",
-      "nome": "Orquestra Jovem do Estado: Prêmio Ernani de Almeida Machado",
-      "categoria": null,
-      "descricao": "Temporada da Orquestra Jovem do Estado na Sala São Paulo.",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": null,
-      "local": "Sala São Paulo",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": false,
-      "preco_minimo": 30.0,
-      "preco_maximo": 60.0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1777?date=2026-12-06T19:00:00.000Z",
-      "url_inscricao": "https://orquestrajovemdoestado.byinti.com/#/event/orquestra-jovem-do-estado-premio-ernani-de-almeida-machado",
-      "url_imagem": "https://docs.osesp.net.br/FOTO_OJESP_9b94b93453.png",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T16:00:00-03:00",
-          "fim": "2026-12-06T17:50:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1777?date=2026-12-06T19:00:00.000Z",
-          "url_inscricao": "https://orquestrajovemdoestado.byinti.com/#/event/orquestra-jovem-do-estado-premio-ernani-de-almeida-machado"
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/os-demonios:os demônios",
-      "nome": "Os demônios",
-      "categoria": "Cinema",
-      "descricao": "Na França do século XVII, o padre Urbain Grandier entra em conflito com autoridades políticas e religiosas. Acusado de bruxaria em meio a uma crise num convento, torna-se alvo de manipulação, perseguição e violência.\n\nCondenado pelo Vaticano desde o lançamento, o filme teve as exibições no Festival de Veneza, onde Russell recebeu o prêmio de Melhor Diretor, restritas à imprensa. Depois disso, circulou em cópias mutiladas por cortes e censura. A nova restauração em 4K, na versão do diretor, estreou em 2026 no Festival de Cannes.\n\n“Na época em que fiz Os demônios , eu era um católico devoto e seguro da minha fé. Sabia que não estava fazendo um filme pornográfico. Longe disso”, declara Russell em um suplemento de 1995 sobre censura cinematográfica da revista Sight and Soun d. “Na verdade, o filme tinha a bênção dos jesuítas. Até hoje ele é ensinado na Universidade Loyola, em Chicago, como um bom filme católico. Pessoalmente, embora eu não seja um animal político, sempre vi Os demônios como o meu único filme político. Para mim, era sobre lavagem cerebral, sobre o Estado assumindo o controle. O filme se baseia inteiramente na peça The Devils , de John Whiting, e nos escritos de Aldous Huxley. Huxley não era, de forma alguma, um sensacionalista: era um historiador de certo renome.”\n\n“Quando o filme foi lançado na Grã-Bretanha, houve quem o achasse ‘repugnante’. Minha resposta era que eu sabia que aquele acontecimento era repugnante desde o início. Eu apenas o filmei. Estilizei, evidentemente, porque não acredito em filmar cidades antigas como um amontoado de pedras velhas cobertas de musgo. Para as pessoas que viviam em Loudun naquela época, a cidade não era antiga, era uma cidade moderna. Sei que a estilização desconcertou algumas pessoas, embora muitas das coisas realmente estranhas a que se opuseram, como o batom verde, fossem totalmente fiéis aos fatos. Na verdade, tivemos de colocar um aviso no início do filme, daqueles letreiros rolantes, antiquados e terríveis de A ilha do tesouro , que dizia: ‘Os acontecimentos que você está prestes a ver realmente aconteceram…’”\n\nDepoimento do diretor Ken Russell (na íntegra, em inglês) ►\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/os-demonios/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/The-devils_1920x1080_-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-08T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-11T22:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T22:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-27T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F012:/museu-do-ipiranga-na-virada-inclusiva-2026",
-      "nome": "Programação Virada Inclusiva 2026",
-      "categoria": "Atividade cultural",
-      "descricao": "O Museu do Ipiranga participa da Virada Inclusiva 2026 com uma programação gratuita que reúne visita mediada, roda de conversa e oficina no dia 6 de dezembro. A iniciativa é promovida pelo Governo do Estado de São Paulo, por meio da Secretaria de Estado dos Direitos da Pessoa com Deficiência, e tem como tema “A inclusão que sonhamos. As conquistas que vivemos”.\n\nAs atividades propostas pelo Museu convidam pessoas com e sem deficiência a conhecer e questionar representações históricas dos povos indígenas, refletir sobre os desafios da acessibilidade nos espaços culturais e participar de experiências de criação. A programação parte de pinturas do acervo do Museu Paulista da USP, das experiências de profissionais que atuam no setor museal e de referências culturais do povo Karajá.\n\nA proposta também destaca a importância de construir espaços culturais em que diferentes pessoas possam participar, compartilhar conhecimentos e expressar suas experiências. Além de oferecer recursos de acessibilidade, a programação valoriza a atuação de profissionais com deficiência e o diálogo com perspectivas indígenas sobre as narrativas apresentadas nos museus.\n\nA visita mediada propõe uma reflexão sobre as formas como os povos indígenas foram representados em pinturas históricas do acervo do Museu Paulista. Durante o percurso pelas exposições, o público será convidado a observar essas imagens, conhecer os contextos em que foram produzidas e questionar as escolhas que influenciaram a construção de narrativas sobre o passado.\n\nA atividade também apresenta outras perspectivas sobre essas representações, em diálogo com a presença e as experiências dos povos indígenas na atualidade. O percurso utiliza recursos táteis, conta com intérprete de Libras e foi planejado para pessoas com mobilidade reduzida, ampliando as possibilidades de participação e contato com as obras.\n\nA roda de conversa reúne profissionais que atuam em museus e espaços culturais para compartilhar experiências sobre acessibilidade, representação dos povos indígenas e práticas anticapacitistas, que buscam combater a discriminação contra pessoas com deficiência.",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": "2026-12-06",
-      "local": "Museu do Ipiranga",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://museudoipiranga.org.br/museu-do-ipiranga-na-virada-inclusiva-2026/",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Museu do Ipiranga",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T10:00:00-03:00",
-          "fim": null,
-          "local": "Museu do Ipiranga",
-          "gratuidade": null,
-          "url_oficial": "https://museudoipiranga.org.br/museu-do-ipiranga-na-virada-inclusiva-2026/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-06T13:00:00-03:00",
-          "fim": null,
-          "local": "Museu do Ipiranga",
-          "gratuidade": null,
-          "url_oficial": "https://museudoipiranga.org.br/museu-do-ipiranga-na-virada-inclusiva-2026/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-06T15:00:00-03:00",
-          "fim": null,
-          "local": "Museu do Ipiranga",
-          "gratuidade": null,
-          "url_oficial": "https://museudoipiranga.org.br/museu-do-ipiranga-na-virada-inclusiva-2026/",
           "url_inscricao": null
         }
       ]
@@ -1862,75 +1465,6 @@
       ]
     },
     {
-      "id": "F013:/filme/uma-em-mil:uma em mil",
-      "nome": "Uma em mil",
-      "categoria": "Cinema",
-      "descricao": "\"Somos dois irmãos, Jonatas, com 36 anos, e Tiago, que tem 27 anos e tem síndrome de Down. Estamos fazendo este filme para tentar entender quais são as diferenças que a deficiência intelectual faz emergir desde o ambiente familiar até a busca pela independência.\"\n\nCom farto material de arquivo e uma atenção para o cotidiano e a intimidade dos personagens, este é o primeiro longa brasileiro codirigido por uma pessoa com síndrome de Down. No Festival do Rio 2025, foi eleito o Melhor Longa da mostra Novos Rumos e, no Festival de Gramado, acumulou prêmios na Mostra Gaúcha.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
-      "data_inicio": "2026-12-06",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Uma-em-Mil_03_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-06T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-09T16:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-15T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-17T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-19T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:9e049b498639a537b657",
       "nome": "Vinil na Chapa - Samba, Corpo e Movimento",
       "categoria": "Shows e espetáculos",
@@ -2018,6 +1552,67 @@
       ]
     },
     {
+      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
+      "nome": "Fiz um foguete imaginando que você vinha",
+      "categoria": "Cinema",
+      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
+      "data_inicio": "2026-12-08",
+      "data_encerramento": "2026-12-17",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-08T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-09T17:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-12T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-15T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-17T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F013:/filme/o-ser-querido:o ser querido",
       "nome": "O ser querido",
       "categoria": "Cinema",
@@ -2082,6 +1677,67 @@
           "local": "IMS Paulista",
           "gratuidade": null,
           "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/os-demonios:os demônios",
+      "nome": "Os demônios",
+      "categoria": "Cinema",
+      "descricao": "Na França do século XVII, o padre Urbain Grandier entra em conflito com autoridades políticas e religiosas. Acusado de bruxaria em meio a uma crise num convento, torna-se alvo de manipulação, perseguição e violência.\n\nCondenado pelo Vaticano desde o lançamento, o filme teve as exibições no Festival de Veneza, onde Russell recebeu o prêmio de Melhor Diretor, restritas à imprensa. Depois disso, circulou em cópias mutiladas por cortes e censura. A nova restauração em 4K, na versão do diretor, estreou em 2026 no Festival de Cannes.\n\n“Na época em que fiz Os demônios , eu era um católico devoto e seguro da minha fé. Sabia que não estava fazendo um filme pornográfico. Longe disso”, declara Russell em um suplemento de 1995 sobre censura cinematográfica da revista Sight and Soun d. “Na verdade, o filme tinha a bênção dos jesuítas. Até hoje ele é ensinado na Universidade Loyola, em Chicago, como um bom filme católico. Pessoalmente, embora eu não seja um animal político, sempre vi Os demônios como o meu único filme político. Para mim, era sobre lavagem cerebral, sobre o Estado assumindo o controle. O filme se baseia inteiramente na peça The Devils , de John Whiting, e nos escritos de Aldous Huxley. Huxley não era, de forma alguma, um sensacionalista: era um historiador de certo renome.”\n\n“Quando o filme foi lançado na Grã-Bretanha, houve quem o achasse ‘repugnante’. Minha resposta era que eu sabia que aquele acontecimento era repugnante desde o início. Eu apenas o filmei. Estilizei, evidentemente, porque não acredito em filmar cidades antigas como um amontoado de pedras velhas cobertas de musgo. Para as pessoas que viviam em Loudun naquela época, a cidade não era antiga, era uma cidade moderna. Sei que a estilização desconcertou algumas pessoas, embora muitas das coisas realmente estranhas a que se opuseram, como o batom verde, fossem totalmente fiéis aos fatos. Na verdade, tivemos de colocar um aviso no início do filme, daqueles letreiros rolantes, antiquados e terríveis de A ilha do tesouro , que dizia: ‘Os acontecimentos que você está prestes a ver realmente aconteceram…’”\n\nDepoimento do diretor Ken Russell (na íntegra, em inglês) ►\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
+      "data_inicio": "2026-12-08",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/os-demonios/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/The-devils_1920x1080_-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-08T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-11T22:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-18T22:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-27T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-30T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
           "url_inscricao": null
         }
       ]
@@ -2325,6 +1981,67 @@
           "local": "IMS Paulista",
           "gratuidade": null,
           "url_oficial": "https://ims.com.br/filme/retratos-da-varzea/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/uma-em-mil:uma em mil",
+      "nome": "Uma em mil",
+      "categoria": "Cinema",
+      "descricao": "\"Somos dois irmãos, Jonatas, com 36 anos, e Tiago, que tem 27 anos e tem síndrome de Down. Estamos fazendo este filme para tentar entender quais são as diferenças que a deficiência intelectual faz emergir desde o ambiente familiar até a busca pela independência.\"\n\nCom farto material de arquivo e uma atenção para o cotidiano e a intimidade dos personagens, este é o primeiro longa brasileiro codirigido por uma pessoa com síndrome de Down. No Festival do Rio 2025, foi eleito o Melhor Longa da mostra Novos Rumos e, no Festival de Gramado, acumulou prêmios na Mostra Gaúcha.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
+      "data_inicio": "2026-12-09",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Uma-em-Mil_03_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-09T16:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-15T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-17T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-19T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-30T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
           "url_inscricao": null
         }
       ]
@@ -3141,6 +2858,43 @@
       ]
     },
     {
+      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:espaço de convivência",
+      "nome": "Espaço de convivência",
+      "categoria": null,
+      "descricao": "Espaço de convivência O Itaú Cultural conta com um espaço de convivência aberto todos os finais de semana, das 11h às 18h, no 9º andar do Itaú Cultural. Além do acolhimento, o espaço conta com exibição do Cine Curtinhas (coleção da Itau Cultural Play com curtas-metragens de animação brasileiros, produzidos por artistas de diferentes regiões do país, que apresentam às crianças histórias, personagens e universos cheios de imaginação) e com oficinas voltadas ao público infantil.",
+      "data_inicio": "2026-12-12",
+      "data_encerramento": "2026-12-13",
+      "local": "Itaú Cultural — 9º andar",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "Itaú Cultural",
+      "sessoes": [
+        {
+          "inicio": "2026-12-12T11:00:00-03:00",
+          "fim": "2026-12-12T18:00:00-03:00",
+          "local": "Itaú Cultural — 9º andar",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-13T11:00:00-03:00",
+          "fim": "2026-12-13T18:00:00-03:00",
+          "local": "Itaú Cultural — 9º andar",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F004:emcartaz:c67aa5f0f43ee395b28d",
       "nome": "Habitat de Dança: Experimento Cênico",
       "categoria": "Shows e espetáculos",
@@ -3471,6 +3225,43 @@
           "local": "IMS Paulista",
           "gratuidade": null,
           "url_oficial": "https://ims.com.br/filme/alvorada-de-gloria/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:ateliê com natureza: colagem com arte orgânica",
+      "nome": "Ateliê com natureza: colagem com arte orgânica",
+      "categoria": null,
+      "descricao": "Ateliê com natureza: colagem com arte orgânica Encerrando o ano, voltamos o olhar para a riqueza estética da natureza. A oficina incentiva a coleta e observação de pequenos elementos naturais — folhas secas, galhos finos e outras formas encontradas no entorno — para compor colagens que celebram textura, volume e organicidade. Mais que um exercício artístico, a atividade promove conexão com o ambiente, cuidado com o uso dos materiais e a percepção da beleza presente no que é simples. Uma forma sensível e poética de fechar o ciclo anual do Domingo em Família.",
+      "data_inicio": "2026-12-13",
+      "data_encerramento": "2026-12-20",
+      "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "Itaú Cultural",
+      "sessoes": [
+        {
+          "inicio": "2026-12-13T11:00:00-03:00",
+          "fim": null,
+          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-20T11:00:00-03:00",
+          "fim": null,
+          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
           "url_inscricao": null
         }
       ]
@@ -4647,6 +4438,35 @@
       ]
     },
     {
+      "id": "F003:21966",
+      "nome": "Corpo Sonoro",
+      "categoria": "Música",
+      "descricao": "Sob a regência de Wagner Polistchuk, a Orquestra Experimental de Repertório apresenta Corpo Sonoro , concerto que explora as relações entre música, corpo e movimento. O programa inclui a estreia mundial de uma obra para percussão corporal e orquestra de Heri Brandino, encomendada pela OER e dedicada a Naná Vasconcelos; Mulheres de Picasso , de Alexandre Guerra, com a participação de oito bailarinas da Escola de Dança de São Paulo; e a Sinfonia nº 1, Balé para Orquestra , da compositora norte-americana Cindy McTee, marcada pela diversidade rítmica e pela expressividade instrumental.",
+      "data_inicio": "2026-12-20",
+      "data_encerramento": "2026-12-20",
+      "local": "Theatro Municipal",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": false,
+      "preco_minimo": 13.0,
+      "preco_maximo": 50.0,
+      "url_oficial": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
+      "url_inscricao": "https://theatromunicipalsp.byinti.com/#/event/orquestra-experimental-corpo-sonoro",
+      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/06/084_rafael-salvador_cr7_6435.jpg",
+      "modalidade": "presencial",
+      "fonte": "Theatro Municipal",
+      "sessoes": [
+        {
+          "inicio": "2026-12-20T11:00:00-03:00",
+          "fim": null,
+          "local": "Theatro Municipal",
+          "gratuidade": false,
+          "url_oficial": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
+          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/event/orquestra-experimental-corpo-sonoro"
+        }
+      ]
+    },
+    {
       "id": "F004:emcartaz:8ce351162574b3343c07",
       "nome": "Fanta Konatê",
       "categoria": "Shows e espetáculos",
@@ -4787,6 +4607,35 @@
           "local": "Estação Motiva Cultural",
           "gratuidade": true,
           "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2025?date=2026-12-21T22:30:00.000Z",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/mostra/abbas-kiarostami-em-retrospectiva:eu também consigo + cópia fiel",
+      "nome": "Eu também consigo + Cópia fiel",
+      "categoria": "Cinema",
+      "descricao": "A sessão dupla da retrospectiva de Abbas Kiarostami começa com um curta que mistura animação e cenas reais. Nele, um garoto imita movimentos de animais. Em Cópia fiel, um escritor inglês e uma galerista francesa se conhecem na Itália e percorrem juntos uma vila na Toscana.",
+      "data_inicio": "2026-12-22",
+      "data_encerramento": "2026-12-22",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/07/AbbasKiarostami_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-22T19:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
           "url_inscricao": null
         }
       ]
@@ -7666,5 +7515,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-06T10:04:21.728+00:00"
+  "publicado_em": "2026-12-07T10:05:46.125+00:00"
 }
