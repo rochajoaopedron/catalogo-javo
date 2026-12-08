@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-07T10:03:35.442183+00:00",
+  "atualizado_em": "2026-12-08T10:00:32.589122+00:00",
   "eventos": [
     {
       "id": "F005:roda-aberta-de-dança-circular-gota-sou-rio-somos",
@@ -474,35 +474,6 @@
       "modalidade": "presencial",
       "fonte": "Pinacoteca",
       "sessoes": []
-    },
-    {
-      "id": "F005:fotografia-do-não-consumo-9",
-      "nome": "Fotografia do Não Consumo",
-      "categoria": "Curso",
-      "descricao": "Como enxergamos e consumimos imagens? De que forma os dispositivos visuais e as mídias moldam nossos hábitos, nossa memória e nossa percepção do mundo? Neste curso, vamos explorar o poder da fotografia como ferramenta crítica, analisando os mecanismos de persuasão presentes na publicidade e na cultura de massa. A partir de referências teóricas fundamentais, vamos desenvolver um olhar mais atento e consciente, capaz de identificar como as imagens influenciam nossas escolhas e estimulam o consumo. Mais do que isso, refletiremos sobre possibilidades de um consumo mais consciente – ou até mesmo da não necessidade de consumir. Combinando teoria, debates e atividades práticas, o curso oferece uma abordagem que une análise crítica e experimentação fotográfica. Os participantes serão incentivados a usar a fotografia não apenas como meio de expressão artística, mas também como um instrumento de questionamento e transformação social. Seja bem-vindo a essa jornada visual e reflexiva.\n\nO curso busca despertar um olhar mais crítico e autônomo diante das imagens que nos cercam. Ao compreender os mecanismos de persuasão da mídia e da cultura de massa, os participantes poderão romper com a passividade do consumo visual e desenvolver uma percepção mais consciente. A fotografia, nesse contexto, torna-se uma ferramenta não apenas de expressão, mas de questionamento e transformação, permitindo enxergar além do que é imposto e explorar novas formas de relação com o mundo.\n\nFontes primárias DEBORD, Guy. A Sociedade do Espetáculo. Tradução de Estela dos Santos Abreu. Rio de Janeiro: Contraponto, 1997. FLUSSER, Vilém. Filosofia da Caixa Preta: ensaios para uma futura filosofia da fotografia. Rio de Janeiro: Relume Dumará, 1985. (edição também consultada: São Paulo: Editora É Realizações, 2018). Fontes secundárias e de apoio teórico BAUDRILLARD, Jean. Simulacros e Simulação. Tradução de Maria João da Costa Pereira. Lisboa: Relógio D'Água, 1991. KRENAK, Ailton. A Vida Não É Útil. São Paulo: Companhia das Letras, 2020. LUKÁCS, Georg. História e Consciência de Classe: Estudos sobre a Dialética Marxista. São Paulo: WMF Martins Fontes, 2018. MARX, Karl. Grundrisse: Manuscritos Econômicos de 1857-1858. Tradução de Mario Duayer e Nélio Schneider. São Paulo: Boitempo/Editora UFRJ, 2011. MARX, Karl. O Capital: Crítica da Economia Política — Livro I: O Processo de Produção do Capital. Tradução de Rubens Enderle. São Paulo: Boitempo, 2013.\n\nInvestiga, por meio da fotografia e da filosofia, como as imagens constroem nossa percepção da realidade. Desenvolve trabalhos que relacionam imagem, sociedade, consumo e meio ambiente. Vencedor da II Maratona Fotográfica de São Paulo, teve fotografias publicadas na *Folha de S.Paulo*, *O Estado de S. Paulo*, *Veja São Paulo*, *Fotografe Melhor* e *IG São Paulo*. Realizou exposições na Galeria Olido e na UMAPAZ. Graduado em Filosofia e Engenharia Agronômica pela Universidade de São Paulo (USP), pós-graduado em Administração Pública pela Escola de Contas do TCM-SP, pós-graduado em Fotografia e Arte pelo SENAC e aluno especial do Programa de Pós-Graduação da Escola de Comunicações e Artes da Universidade de São Paulo (ECA-USP). Entre 2018 e 2024 coordenou a Comunicação e o Audiovisual da UMAPAZ (Universidade Aberta do Meio Ambiente e Cultura de Paz), da Secretaria do Verde e do Meio Ambiente de São Paulo. Atualmente atua como formador da instituição, desenvolvendo cursos e experiências que investigam como as imagens influenciam nossa forma de perceber, consumir e habitar o mundo. .",
-      "data_inicio": "2026-11-09",
-      "data_encerramento": "2026-12-07",
-      "local": "UMAPAZ Ibirapuera",
-      "endereco": "Av. Quarto Centenário, 1268.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/fotografia-do-n%C3%A3o-consumo-9",
-      "url_inscricao": null,
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34472875/01.09+-+Fotografia+do+N%C3%A3o+Consumo.png/5f3ddcb4-b135-aaff-09a3-766e64e503b8?version=1.0&t=1786373950375&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-07T09:00:00-03:00",
-          "fim": "2026-12-07T12:00:00-03:00",
-          "local": "UMAPAZ Ibirapuera",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/fotografia-do-n%C3%A3o-consumo-9",
-          "url_inscricao": null
-        }
-      ]
     },
     {
       "id": "F013:/exposicao/ara-guler-istambul-cronicas-de-uma-cidade",
@@ -1494,35 +1465,6 @@
       ]
     },
     {
-      "id": "F005:contação-de-histórias-proteção-animal",
-      "nome": "Contação de Histórias - Proteção Animal",
-      "categoria": "Roda de Conversa",
-      "descricao": "A proteção animal é um tema importante para a formação de valores nas crianças, pois enfatiza o respeito, a empatia e a responsabilidade com todos os seres vivos. Por meio da contação de histórias, as crianças podem compreender, de forma lúdica e acessível, a importância dos cuidados com os animais, reconhecendo suas necessidades e desenvolvendo atitudes de carinho, proteção e preservação. Dessa forma, a atividade contribui para a formação de cidadãos mais conscientes e comprometidos com o direito dos animais.\n\nPromover a conscientização das crianças sobre a importância da proteção e dos cuidados com os animais por meio da contação de histórias, destacando a senciência dos animais.\n\nA atividade será iniciada com uma roda de conversa para identificar os conhecimentos prévios das crianças sobre os animais e os cuidados que eles necessitam. Em seguida, será realizada a contação de uma história com a temática da proteção animal e a exibição de um vídeo sobre reabilitação de animais selvagens. Após a narrativa e o vídeo, será realizado um diálogo sobre a importância do respeito e dos cuidados com os animais. Para finalizar, as crianças participarão de uma atividade artística, como desenho ou pintura, representando formas de proteger os animais.\n\nBRASIL. Ministério da Educação. Base Nacional Comum Curricular (BNCC). Brasília: MEC, 2018. CABRAL, Cristina F B. , RODRIGUES, Maria Helena Querido. Os animais sentem tudo que você sente. São Paulo: Cabral & Querido Editora, 2020. MACHADO, Ana Maria. Bisa Bia, Bisa Bel. São Paulo: Salamandra, 2007. FRANCO, Sandra. Contação de Histórias: Teoria e Prática. São Paulo: Paulinas, 2012. WORLD ANIMAL PROTECTION. Proteção Animal e Bem-Estar Animal. Disponível em: https://www.worldanimalprotection.org.br. Acesso em: 09 nov. 2026.\n\nEscritora, ativista e protetora de animais, Pedagoga, Médica Veterinária, bióloga e Mestre em Educação pela USP – SP. Atuou como Professora de Ciências e Supervisora Escolar na SME- SP e consultora da UNESCO. Atua na Causa Animal desde os anos 90, em Programas de formação de professores, mutirões de esterilização de animais na cidade e Ongs de proteção animal, produzindo materiais para crianças e jovens na perspectiva da Educação Transformadora. Atualmente coordena o Santuário Francisco da Mantiqueira na região de Paraisópolis- Minas Gerais.\n\nEscritora, Historiadora, Pedagoga e Mestre em Educação – PUC/SP. Atuou como professora alfabetizadora, Coordenadora Pedagógica e Supervisora Escolar e consultora da UNESCO. Tem grande experiência na Formação de Professores e vem utilizando essa experiência no âmbito do Direito dos Animais, produzindo materiais para as crianças e jovens na perspectiva da Educação Transformadora.",
-      "data_inicio": "2026-12-07",
-      "data_encerramento": "2026-12-07",
-      "local": "UMAPAZ Ibirapuera",
-      "endereco": "Av. Quarto Centenário, 1268.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/conta%C3%A7%C3%A3o-de-hist%C3%B3rias-prote%C3%A7%C3%A3o-animal",
-      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLScOVRUS1fl3TnnLLKJaso0M3-G8fnMK3-TYvucfaZfkiOvAtQ/viewform?usp=publish-editor",
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/35820800/07.12+-+Conta%C3%A7%C3%A3o+de+Hist%C3%B3rias+-+Prote%C3%A7%C3%A3o+Animal.png/77b0f71b-2cf2-dd2d-e7ef-01126783580c?version=1.0&t=1794490637139&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-07T09:30:00-03:00",
-          "fim": "2026-12-07T11:30:00-03:00",
-          "local": "UMAPAZ Ibirapuera",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/conta%C3%A7%C3%A3o-de-hist%C3%B3rias-prote%C3%A7%C3%A3o-animal",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLScOVRUS1fl3TnnLLKJaso0M3-G8fnMK3-TYvucfaZfkiOvAtQ/viewform?usp=publish-editor"
-        }
-      ]
-    },
-    {
       "id": "F013:/eventos/em-torno-do-lustre-clarice-lispector-2026:em torno d' o lustre no ims paulista",
       "nome": "Em torno d' O lustre no IMS Paulista",
       "categoria": "Conversas & encontros",
@@ -1587,7 +1529,7 @@
           "url_inscricao": null
         },
         {
-          "inicio": "2026-12-12T14:00:00-03:00",
+          "inicio": "2026-12-11T14:00:00-03:00",
           "fim": null,
           "local": "IMS Paulista",
           "gratuidade": null,
@@ -1928,6 +1870,35 @@
           "local": "Sesc Consolação",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=17",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F003:28004",
+      "nome": "Quarteto na Biblioteca Brasiliana",
+      "categoria": "Música",
+      "descricao": "O Quarteto de Cordas da Cidade se apresenta no dia 9 de dezembro, às 12h, na Biblioteca Brasiliana Guita e José Mindlin, na USP. Dedicado à música brasileira, o programa reúne obras de Hercules Gomes, Silvia Goes e Márcio Giachetta, com referências a ritmos populares e à diversidade musical do país. Entre os destaques está Dos igarapés aos pampas , composição em homenagem aos 90 anos do Quarteto.",
+      "data_inicio": "2026-12-09",
+      "data_encerramento": "2026-12-09",
+      "local": "Outros",
+      "endereco": null,
+      "cidade": null,
+      "gratuidade": true,
+      "preco_minimo": 0,
+      "preco_maximo": 0,
+      "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
+      "url_inscricao": null,
+      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/12/larissapaz-2-4-scaled.jpg",
+      "modalidade": null,
+      "fonte": "Theatro Municipal",
+      "sessoes": [
+        {
+          "inicio": "2026-12-09T12:00:00-03:00",
+          "fim": null,
+          "local": "Outros",
+          "gratuidade": true,
+          "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
           "url_inscricao": null
         }
       ]
@@ -2578,35 +2549,6 @@
       ]
     },
     {
-      "id": "F003:28004",
-      "nome": "Quarteto na Biblioteca Brasiliana",
-      "categoria": "Música",
-      "descricao": "O Quarteto de Cordas da Cidade se apresenta no dia 9 de dezembro, às 12h, na Biblioteca Brasiliana Guita e José Mindlin, na USP. Dedicado à música brasileira, o programa reúne obras de Hercules Gomes, Silvia Goes e Márcio Giachetta, com referências a ritmos populares e à diversidade musical do país. Entre os destaques está Dos igarapés aos pampas , composição em homenagem aos 90 anos do Quarteto.",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-09",
-      "local": "Outros",
-      "endereco": null,
-      "cidade": null,
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
-      "url_inscricao": null,
-      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/12/larissapaz-2-4-scaled.jpg",
-      "modalidade": null,
-      "fonte": "Theatro Municipal",
-      "sessoes": [
-        {
-          "inicio": "2026-12-11T12:00:00-03:00",
-          "fim": null,
-          "local": "Outros",
-          "gratuidade": true,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:07f9f3beee40ad9258d8",
       "nome": "Seis",
       "categoria": "Shows e espetáculos",
@@ -3172,6 +3114,35 @@
       ]
     },
     {
+      "id": "F013:/filme/performance:performance",
+      "nome": "Performance",
+      "categoria": "Cinema",
+      "descricao": "Identidade como performance; cineasta e sujeito contaminados um pelo outro: o Cinema do IMS parte da estreia de Tudo pode ser visto para chegar a outras imagens que desconfiam de si mesmas.\n\nHoje considerado um clássico cult , Performance é o primeiro filme dirigido por Nicolas Roeg, que até ali era um diretor de fotografia de prestígio, junto ao autoproclamado “pintor que por acaso faz filmes” Donald Cammell. Uma vez terminado, ficou engavetado por dois anos pelos executivos da Warner Bros., que não sabiam exatamente o que fazer com o filme.\n\nPerformance é ambientado na Londres dos anos 1960. James Fox interpreta Chas, um gângster bissexual em fuga, que tenta se disfarçar para conseguir sair da Inglaterra. Chas encontra uma enorme casa em Notting Hill ocupada por Turner (interpretado por Mick Jagger), um ex-astro do pop em declínio.\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
+      "data_inicio": "2026-12-12",
+      "data_encerramento": "2026-12-12",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/performance/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Performance3_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-12T18:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/performance/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F004:emcartaz:c73b99246f45371a0dc2",
       "nome": "Vozes d'África",
       "categoria": "Shows e espetáculos",
@@ -3196,6 +3167,35 @@
           "local": "Sesc Pinheiros",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=18",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/eventos/paulista-cultural-2026:a cronologia feminina do choro",
+      "nome": "A cronologia feminina do choro",
+      "categoria": "Shows",
+      "descricao": "Show com Camila Silva Quinteto. Parte da Paulista Cultural. Entrada gratuita, lugares limitados.",
+      "data_inicio": "2026-12-13",
+      "data_encerramento": "2026-12-13",
+      "local": "Centro Cultural Fiesp",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/eventos/paulista-cultural-2026/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2024/11/SELO_SOU_BLACKPNG_1200x675-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-13T11:00:00-03:00",
+          "fim": null,
+          "local": "Centro Cultural Fiesp",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/eventos/paulista-cultural-2026/",
           "url_inscricao": null
         }
       ]
@@ -3737,6 +3737,43 @@
       ]
     },
     {
+      "id": "F013:/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto:programa 1: edvard munch",
+      "nome": "Programa 1: Edvard Munch",
+      "categoria": "Cinema",
+      "descricao": null,
+      "data_inicio": "2026-12-15",
+      "data_encerramento": "2026-12-20",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Mutual-films_Edvard-Munch-e-Simao-do-deserto_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-15T18:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-20T18:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F006:visita:histórias latino-americanas",
       "nome": "Visita mediada: Histórias latino-americanas",
       "categoria": "Visita mediada",
@@ -3873,6 +3910,43 @@
       ]
     },
     {
+      "id": "F013:/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto:programa 2: las hurdes, terra sem pão + simão do deserto",
+      "nome": "Programa 2: Las Hurdes, terra sem pão + Simão do deserto",
+      "categoria": "Cinema",
+      "descricao": null,
+      "data_inicio": "2026-12-16",
+      "data_encerramento": "2026-12-20",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Mutual-films_Edvard-Munch-e-Simao-do-deserto_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-16T19:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-20T16:10:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F001:1598",
       "nome": "A sinfonia da despedida de Mahler encerra a Temporada",
       "categoria": null,
@@ -3988,6 +4062,91 @@
           "gratuidade": false,
           "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1767?date=2026-12-17T13:00:00.000Z",
           "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/50922?hl=pt-PT"
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/filhas-da-noite:filhas da noite",
+      "nome": "Filhas da noite",
+      "categoria": "Cinema",
+      "descricao": "Premiado como Melhor Filme da Mostra Caleidoscópio do 57° Festival de Cinema de Brasília, Filhas da noite acompanha a trajetória de seis performers, mulheres trans travestis acima dos 50 anos, que são ícones da cena noturna pernambucana. Refletidas por um globo espelhado, elas revisitam seus passados e revivem suas mais íntimas memórias.\n\nRealizado pela produtora independente Filmes de Marte, o filme vai para além da nostalgia e olha para suas estrelas também a partir do tempo presente.",
+      "data_inicio": "2026-12-17",
+      "data_encerramento": "2026-12-27",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Filhas-da-noite_SharleneEsse_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-17T17:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-18T19:50:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-19T22:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-20T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-22T17:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-23T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-26T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-27T14:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
         }
       ]
     },
@@ -5381,7 +5540,7 @@
       "categoria": "Exposição",
       "descricao": "A produção da artista transita entre escultura, instalação, desenho e publicações, investigando memória, tempo, espaço e materialidade.",
       "data_inicio": "2027-04-03",
-      "data_encerramento": "2027-07-25",
+      "data_encerramento": "2027-07-18",
       "local": "Edifício Pina Luz",
       "endereco": null,
       "cidade": "São Paulo",
@@ -5446,7 +5605,7 @@
       "categoria": "Exposição",
       "descricao": "Artista mineiro apresenta um trabalho inédito, comissionado pela Pinacoteca.",
       "data_inicio": "2027-04-10",
-      "data_encerramento": "2027-08-08",
+      "data_encerramento": "2027-08-01",
       "local": "Edifício Pina Contemporânea",
       "endereco": null,
       "cidade": "São Paulo",
@@ -5860,7 +6019,7 @@
     },
     {
       "id": "F001:1959",
-      "nome": "Dançar com o mundo: bailando em uma volta ao mundo",
+      "nome": "Dançar com o mundo: do foxtrot às danças eslavas",
       "categoria": null,
       "descricao": "Fazendo sua estreia com a Osesp, Olha Dondyk rege uma volta ao mundo dançante: o foxtrot de The chairman dances , de John Adams, as Canções de casamento da ucraniana Lesia Dychko e uma seleção das Danças eslavas de Dvorák. Jan Lisiecki volta para o Concerto para piano nº 22 de Mozart, concluindo sua residência.",
       "data_inicio": "2027-05-20",
@@ -6093,26 +6252,6 @@
       ]
     },
     {
-      "id": "F007:/programacao/exposicoes/brigida-baltar",
-      "nome": "Brígida Baltar",
-      "categoria": "Exposição",
-      "descricao": "Brígida Baltar foi uma importante artista visual carioca, expoente da geração dos anos 1990.",
-      "data_inicio": "2027-06-12",
-      "data_encerramento": "2027-10-17",
-      "local": "Edifício Pina Estação",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://pinacoteca.org.br/programacao/exposicoes/brigida-baltar/",
-      "url_inscricao": null,
-      "url_imagem": "https://pinacoteca.org.br/wp-content/themes/pinacoteca-hub/images/thumb-padrao-pina-520x400.jpg",
-      "modalidade": "presencial",
-      "fonte": "Pinacoteca",
-      "sessoes": []
-    },
-    {
       "id": "F001:1965",
       "nome": "Nikolai Lugansky (piano)",
       "categoria": null,
@@ -6185,6 +6324,26 @@
           "url_inscricao": "https://osesp.art.br/osesp/pt/assinante-osesp"
         }
       ]
+    },
+    {
+      "id": "F007:/programacao/exposicoes/brigida-baltar",
+      "nome": "Brígida Baltar",
+      "categoria": "Exposição",
+      "descricao": "Brígida Baltar foi uma importante artista visual carioca, expoente da geração dos anos 1990.",
+      "data_inicio": "2027-06-19",
+      "data_encerramento": "2027-10-17",
+      "local": "Edifício Pina Estação",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://pinacoteca.org.br/programacao/exposicoes/brigida-baltar/",
+      "url_inscricao": null,
+      "url_imagem": "https://pinacoteca.org.br/wp-content/themes/pinacoteca-hub/images/thumb-padrao-pina-520x400.jpg",
+      "modalidade": "presencial",
+      "fonte": "Pinacoteca",
+      "sessoes": []
     },
     {
       "id": "F001:1968",
@@ -7515,5 +7674,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-07T10:05:46.125+00:00"
+  "publicado_em": "2026-12-08T10:02:44.465+00:00"
 }
