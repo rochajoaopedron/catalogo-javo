@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-08T10:00:32.589122+00:00",
+  "atualizado_em": "2026-12-09T10:01:22.534590+00:00",
   "eventos": [
     {
       "id": "F005:roda-aberta-de-dança-circular-gota-sou-rio-somos",
@@ -100,26 +100,6 @@
       "url_imagem": null,
       "modalidade": "presencial",
       "fonte": "Museu do Ipiranga",
-      "sessoes": []
-    },
-    {
-      "id": "F005:educação-ambiental-cultura-de-paz-e-sustentabilidade-2",
-      "nome": "Educação Ambiental, Cultura de Paz e Sustentabilidade",
-      "categoria": "Curso",
-      "descricao": "O curso aborda temas relevantes para as realidades socioambientais metropolitanas promovendo reflexões críticas à luz da Educação Ambiental e da Cultura de Paz com intuito de proporcionar aos/às participantes a construção de conhecimentos, o fortalecimento de valores sociais positivos, o desenvolvimento de habilidades, a participação e a capacidade de avaliação. As aulas buscam incentivar novas práticas individuais e coletivas que auxiliem na construção de realidades mais sustentáveis.\n\n• Apresentar uma visão multifacetada de questões socioambientais da atualidade e formas de enfrentamento com ênfase em áreas urbanas. • Refletir e discutir a respeito da construção do ideário da sustentabilidade, do desenvolvimento sustentável e de sociedades sustentáveis. • Apresentar e discutir fundamentos históricos e filosóficos da Educação Ambiental. • Construir conhecimentos e experiências em metodologias ativas que possam instigar o pensamento crítico e a criatividade dos participantes para o desenvolvimento de atividades ambientais engajadoras. • Contribuir para o desenvolvimento de habilidades na perspectiva da cultura de paz e da valorização do conhecimento de comunidades tradicionais, em especial acerca da utilização de fibras naturais em peças artesanais. • Abordagem da arte da paisagem e meio ambiente como momentos históricos, artísticos na contemporaneidade • Vivenciar o Tai Chi como instrumento de compreensão e percepção da relação do ser humano com a natureza. • Fomentar a cidadania ativa por meio de diálogos sobre gênero, raça e justiça climática. • Promover a Cultura de Paz por meio do diálogo da escuta ativa e do conceito de Bem Viver.\n\nAulas expositivas dialogadas, estudos de caso, oficinas, dinâmicas de grupo, vivências e estudo do meio.\n\nAndré Luiz Moura de Alcântara Sociólogo graduado em Ciências Sociais na FFLCH-USP, com especialização em Educação Ambiental pela Faculdade de Saúde Pública da USP e Gestão Ambiental pela Faculdade de Engenharia Mecânica - UNICAMP. Atua como educador ambiental na SVMA desde 1993, e especificamente na CEA-UMAPAZ, desde 2005. Em sua trajetória como educador desenvolveu trabalhos relativos à formação de multiplicadores em educação ambiental, projetos institucionais, comissões intersecretariais, bem como demandas sociais.\n\nAndréa Focesi Pelliccioni Analista de Meio Ambiente com ingresso na SVMA em 2009, e na CEA-UMAPAZ em 2021. Geógrafa graduada pela FFLCH-USP, Especialista em Educação Ambiental pela Faculdade de Saúde Pública da Universidade de São Paulo (FSP/USP), Mestre e Doutora em Saúde Pública pelo Departamento de Saúde Ambiental da FSP/USP tendo desenvolvido dissertação de mestrado e tese de doutorado relativos à educação ambiental. Fez curso de aperfeiçoamento em educação ambiental e doutorado sanduíche na Macquarie University (Austrália). No campo da docência, atuou como professora auxiliar no ensino fundamental, professora universitária em cursos de graduação, bem como professora convidada em cursos de atualização e especialização nas áreas da saúde e meio ambiente. Trabalhou como Analista Ambiental do IBAMA no Amazonas. Tem experiência em projetos e publicações nos campos da Educação Ambiental e da Promoção da Saúde.\n\nAdriana Matangrano Médica-veterinária (UNIP), com especializações em Educação Ambiental (SENAC) e Saúde do Trabalhador e Ecologia Humana (FIOCRUZ). Atuou na iniciativa privada em nutrição animal, marketing e atendimento. Foi consultora da UNESCO na Vigilância Ambiental e servidora na Vigilância Sanitária. Na UMAPAZ, coordena cursos do programa “Meio Ambiente e Saúde” e integra a CAISAN e o COMUSAN.",
-      "data_inicio": "2026-08-04",
-      "data_encerramento": "2026-12-08",
-      "local": "UMAPAZ Ibirapuera",
-      "endereco": "Av. Quarto Centenário, 1268 - UMAPAZ.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/educa%C3%A7%C3%A3o-ambiental-cultura-de-paz-e-sustentabilidade-2",
-      "url_inscricao": null,
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34146061/28.04-+Educa%C3%A7%C3%A3o+Ambiental%2C+Cultura+de+Paz+e+Sustentabilidade.png/baa3e169-7baa-bd03-3caa-7f1246e25323?version=1.0&t=1776091779416&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
       "sessoes": []
     },
     {
@@ -436,26 +416,6 @@
       "sessoes": []
     },
     {
-      "id": "F005:mostra-umapaz-carmen-taboada",
-      "nome": "Mostra UMAPAZ - Carmen Taboada",
-      "categoria": "Exposição",
-      "descricao": "No mês da Consciência Negra a Mostra UMAPAZ recebe - sob a coordenação da Arq. Helena Quintana Minchin - as obras da artista visual Carmen Taboada, cujos trabalhos \"visam expressar as emoções humanas através dos olhares de pessoas de etnia negra. Seu intuito é tocar e provocar o expectador\" (fonte: Carmen Taboada) \"Criado pelo movimento negro brasileiro nos anos 1970, em plena ditadura militar, o Dia da Consciência Negra nasceu como um ato de enfrentamento ao mito da democracia racial e à tentativa de silenciar o debate sobre desigualdade no país. Ao escolher 20 de novembro — data do assassinato de Zumbi dos Palmares em 1695 — militantes e intelectuais deslocaram o foco do 13 de Maio para uma narrativa que reconhece a resistência, a luta e o protagonismo do povo negro na construção do Brasil. Oficializada nacionalmente apenas em 2011, a data se consolidou como um marco político que denuncia a persistência do racismo estrutural e reivindica memória, reparação e justiça social.\" (fonte: culturacidadeearte.org)\n\nA Mostra UMAPAZ visa trazer a arte através de exposições temporárias e de forma compartilhada (vários artistas) ou solo, promovendo trabalhos da “Prata da Casa” (UMAPAZ) e/ou de convidados, um espaço público que visa promover talentos - novos ou já consolidados. Localizado no corredor principal da UMAPAZ, o espaço permite a fruição da arte e a percepção inclusiva de seus visitantes, reforçando \"a metodologia de livre percurso de aprendizagem, onde cada um trilha seu próprio caminho germinando ideias e florescendo atitudes, fundamentais para a perpetuação de um ambiente sustentável\". A visitação é gratuita. Todos os participantes são voluntários, sendo responsáveis pelo transporte de suas obras até o local - bem como pelos materiais para montagem e desmontagem - não havendo, portanto, qualquer vínculo financeiro ou comercial com a UMAPAZ/SVMA. Esta atividade está alinhada com o Acesso à Cultura, Geração de Oportunidades, Qualidade de Educação e Promoção da Sustentabilidade Ambiental.\n\nA montagem conta com a coordenação da Arq. Helena Quintana Minchin (UMAPAZ-1 / EMJ) e ocorre durante o horário de funcionamento da UMAPAZ – possibilitando assim a interação entre o(s) artista(s) e todos os que transitam por lá durante as inúmeras atividades oferecidas.\n\nPsicóloga e artista visual. Em suas telas, a articulação entre a psicanálise e pintura se faz presente. Seu primeiro trabalho nas artes iniciou-se num grupo de produção de desenhos de animação e histórias em quadrinhos (produção de animação para comercial em TV e para o então Ministério da Educação e Cultura – MEC para treinamento de professores da rede pública). Iniciou na pintura através da porcelana a partir dos anos 80 e nos anos 90 teve contato rápido (2 meses) com a pintura a óleo em ateliê de arte - através do qual participou de sua primeira exposição coletiva. Fez exposição individual em agência do Banco do Brasil em Belo Horizonte/MG, venda de telas e painéis em paredes de residências para particulares. Em 2019 retomou a pintura de maneira autodidata e em novembro de 2022, participou de exposição coletiva denominada Expo Amazônia, em São Paulo, recebendo medalha de prata pela Associação Paulista de Belas Artes com a obra Araras (óleo sobre porcelana). Em Janeiro de 2023 participou de Mostra em Campinas/SP, na Petit Galeria - com curadoria do Studio Nana Higa. Em Março de 2023, participou de exposição coletiva na Associação Paulista de Belas Artes com as telas Amigos (óleo s/tela 50x70cm) e Liberdade (óleo s/tela 50x70cm), recebendo medalha de bronze. Exposição coletiva em painéis por três estações do metrô de São Paulo (Paulista, linha 1; Campo Belo, linha 5 e Jardim Belval, linha 8) pelo período de 05 a 30 de Junho 2023 com curadoria de arte de Vera Simões. Participou da exposição coletiva Expo Brasil Expressões, de 23/Junho a 30/Julho de 2023, no Círcolo Italiano, em São Paulo/SP. (fonte: Carmen Taboada).\n\nPara esta atividade, não é necessário realizar inscrição prévia. Você pode participar livremente, basta comparecer no local e horário programados.",
-      "data_inicio": "2026-11-03",
-      "data_encerramento": "2026-12-08",
-      "local": "UMAPAZ Ibirapuera",
-      "endereco": "Av. Quarto Centenário, 1268.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/mostra-umapaz-carmen-taboada",
-      "url_inscricao": null,
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/35820792/14.11+-+Da+Inspira%C3%A7%C3%A3o+%C3%A0+Exposi%C3%A7%C3%A3o...+Bate-papo+com+Carmen+Taboada+e+Visita+Monitorada+%C3%A0+Mostra+UMAPAZ.jpg/8eaa1088-405a-b53a-3aff-64819e290f77?version=1.0&t=1777035261225&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": []
-    },
-    {
       "id": "F007:/programacao/exposicoes/sara-ramo",
       "nome": "Sara Ramo: a fúria dos restos vivos",
       "categoria": "Exposição",
@@ -534,14 +494,6 @@
       "modalidade": "presencial",
       "fonte": "UMAPAZ",
       "sessoes": [
-        {
-          "inicio": "2026-12-08T09:00:00-03:00",
-          "fim": "2026-12-08T12:00:00-03:00",
-          "local": "UMAPAZ Ibirapuera",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/pense-fora-da-caixa-e-veja-como-voc%C3%AA-foi-moldado-1",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe_OEmo9by97BF84TL-5Obr90mU5Tb-KhLL_kqckkjAx1jXyA/viewform?usp=publish-editor"
-        },
         {
           "inicio": "2026-12-15T09:00:00-03:00",
           "fim": "2026-12-15T12:00:00-03:00",
@@ -1465,226 +1417,6 @@
       ]
     },
     {
-      "id": "F013:/eventos/em-torno-do-lustre-clarice-lispector-2026:em torno d' o lustre no ims paulista",
-      "nome": "Em torno d' O lustre no IMS Paulista",
-      "categoria": "Conversas & encontros",
-      "descricao": "Seminário com pesquisadores, parte da programação Hora de Clarice 2026 . Grátis, com lugares limitados.",
-      "data_inicio": "2026-12-08",
-      "data_encerramento": "2026-12-08",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/eventos/em-torno-do-lustre-clarice-lispector-2026/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/09/Clarice-Lispector_059588_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-08T11:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": true,
-          "url_oficial": "https://ims.com.br/eventos/em-torno-do-lustre-clarice-lispector-2026/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
-      "nome": "Fiz um foguete imaginando que você vinha",
-      "categoria": "Cinema",
-      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
-      "data_inicio": "2026-12-08",
-      "data_encerramento": "2026-12-17",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-08T15:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-09T17:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-11T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-15T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-17T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/o-ser-querido:o ser querido",
-      "nome": "O ser querido",
-      "categoria": "Cinema",
-      "descricao": "O aclamado cineasta Esteban Martínez, interpretado por Javier Bardem, é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.\n\nO longa fez parte da programação do Festival de Cannes deste ano.",
-      "data_inicio": "2026-12-08",
-      "data_encerramento": "2026-12-29",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/O-ser-querido_DSC5046_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-08T17:20:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-10T14:10:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-11T19:20:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-22T14:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-23T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-29T17:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/os-demonios:os demônios",
-      "nome": "Os demônios",
-      "categoria": "Cinema",
-      "descricao": "Na França do século XVII, o padre Urbain Grandier entra em conflito com autoridades políticas e religiosas. Acusado de bruxaria em meio a uma crise num convento, torna-se alvo de manipulação, perseguição e violência.\n\nCondenado pelo Vaticano desde o lançamento, o filme teve as exibições no Festival de Veneza, onde Russell recebeu o prêmio de Melhor Diretor, restritas à imprensa. Depois disso, circulou em cópias mutiladas por cortes e censura. A nova restauração em 4K, na versão do diretor, estreou em 2026 no Festival de Cannes.\n\n“Na época em que fiz Os demônios , eu era um católico devoto e seguro da minha fé. Sabia que não estava fazendo um filme pornográfico. Longe disso”, declara Russell em um suplemento de 1995 sobre censura cinematográfica da revista Sight and Soun d. “Na verdade, o filme tinha a bênção dos jesuítas. Até hoje ele é ensinado na Universidade Loyola, em Chicago, como um bom filme católico. Pessoalmente, embora eu não seja um animal político, sempre vi Os demônios como o meu único filme político. Para mim, era sobre lavagem cerebral, sobre o Estado assumindo o controle. O filme se baseia inteiramente na peça The Devils , de John Whiting, e nos escritos de Aldous Huxley. Huxley não era, de forma alguma, um sensacionalista: era um historiador de certo renome.”\n\n“Quando o filme foi lançado na Grã-Bretanha, houve quem o achasse ‘repugnante’. Minha resposta era que eu sabia que aquele acontecimento era repugnante desde o início. Eu apenas o filmei. Estilizei, evidentemente, porque não acredito em filmar cidades antigas como um amontoado de pedras velhas cobertas de musgo. Para as pessoas que viviam em Loudun naquela época, a cidade não era antiga, era uma cidade moderna. Sei que a estilização desconcertou algumas pessoas, embora muitas das coisas realmente estranhas a que se opuseram, como o batom verde, fossem totalmente fiéis aos fatos. Na verdade, tivemos de colocar um aviso no início do filme, daqueles letreiros rolantes, antiquados e terríveis de A ilha do tesouro , que dizia: ‘Os acontecimentos que você está prestes a ver realmente aconteceram…’”\n\nDepoimento do diretor Ken Russell (na íntegra, em inglês) ►\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
-      "data_inicio": "2026-12-08",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/os-demonios/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/The-devils_1920x1080_-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-08T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-11T22:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T22:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-27T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:dba94495eaf5e091f64e",
       "nome": "Refugi Musical Ensaio Aberto",
       "categoria": "Shows e espetáculos",
@@ -1709,43 +1441,6 @@
           "local": "Sesc Consolação",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=17",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F006:visita:pablo delano: museu da antiga colônia",
-      "nome": "Visita mediada: Pablo Delano: Museu da Antiga Colônia",
-      "categoria": "Visita mediada",
-      "descricao": "A equipe do MASP conduz uma conversa sobre a instalação de Pablo Delano, que usa fotografias, objetos e documentos para interrogar a história colonial de Porto Rico. A proposta é observar as obras em grupo e trocar interpretações. O encontro acontece na entrada da exposição, mediante reserva.",
-      "data_inicio": "2026-12-08",
-      "data_encerramento": "2026-12-18",
-      "local": "MASP",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://masp.org.br/visite",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "MASP",
-      "sessoes": [
-        {
-          "inicio": "2026-12-08T16:00:00-03:00",
-          "fim": null,
-          "local": "MASP",
-          "gratuidade": true,
-          "url_oficial": "https://masp.org.br/visite",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T19:00:00-03:00",
-          "fim": null,
-          "local": "MASP",
-          "gratuidade": true,
-          "url_oficial": "https://masp.org.br/visite",
           "url_inscricao": null
         }
       ]
@@ -1817,31 +1512,55 @@
       ]
     },
     {
-      "id": "F005:minicurso-nascentes-vivas-umapaz-bispo-1",
-      "nome": "Minicurso Nascentes Vivas - UMAPAZ Bispo",
-      "categoria": "Curso Validado",
-      "descricao": "Atividade formativa voltada à sensibilização e formação em temas relacionados à água, nascentes segurança hídrica na cidade de São Paulo. A formação abordará o papel das nascentes no equilíbrio ecológico, os impactos da urbanização sobre o ciclo hidrológico e os desafios da gestão da água nas cidades. A atividade inclui exposição dialogada, visita de campo a uma nascente no Parque Córrego do Bispo, além de atividades educativas voltadas ao consumo consciente e à qualidade da água.\n\nPromover a conscientização sobre a importância da água e das nascentes para o equilíbrio ambiental e para a segurança hídrica da cidade, estimulando práticas sustentáveis de preservação dos recursos hídricos, especialmente diante dos desafios impostos pelas mudanças climáticas.\n\nA formação será realizada por meio de metodologias participativas que combinam exposição dialogada, visita técnica e atividades educativas. No período da manhã serão abordados conceitos relacionados às nascentes, ao ciclo hidrológico e à importância da conservação dos recursos hídricos, seguidos de visita de campo a uma nascente localizada no Parque do Carmo. No período da tarde serão trabalhados temas relacionados ao consumo de água, qualidade da água e desafios contemporâneos da gestão hídrica nas cidades, culminando com uma atividade lúdica denominada “Desafio da Água”, voltada à reflexão sobre o uso consciente desse recurso.\n\nANA – Agência Nacional de Águas e Saneamento Básico. Conceitos de segurança hídrica e gestão de recursos hídricos. Prefeitura do Município de São Paulo. Secretaria Municipal do Verde e do Meio Ambiente. Catálogo de Soluções Baseadas na Natureza da Cidade de São Paulo. São Paulo: SVMA.\n\nDoutorando em Gestão Territorial pela UFABC e mestre em Planejamento Urbano e Regional pelo IPPUR/UFRJ. Arquiteto e urbanista pela USP. Integra grupos de pesquisa do Observatório das Metrópoles sobre planejamento territorial e economia política urbana. Atualmente na Secretaria do Verde e do Meio Ambiente de São Paulo, coordena o projeto Territórios da Água (FAPESP). .\n\nBiólogo, pedagogo e professor da rede municipal de ensino.",
+      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
+      "nome": "Fiz um foguete imaginando que você vinha",
+      "categoria": "Cinema",
+      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
       "data_inicio": "2026-12-09",
-      "data_encerramento": "2026-12-09",
-      "local": "UMAPAZ Bispo",
-      "endereco": "Av. Francisco Machado da Silva, 1171 - Jardim Peri.",
+      "data_encerramento": "2026-12-17",
+      "local": "IMS Paulista",
+      "endereco": null,
       "cidade": "São Paulo",
       "gratuidade": null,
       "preco_minimo": null,
       "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/minicurso-nascentes-vivas-umapaz-bispo-1",
-      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSc_EK-B9WKgkWrzGFre8IhTPyLKsXdD5n-unf7x9pFL-yQ8Tg/viewform?usp=publish-editor",
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/35820800/09.12+-+Minicurso+Nascentes+Vivas+-+UMAPAZ+Bispo.png/bc953d67-5234-d503-5cb4-32e393196900?version=1.0&t=1794403762160&imagePreview=1",
+      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
       "modalidade": "presencial",
-      "fonte": "UMAPAZ",
+      "fonte": "IMS Paulista",
       "sessoes": [
         {
-          "inicio": "2026-12-09T09:00:00-03:00",
-          "fim": "2026-12-09T17:00:00-03:00",
-          "local": "UMAPAZ Bispo",
+          "inicio": "2026-12-09T17:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
           "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/minicurso-nascentes-vivas-umapaz-bispo-1",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSc_EK-B9WKgkWrzGFre8IhTPyLKsXdD5n-unf7x9pFL-yQ8Tg/viewform?usp=publish-editor"
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-11T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-15T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-17T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
         }
       ]
     },
@@ -1870,35 +1589,6 @@
           "local": "Sesc Consolação",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=17",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F003:28004",
-      "nome": "Quarteto na Biblioteca Brasiliana",
-      "categoria": "Música",
-      "descricao": "O Quarteto de Cordas da Cidade se apresenta no dia 9 de dezembro, às 12h, na Biblioteca Brasiliana Guita e José Mindlin, na USP. Dedicado à música brasileira, o programa reúne obras de Hercules Gomes, Silvia Goes e Márcio Giachetta, com referências a ritmos populares e à diversidade musical do país. Entre os destaques está Dos igarapés aos pampas , composição em homenagem aos 90 anos do Quarteto.",
-      "data_inicio": "2026-12-09",
-      "data_encerramento": "2026-12-09",
-      "local": "Outros",
-      "endereco": null,
-      "cidade": null,
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
-      "url_inscricao": null,
-      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/12/larissapaz-2-4-scaled.jpg",
-      "modalidade": null,
-      "fonte": "Theatro Municipal",
-      "sessoes": [
-        {
-          "inicio": "2026-12-09T12:00:00-03:00",
-          "fim": null,
-          "local": "Outros",
-          "gratuidade": true,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
           "url_inscricao": null
         }
       ]
@@ -2145,6 +1835,67 @@
           "local": "Praça das Artes",
           "gratuidade": true,
           "url_oficial": "https://theatromunicipal.org.br/eventos/movimento-imprevisto-dialogo-entre-danca-e-cordas/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/o-ser-querido:o ser querido",
+      "nome": "O ser querido",
+      "categoria": "Cinema",
+      "descricao": "O aclamado cineasta Esteban Martínez, interpretado por Javier Bardem, é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.\n\nO longa fez parte da programação do Festival de Cannes deste ano.",
+      "data_inicio": "2026-12-10",
+      "data_encerramento": "2026-12-29",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/O-ser-querido_DSC5046_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-10T14:10:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-11T19:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-22T14:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-23T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-29T17:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
           "url_inscricao": null
         }
       ]
@@ -2462,6 +2213,59 @@
       ]
     },
     {
+      "id": "F013:/filme/os-demonios:os demônios",
+      "nome": "Os demônios",
+      "categoria": "Cinema",
+      "descricao": "Na França do século XVII, o padre Urbain Grandier entra em conflito com autoridades políticas e religiosas. Acusado de bruxaria em meio a uma crise num convento, torna-se alvo de manipulação, perseguição e violência.\n\nCondenado pelo Vaticano desde o lançamento, o filme teve as exibições no Festival de Veneza, onde Russell recebeu o prêmio de Melhor Diretor, restritas à imprensa. Depois disso, circulou em cópias mutiladas por cortes e censura. A nova restauração em 4K, na versão do diretor, estreou em 2026 no Festival de Cannes.\n\n“Na época em que fiz Os demônios , eu era um católico devoto e seguro da minha fé. Sabia que não estava fazendo um filme pornográfico. Longe disso”, declara Russell em um suplemento de 1995 sobre censura cinematográfica da revista Sight and Soun d. “Na verdade, o filme tinha a bênção dos jesuítas. Até hoje ele é ensinado na Universidade Loyola, em Chicago, como um bom filme católico. Pessoalmente, embora eu não seja um animal político, sempre vi Os demônios como o meu único filme político. Para mim, era sobre lavagem cerebral, sobre o Estado assumindo o controle. O filme se baseia inteiramente na peça The Devils , de John Whiting, e nos escritos de Aldous Huxley. Huxley não era, de forma alguma, um sensacionalista: era um historiador de certo renome.”\n\n“Quando o filme foi lançado na Grã-Bretanha, houve quem o achasse ‘repugnante’. Minha resposta era que eu sabia que aquele acontecimento era repugnante desde o início. Eu apenas o filmei. Estilizei, evidentemente, porque não acredito em filmar cidades antigas como um amontoado de pedras velhas cobertas de musgo. Para as pessoas que viviam em Loudun naquela época, a cidade não era antiga, era uma cidade moderna. Sei que a estilização desconcertou algumas pessoas, embora muitas das coisas realmente estranhas a que se opuseram, como o batom verde, fossem totalmente fiéis aos fatos. Na verdade, tivemos de colocar um aviso no início do filme, daqueles letreiros rolantes, antiquados e terríveis de A ilha do tesouro , que dizia: ‘Os acontecimentos que você está prestes a ver realmente aconteceram…’”\n\nDepoimento do diretor Ken Russell (na íntegra, em inglês) ►\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
+      "data_inicio": "2026-12-11",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/os-demonios/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/The-devils_1920x1080_-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-11T22:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-18T22:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-27T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-30T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F004:emcartaz:f09d2ef43938c2257257",
       "nome": "PRAED (Suíça/Líbano)",
       "categoria": "Shows e espetáculos",
@@ -2544,6 +2348,35 @@
           "local": "Sesc Campo Limpo",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=16",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F003:28004",
+      "nome": "Quarteto na Biblioteca Brasiliana",
+      "categoria": "Música",
+      "descricao": "O Quarteto de Cordas da Cidade se apresenta no dia 9 de dezembro, às 12h, na Biblioteca Brasiliana Guita e José Mindlin, na USP. Dedicado à música brasileira, o programa reúne obras de Hercules Gomes, Silvia Goes e Márcio Giachetta, com referências a ritmos populares e à diversidade musical do país. Entre os destaques está Dos igarapés aos pampas , composição em homenagem aos 90 anos do Quarteto.",
+      "data_inicio": "2026-12-11",
+      "data_encerramento": "2026-12-11",
+      "local": "Outros",
+      "endereco": null,
+      "cidade": null,
+      "gratuidade": true,
+      "preco_minimo": 0,
+      "preco_maximo": 0,
+      "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
+      "url_inscricao": null,
+      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/12/larissapaz-2-4-scaled.jpg",
+      "modalidade": null,
+      "fonte": "Theatro Municipal",
+      "sessoes": [
+        {
+          "inicio": "2026-12-11T12:00:00-03:00",
+          "fim": null,
+          "local": "Outros",
+          "gratuidade": true,
+          "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
           "url_inscricao": null
         }
       ]
@@ -3349,6 +3182,35 @@
           "local": "Casa das Rosas (Avenida Paulista, 37 - Bela Vista, São Paulo/SP)",
           "gratuidade": null,
           "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/eventos/paulista-cultural-2026:cremosa vinil: um papo musical",
+      "nome": "Cremosa Vinil: Um Papo Musical",
+      "categoria": "Conversas & encontros",
+      "descricao": "Com Rafa Jazz e Julia Weck. Parte da Paulista Cultural. Entrada gratuita, lugares limitados.",
+      "data_inicio": "2026-12-13",
+      "data_encerramento": "2026-12-13",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/eventos/paulista-cultural-2026/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2024/11/SELO_SOU_BLACKPNG_1200x675-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-13T16:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/eventos/paulista-cultural-2026/",
           "url_inscricao": null
         }
       ]
@@ -4341,6 +4203,35 @@
       ]
     },
     {
+      "id": "F006:visita:pablo delano: museu da antiga colônia",
+      "nome": "Visita mediada: Pablo Delano: Museu da Antiga Colônia",
+      "categoria": "Visita mediada",
+      "descricao": "A equipe do MASP conduz uma conversa sobre a instalação de Pablo Delano, que usa fotografias, objetos e documentos para interrogar a história colonial de Porto Rico. A proposta é observar as obras em grupo e trocar interpretações. O encontro acontece na entrada da exposição, mediante reserva.",
+      "data_inicio": "2026-12-18",
+      "data_encerramento": "2026-12-18",
+      "local": "MASP",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": true,
+      "preco_minimo": 0,
+      "preco_maximo": 0,
+      "url_oficial": "https://masp.org.br/visite",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "MASP",
+      "sessoes": [
+        {
+          "inicio": "2026-12-18T19:00:00-03:00",
+          "fim": null,
+          "local": "MASP",
+          "gratuidade": true,
+          "url_oficial": "https://masp.org.br/visite",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F013:/mostra/abbas-kiarostami-em-retrospectiva:24 frames",
       "nome": "24 frames",
       "categoria": "Cinema",
@@ -5179,6 +5070,291 @@
       ]
     },
     {
+      "id": "F005:formação-de-agentes-socioambientais-urbanos-turma-22",
+      "nome": "Formação de Agentes Socioambientais Urbanos - Turma 22",
+      "categoria": "Curso Validado",
+      "descricao": "Que São Paulo você conhece? Pense nas ruas que você percorre, nos lugares onde gosta de estar, nas pessoas que encontra, nas dificuldades que enfrenta e naquilo que gostaria de ver mudar. Tudo isso faz parte da sua relação com a cidade e da maneira como você a enxerga. Cada pessoa tem sua própria história com São Paulo. Mesmo vivendo na mesma cidade, temos experiências muito diferentes. Agora imagine o quanto podemos aprender quando compartilhamos essas experiências e nos abrimos para conhecer outras realidades. Quantas outras cidades podemos descobrir dentro dessa mesma cidade que habitamos? É com esse propósito que a Formação de Agentes Socioambientais Urbanos chega à sua 22ª turma. Queremos reunir pessoas de diferentes gerações, profissões, regiões da cidade e trajetórias de vida para ampliar nossa compreensão sobre São Paulo e descobrir possibilidades de participar da sua transformação. Ao longo da Formação, vamos discutir questões como desigualdades socioambientais, mudanças climáticas e participação cidadã, buscando compreender suas relações com a vida na cidade. Também vamos conhecer iniciativas de pessoas e comunidades que estão encontrando caminhos para transformar suas realidades. Essas experiências nos ajudam a reconhecer nossas próprias possibilidades de atuação. Com a Carta da Terra como referência ética, vamos experimentar ferramentas para transformar ideias e inquietações em ações concretas, ao mesmo tempo que exercitamos o diálogo, a cooperação, a cidadania e a cultura de paz na própria convivência do grupo. Se você já atua na sua comunidade ou deseja descobrir como contribuir para a transformação da cidade, esse convite é para você. O que você traz da sua história é também parte do que podemos aprender juntos. Que cidade podemos construir a partir do encontro de tantas histórias, conhecimentos e vontades de transformação? Venha viver essa experiência conosco!\n\nFortalecer a cidadania ativa e o protagonismo socioambiental dos participantes, ampliando sua capacidade de compreender a complexidade da cidade e de atuar na transformação dos territórios, a partir dos princípios da Carta da Terra, da educação ambiental crítica e da cultura de paz.\n\nA Formação adota uma abordagem participativa, vivencial e transdisciplinar, fundamentada na educação ambiental crítica e emancipatória, no pensamento complexo e na cultura de paz. O percurso pedagógico articula reflexão, experimentação e atuação no território, valorizando a diversidade de saberes e a construção coletiva do conhecimento. A metodologia está organizada nos seguintes eixos: Encontros dialógicos e construção coletiva do conhecimento: Os encontros combinam exposições, rodas de conversa, oficinas e atividades colaborativas. A participação de especialistas, educadores e representantes de iniciativas socioambientais promove o diálogo entre conhecimentos técnicos e saberes dos participantes. Corresponsabilização e autogestão: Os participantes se organizam em grupos de responsabilidade e participam de assembleias (Djumai) destinadas à construção de acordos, ao compartilhamento de decisões e à gestão de questões relacionadas à Formação. Esses espaços funcionam como experiências práticas de participação cidadã e organização coletiva. A cidade como espaço de aprendizagem: São realizadas visitas em diferentes territórios de São Paulo, proporcionando contato com experiências de transformação socioambiental, iniciativas comunitárias, movimentos sociais e diferentes formas de participação na cidade. Ação socioambiental no território: Ao longo da Formação, os participantes são convidados e orientados a identificar questões de seu interesse, reconhecer possibilidades de atuação e desenvolver uma ação socioambiental, individual ou coletiva, relacionada aos territórios com os quais possuem vínculos.\n\nBENEVIDES, Maria Victoria de Mesquita. A cidadania ativa: referendo, plebiscito e iniciativa popular. São Paulo: Ática, 1991. BRASIL. Lei nº 9.795, de 27 de abril de 1999. Dispõe sobre a educação ambiental, institui a Política Nacional de Educação Ambiental e dá outras providências. Brasília, DF: Presidência da República, 1999. Disponível em: https://www.planalto.gov.br/ccivil_03/leis/l9795.htm. Acesso em: 5 nov. 2026. BRASIL. Lei nº 14.926, de 17 de julho de 2024. Altera a Lei nº 9.795, de 27 de abril de 1999, para assegurar atenção às mudanças do clima, à proteção da biodiversidade e aos riscos e vulnerabilidades a desastres socioambientais no âmbito da Política Nacional de Educação Ambiental. Brasília, DF: Presidência da República, 2024. Disponível em: https://www.planalto.gov.br/ccivil_03/_ato2023-2026/2024/lei/l14926.htm. Acesso em: 5 nov. 2026. BRASIL. Ministério do Meio Ambiente. Educação ambiental por um Brasil sustentável: ProNEA, marcos legais e normativos. 5. ed. Brasília, DF: MMA, 2018. CARVALHO, Isabel Cristina de Moura. Educação ambiental: a formação do sujeito ecológico. São Paulo: Cortez, 2017. FREIRE, Paulo. Pedagogia da autonomia: saberes necessários à prática educativa. São Paulo: Paz e Terra, 1996. FREIRE, Paulo. Pedagogia do oprimido. Rio de Janeiro: Paz e Terra, 1987. GADOTTI, Moacir. Pedagogia da Terra. São Paulo: Peirópolis, 2000. INOJOSA, Rose Marie (org.). Aprendizagem socioambiental em livre percurso: a experiência da UMAPAZ. São Paulo: Secretaria Municipal do Verde e do Meio Ambiente, 2012. Disponível em: https://sampanews.sp.gov.br/web/meio_ambiente/w/publicacoes_svma/49040. Acesso em: 5 nov. 2026. JACOBI, Pedro Roberto. Educação ambiental, cidadania e sustentabilidade. Cadernos de Pesquisa, São Paulo, n. 118, p. 189-205, 2003. Disponível em: https://doi.org/10.1590/S0100-15742003000100008. Acesso em: 5 nov. 2026. JACOBI, Pedro Roberto; TRISTÃO, Martha; FRANCO, Maria Isabel Gonçalves Correa. A função social da educação ambiental nas práticas colaborativas: participação e engajamento. Cadernos CEDES, Campinas, v. 29, n. 77, p. 63-79, 2009. Disponível em: https://doi.org/10.1590/S0101-32622009000100005. Acesso em: 5 nov. 2026. LOUREIRO, Carlos Frederico Bernardo. Trajetória e fundamentos da educação ambiental. São Paulo: Cortez, 2012. MORIN, Edgar. Introdução ao pensamento complexo. Porto Alegre: Sulina, 2007. MORIN, Edgar. Os sete saberes necessários à educação do futuro. São Paulo: Cortez; Brasília, DF: UNESCO, 2000. ORGANIZAÇÃO DAS NAÇÕES UNIDAS PARA A EDUCAÇÃO, A CIÊNCIA E A CULTURA (UNESCO). Declaração e Programa de Ação sobre uma Cultura de Paz. Paris: UNESCO, 1999. REIGOTA, Marcos. O que é educação ambiental. São Paulo: Brasiliense, 2009. THE EARTH CHARTER INITIATIVE. A Carta da Terra. 2000. Disponível em: https://earthcharter.org/read-the-earth-charter/. Acesso em: 5 nov. 2026.\n\nBióloga, mestre em Cidades Inteligentes e Sustentáveis e educadora ambiental da UMAPAZ há 20 anos. Atua na interface entre meio urbano, cultura de paz e sustentabilidade, coordenando formações que unem teoria, vivência e participação social. Sua trajetória combina conhecimento técnico, sensibilidade e práticas coletivas que fortalecem cidades mais justas e equilibradas.",
+      "data_inicio": "2027-03-02",
+      "data_encerramento": "2027-05-25",
+      "local": "UMAPAZ Ibirapuera",
+      "endereco": "UMAPAZ Ibirapuera - Av. Quarto Centenário, 1268, Portão 7A.",
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor",
+      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/33549465/03.03-Forma%C3%A7%C3%A3o-de-Agentes-Socioambientais-Urbanos---Turma-21.png/200f9916-d232-3c9e-5882-19c8808f1cce?version=1.0&t=1765463810148&imagePreview=1",
+      "modalidade": "presencial",
+      "fonte": "UMAPAZ",
+      "sessoes": [
+        {
+          "inicio": "2027-03-02T18:30:00-03:00",
+          "fim": "2027-03-02T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-04T18:30:00-03:00",
+          "fim": "2027-03-04T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-09T18:30:00-03:00",
+          "fim": "2027-03-09T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-11T18:30:00-03:00",
+          "fim": "2027-03-11T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-13T18:30:00-03:00",
+          "fim": "2027-03-13T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-16T18:30:00-03:00",
+          "fim": "2027-03-16T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-18T18:30:00-03:00",
+          "fim": "2027-03-18T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-20T18:30:00-03:00",
+          "fim": "2027-03-20T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-23T18:30:00-03:00",
+          "fim": "2027-03-23T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-25T18:30:00-03:00",
+          "fim": "2027-03-25T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-30T18:30:00-03:00",
+          "fim": "2027-03-30T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-03T18:30:00-03:00",
+          "fim": "2027-04-03T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-06T18:30:00-03:00",
+          "fim": "2027-04-06T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-08T18:30:00-03:00",
+          "fim": "2027-04-08T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-10T18:30:00-03:00",
+          "fim": "2027-04-10T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-13T18:30:00-03:00",
+          "fim": "2027-04-13T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-15T18:30:00-03:00",
+          "fim": "2027-04-15T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-17T18:30:00-03:00",
+          "fim": "2027-04-17T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-20T18:30:00-03:00",
+          "fim": "2027-04-20T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-22T18:30:00-03:00",
+          "fim": "2027-04-22T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-24T18:30:00-03:00",
+          "fim": "2027-04-24T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-27T18:30:00-03:00",
+          "fim": "2027-04-27T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-29T18:30:00-03:00",
+          "fim": "2027-04-29T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-04T18:30:00-03:00",
+          "fim": "2027-05-04T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-06T18:30:00-03:00",
+          "fim": "2027-05-06T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-08T18:30:00-03:00",
+          "fim": "2027-05-08T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-11T18:30:00-03:00",
+          "fim": "2027-05-11T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-13T18:30:00-03:00",
+          "fim": "2027-05-13T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-15T18:30:00-03:00",
+          "fim": "2027-05-15T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-18T18:30:00-03:00",
+          "fim": "2027-05-18T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-20T18:30:00-03:00",
+          "fim": "2027-05-20T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-22T18:30:00-03:00",
+          "fim": "2027-05-22T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-25T18:30:00-03:00",
+          "fim": "2027-05-25T22:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/forma%C3%A7%C3%A3o-de-agentes-socioambientais-urbanos-turma-22",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdMw07kA7OKyonlx3gCYA3DRXIw7jisfl_xY1yWawr8op9HAQ/viewform?usp=publish-editor"
+        }
+      ]
+    },
+    {
       "id": "F001:1943",
       "nome": "Nascido do caos: a “Criação” da travessia",
       "categoria": null,
@@ -5311,6 +5487,91 @@
       "modalidade": "presencial",
       "fonte": "UMAPAZ",
       "sessoes": []
+    },
+    {
+      "id": "F005:artesanato-sustentável-cestaria-com-pandanos-juta-e-singônio-1",
+      "nome": "Artesanato Sustentável – cestaria com pandanos, juta e singônio",
+      "categoria": "Curso",
+      "descricao": "Objetivos Gerais: Promover um espaço de troca de experiências, reflexão e fomento da cultura popular, através da divulgação dos saberes ancestrais proporcionadas pela elaboração de peças manuais proporcionando a reflexão sobre o consumo trazendo ao debate a substituição de materiais derivados do petróleo por materiais naturais renováveis. Objetivos Específicos: Refletir sobre o consumo e fomentar o artesanato sustentável de modo a trazer uma alternativa de geração de renda sustentável para a população.\n\nAulas expositivas e práticas visando a construção de objetos manufaturados. Incursão ao Viveiro Manequinho Lopes para uma atividade de sensibilização ambiental e colheita sustentável de fibras.\n\nESMANHOTO, Elis; FONTANA, Lisiane Pancotti Fio de fibra de bananeira Instituto de Tecnologia do Paraná – TECPAR 17/11/2009 em https://sebrae.com.br/Sebrae/Portal%20Sebrae/SBRT/pdfs/15755_40720.pdf acesso em 18/06/24 BERARDI, Patricia Calicchio e ECCARD, Wilson Danilo de Carvalho. Economia Circular: Princípios e Conceitos.https://educacao-executiva.fgv.br/cursos/online/curta-media-duracao-online/economia-circular-principios-e-conceitos acesso em 29/05/24. FGV, São Paulo BAUDRILLARD, Jean. A Sociedade de Consumo. Lisboa, Portugal: Edições 70, LDA, 2019. BAUMAN, Zygmunt. Vida para Consumo: A Transformação das Pessoas em Mercadoria. 1a Edição. Rio de Janeiro: Zahar, 2022. UNITED NATIONS. UN Report: Time to Seize Opportunity, Tackle Challenge of e-Waste. 2019.https://www.unep.org/news-and-stories/press-release/un-report-time-seize-opportunity-tackle-challenge-e-waste acesso em 17/04/2024 GARCIA, Gisela. Economia Circular: Um Convite Urgente para a Transformação do Planeta. 2021. https://vidasimples.co/dinheiro/economia-circular-um-convite-urgente-para-a-transformacao-do-planeta/#:~:text=transforma%C3%A7%C3%A3o%20do%20planeta-,Economia%20circular%3A%20um%20convite%20urgente%20para%20a%20transforma%C3%A7%C3%A3o%20do%20planeta,para%20um%20planeta%20mais%20sustent%C3%A1vel. Acesso em 11/07/24 GEBRIM, Patricia. Palavra de Criança: Coisas que Você Pode Aprender com a sua Criança Interior. 2a Edição. São Paulo: Editora Pensamento Cultrix, 2021. GUGGENHEIM, Davis, Uma Verdade Inconveniente 2006, Documentário disponível em https://www.youtube.com/watch?v=MwxMrnDkbPU acesso em 05/02/2024. BECK, Ceres Grehs, As múltiplas faces da comodificação e a constituição da crítica acerca das práticas de consumo contemporâneas, Ciências Sociais Unisinos, vol. 53, núm. 1, pp. 136-147, 2017 acesso https://www.redalyc.org/journal/938/93851195015/html/ em 05/02/2023 OSTROWER, Fayga. Criatividade e Processos de Criação. 30 Edição. Petrópolis: Vozes, 2014. PORFÍRIO, Francisco. Modernidade Líquida. https://mundoeducacao.uol.com.br/sociologia/modernidade-liquida.htm , acesso em 11/07/24 ALLESSANDRINI, Cristina Dias. Tramas Criadoras na Construção do “ser si mesmo”. São Paulo: Casa do Psicólogo, 1999. ALLESSANDRINI, Cristina Dias. Oficina Criativa e Psicopedagogia. São Paulo. Casa do Psicólogo, 1996. CAMPANHARO, C. V., de Oliveira, L. H. G., Zatta, A. C. C., Alvarenga, F. dos S., Vieira, I. M. C., Pires, M. R., Santos, G. B. R., & Meira, D. D. (2022). Fatores Causais de Estados Depressivos e Ansiosos em uma Sociedade Líquida editor: Europub Jounal of Health Research, Portugal, pag 183, nov. 2022. https://doi.org/10.54747/ejhrv3n4-ed.esp.031 acesso em 17/04/2024 NICOLETTA, Monica Barreto Sterza. A Arteterapia como Recurso no Processo de Aprendizagem e Autoconhecimento. Revista de Arteterapia da AATESP, vol.7,N.2. São Paulo. 2016. Obtido pelo site https://www.aatesp.com.br/arquivos/revistas/revista_v07_n02.pdf acesso em 17/04/2024 LEITE, E. Dinâmica Evolutiva da Processo Criativo. In: VIRGOLIM, A. e Alencar, E. (Org.) Criatividade. Petrópolis: Vozes, 1994 Números Surpreendentes de como Usamos os Recursos Naturais. Obtido em https://exame.com/negocios/numeros-surpreendentes-de-como-usamos-os-recursos-naturais/ acesso em 08/04/24. Economia Circular: Uma Abordagem Geral no Contexto da Indústria 4.0. Obtido em https://www.portaldaindustria.com.br/publicacoes/2018/11/economia-circular-uma-abordagem-geral-no-contexto-da-industria-40/ acesso em 01/04/2024 WATSON, Carolyn Boyes, BRETON, Denise, PRANIS, KAY. Círculos em Movimento, Construindo uma Comunidade Escolar Restaurativa, Versão WEB, Bloco II/V https://www.circulosemmovimento.org.br/_files/ugd/e7dad6_ae023f8cc1b34d9fb010388dcd00076f.pdf WORLD HEALTH ORGANIZATION. Depression and Other Common Mental Disorders: Global Health Estimates. Geneva: World Health Organization; 2017. Licence: CC BY-NC-SA 3.0 IGO https://iris.who.int/bitstream/handle/10665/254610/WHO-MSD-MER-2017.2-eng.pdf;jsessionid=B6A50C84FE25D6553BE\n\nArquiteta e Urbanista com especialização em Direito Urbanístico em 2010, Especialização em Direito Registrário em 2014 ambas pela PUC Minas e Especialização em Arteterapia em 2024 pela Faculdade Líbano. Com formação em Cerâmica, Raku e Confecção de Esmaltes Cerâmicos pelo Liceu de Artes e Ofício de São Paulo em 1997 recebeu premiação de segundo lugar no Primeiro Salão da Mitologia – Deuses e Mortais na Câmara Municipal de São Paulo em 1996, Menção Honrosa no Concurso Pincéis Tigre no MuBE – Museu Brasileiro de Escultura em 1996 e participação no Salão Bunkyo em 1997. Expôs como ceramista na Feira de Artesanato de Embu das Artes. .",
+      "data_inicio": "2027-03-11",
+      "data_encerramento": "2027-04-29",
+      "local": "UMAPAZ Ibirapuera",
+      "endereco": "UMAPAZ Ibirapuera - Av. Quarto Centenário, 1268, Portão 7A.",
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-com-pandanos-juta-e-sing%C3%B4nio-1",
+      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe0dga5VeufCOpYABtc-2Q9mbf4i0nZANYyKCe5b0hSTYO_3g/viewform?usp=publish-editor",
+      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/62954608/cesta+pandanos+singonio_Cerise+Goldman+Batis.jpg/5428666f-7833-bc23-cc56-09cb841bc56b?version=1.0&t=1796729385097&imagePreview=1",
+      "modalidade": "presencial",
+      "fonte": "UMAPAZ",
+      "sessoes": [
+        {
+          "inicio": "2027-03-11T13:00:00-03:00",
+          "fim": "2027-03-11T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-com-pandanos-juta-e-sing%C3%B4nio-1",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe0dga5VeufCOpYABtc-2Q9mbf4i0nZANYyKCe5b0hSTYO_3g/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-18T13:00:00-03:00",
+          "fim": "2027-03-18T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-com-pandanos-juta-e-sing%C3%B4nio-1",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe0dga5VeufCOpYABtc-2Q9mbf4i0nZANYyKCe5b0hSTYO_3g/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-03-25T13:00:00-03:00",
+          "fim": "2027-03-25T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-com-pandanos-juta-e-sing%C3%B4nio-1",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe0dga5VeufCOpYABtc-2Q9mbf4i0nZANYyKCe5b0hSTYO_3g/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-01T13:00:00-03:00",
+          "fim": "2027-04-01T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-com-pandanos-juta-e-sing%C3%B4nio-1",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe0dga5VeufCOpYABtc-2Q9mbf4i0nZANYyKCe5b0hSTYO_3g/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-08T13:00:00-03:00",
+          "fim": "2027-04-08T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-com-pandanos-juta-e-sing%C3%B4nio-1",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe0dga5VeufCOpYABtc-2Q9mbf4i0nZANYyKCe5b0hSTYO_3g/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-15T13:00:00-03:00",
+          "fim": "2027-04-15T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-com-pandanos-juta-e-sing%C3%B4nio-1",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe0dga5VeufCOpYABtc-2Q9mbf4i0nZANYyKCe5b0hSTYO_3g/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-22T13:00:00-03:00",
+          "fim": "2027-04-22T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-com-pandanos-juta-e-sing%C3%B4nio-1",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe0dga5VeufCOpYABtc-2Q9mbf4i0nZANYyKCe5b0hSTYO_3g/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-04-29T13:00:00-03:00",
+          "fim": "2027-04-29T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-com-pandanos-juta-e-sing%C3%B4nio-1",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe0dga5VeufCOpYABtc-2Q9mbf4i0nZANYyKCe5b0hSTYO_3g/viewform?usp=publish-editor"
+        }
+      ]
     },
     {
       "id": "F001:1945",
@@ -5903,6 +6164,99 @@
           "gratuidade": false,
           "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2011?date=2027-05-03T22:30:00.000Z",
           "url_inscricao": "https://tickets.oneboxtds.com/complexoculturaljulioprestes/events/61245"
+        }
+      ]
+    },
+    {
+      "id": "F005:artesanato-sustentável-cestaria-na-técnica-do-8-3",
+      "nome": "Artesanato Sustentável – cestaria na técnica do 8",
+      "categoria": "Curso",
+      "descricao": "Objetivos Gerais: Promover um espaço de troca de experiências, reflexão e fomento da cultura popular, através da divulgação dos saberes ancestrais proporcionadas pela elaboração de peças manuais proporcionando a reflexão sobre o consumo trazendo ao debate a substituição de materiais derivados do petróleo por materiais naturais renováveis. Objetivos Específicos: Refletir sobre o consumo e fomentar o artesanato sustentável de modo a trazer uma alternativa de geração de renda sustentável para a população.\n\nAulas expositivas e práticas visando a construção de objetos manufaturados. Incursão ao Viveiro Manequinho Lopes para uma atividade de sensibilização ambiental e colheita sustentável de fibras.\n\nESMANHOTO, Elis; FONTANA, Lisiane Pancotti Fio de fibra de bananeira Instituto de Tecnologia do Paraná – TECPAR 17/11/2009 em https://sebrae.com.br/Sebrae/Portal%20Sebrae/SBRT/pdfs/15755_40720.pdf acesso em 18/06/24 BERARDI, Patricia Calicchio e ECCARD, Wilson Danilo de Carvalho. Economia Circular: Princípios e Conceitos.https://educacao-executiva.fgv.br/cursos/online/curta-media-duracaoonline/ economia-circular-principios-e-conceitos acesso em 29/05/24. FGV, São Paulo BAUDRILLARD, Jean. A Sociedade de Consumo. Lisboa, Portugal: Edições 70, LDA, 2019. BAUMAN, Zygmunt. Vida para Consumo: A Transformação das Pessoas em Mercadoria. 1a Edição. Rio de Janeiro: Zahar, 2022. UNITED NATIONS. UN Report: Time to Seize Opportunity, Tackle Challenge of e -Waste. 2019.https://www.unep.org/news-and-stories/press-release/un-report-time-seizeopportunity- tackle-challenge-e-waste acesso em 17/04/2024 GARCIA, Gisela. Economia Circular: Um Convite Urgente para a Transformação do Planeta. 2021. https://vidasimples.co/dinheiro/economia-circular-um-convite-urgente-para-atransformacao- do-planeta/#:~:text=transforma%C3%A7%C3%A3o%20do%20planeta- ,Economia%20circular%3A%20um%20convite%20urgente%20para%20a%20transforma%C3%A 7%C3%A3o%20do%20planeta,para%20um%20planeta%20mais%20sustent%C3%A1vel. Acesso em 11/07/24 GEBRIM, Patricia. Palavra de Criança: Coisas que Você Pode Aprender com a sua Criança Interior. 2a Edição. São Paulo: Editora Pensamento Cultrix, 2021. GUGGENHEIM, Davis, Uma Verdade Inconveniente 2006, Documentário disponível em https://www.youtube.com/watch?v=MwxMrnDkbPU acesso em 05/02/2024. BECK, Ceres Grehs, As múltiplas faces da comodificação e a constituição da crítica acerca das práticas de consumo contemporâneas, Ciências Sociais Unisinos, vol. 53, núm. 1, pp. 136-147, 2017 acesso https://www.redalyc.org/journal/938/93851195015/html/ em 05/02/2023 OSTROWER, Fayga. Criatividade e Processos de Criação. 30 Edição. Petrópolis: Vozes, 2014. PORFÍRIO, Francisco. Modernidade Líquida. https://mundoeducacao.uol.com.br/sociologia/modernidade-liquida.htm , acesso em 11/07/24 ALLESSANDRINI, Cristina Dias. Tramas Criadoras na Construção do “ser si mesmo”. São Paulo: Casa do Psicólogo, 1999. ALLESSANDRINI, Cristina Dias. Oficina Criativa e Psicopedagogia. São Paulo. Casa do Psicólogo, 1996. CAMPANHARO, C. V., de Oliveira, L. H. G., Zatta, A. C. C., Alvarenga, F. dos S., Vieira, I. M. C., Pires, M. R., Santos, G. B. R., & Meira, D. D. (2022). Fatores Causais de Estados Depressivos e Ansiosos em uma Sociedade Líquida editor: Europub Jounal of Health Research, Portugal, pag 183, nov. 2022. https://doi.org/10.54747/ejhrv3n4-ed.esp.031 acesso em 17/04/2024 NICOLETTA, Monica Barreto Sterza. A Arteterapia como Recurso no Processo de Aprendizagem e Autoconhecimento. Revista de Arteterapia da AATESP, vol.7,N.2. São Paulo. 2016. Obtido pelo site https://www.aatesp.com.br/arquivos/revistas/revista_v07_n02.pdf acesso em 17/04/2024 LEITE, E. Dinâmica Evolutiva da Processo Criativo. In: VIRGOLIM, A. e Alencar, E. (Org.) Criatividade. Petrópolis: Vozes, 1994 Números Surpreendentes de como Usamos os Recursos Naturais. Obtido em https://exame.com/negocios/numeros-surpreendentes-de-como-usamos-os-recursosnaturais/ acesso em 08/04/24. Economia Circular: Uma Abordagem Geral no Contexto da Indústria 4.0. Obtido em https://www.portaldaindustria.com.br/publicacoes/2018/11/economia-circular-umaabordagem- geral-no-contexto-da-industria-40/ acesso em 01/04/2024 WATSON, Carolyn Boyes, BRETON, Denise, PRANIS, KAY. Círculos em Movimento, Construindo uma Comunidade Escolar Restaurativa, Versão WEB, Bloco II/V https://www.circulosemmovimento.org.br/_files/ugd/e7dad6_ae023f8cc1b34d9fb010388 dcd00076f.pdf WORLD HEALTH ORGANIZATION. Depression and Other Common Mental Disorders: Global Health Estimates. Geneva: World Health Organization; 2017. Licence: CC BY-NCSA 3.0 IGO https://iris.who.int/bitstream/handle/10665/254610/WHO-MSD-MER-2017.2- eng.pdf;jsessionid=B6A50C84FE25D6553BEAE781\n\nArquiteta e Urbanista com especialização em Direito Urbanístico em 2010, Especialização em Direito Registrário em 2014 ambas pela PUC Minas e Especialização em Arteterapia em 2024 pela Faculdade Líbano. Com formação em Cerâmica, Raku e Confecção de Esmaltes Cerâmicos pelo Liceu de Artes e Ofício de São Paulo em 1997 recebeu premiação de segundo lugar no Primeiro Salão da Mitologia – Deuses e Mortais na Câmara Municipal de São Paulo em 1996, Menção Honrosa no Concurso Pincéis Tigre no MuBE – Museu Brasileiro de Escultura em 1996 e participação no Salão Bunkyo em 1997. Expôs como ceramista na Feira de Artesanato de Embu das Artes.",
+      "data_inicio": "2027-05-06",
+      "data_encerramento": "2027-07-01",
+      "local": "UMAPAZ Ibirapuera",
+      "endereco": "UMAPAZ Ibirapuera - Av. Quarto Centenário, 1268, Portão 7A.",
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor",
+      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/63189793/t%C3%A9cnica+do+8_Cerise+Goldman+Batis.jpeg/b8f7fe68-df4a-082e-2c23-12fbc7a16d0a?version=1.0&t=1796729413843&imagePreview=1",
+      "modalidade": "presencial",
+      "fonte": "UMAPAZ",
+      "sessoes": [
+        {
+          "inicio": "2027-05-06T13:00:00-03:00",
+          "fim": "2027-05-06T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-13T13:00:00-03:00",
+          "fim": "2027-05-13T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-20T13:00:00-03:00",
+          "fim": "2027-05-20T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-05-27T13:00:00-03:00",
+          "fim": "2027-05-27T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-06-03T13:00:00-03:00",
+          "fim": "2027-06-03T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-06-10T13:00:00-03:00",
+          "fim": "2027-06-10T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-06-17T13:00:00-03:00",
+          "fim": "2027-06-17T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-06-24T13:00:00-03:00",
+          "fim": "2027-06-24T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor"
+        },
+        {
+          "inicio": "2027-07-01T13:00:00-03:00",
+          "fim": "2027-07-01T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/artesanato-sustent%C3%A1vel-cestaria-na-t%C3%A9cnica-do-8-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdagXuoFLv0UoSTepQoFSjpi_THUss1mzjZtAswZzvC9lb5xA/viewform?usp=publish-editor"
         }
       ]
     },
@@ -7674,5 +8028,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-08T10:02:44.465+00:00"
+  "publicado_em": "2026-12-09T10:03:38.815+00:00"
 }
