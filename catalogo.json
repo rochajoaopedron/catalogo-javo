@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-10T09:56:14.974099+00:00",
+  "atualizado_em": "2026-12-11T09:55:41.213397+00:00",
   "eventos": [
     {
       "id": "F007:/programacao/exposicoes/beatriz-milhazes",
@@ -711,26 +711,6 @@
       "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/35820800/01.12+-+Mostra+UMAPAZ+Fabiano+Apce+-+O+que+permanece.jpg/834425bb-07b6-b672-7517-0ea0b9237df8?version=1.0&t=1795438096691&imagePreview=1",
       "modalidade": "presencial",
       "fonte": "UMAPAZ",
-      "sessoes": []
-    },
-    {
-      "id": "F007:/programacao/cursos/formacao/encontros-de-formacao-para-pessoas-educadoras-de-museus-2026",
-      "nome": "Encontros de formação para pessoas educadoras de museus 2026",
-      "categoria": "Formação",
-      "descricao": "Aulas com artistas e educadores  irão dialogar com as práticas educativas contemporâneas nos museus.",
-      "data_inicio": "2026-12-02",
-      "data_encerramento": "2026-12-10",
-      "local": "Edifício Pina Contemporânea",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://pinacoteca.org.br/programacao/cursos/formacao/encontros-de-formacao-para-pessoas-educadoras-de-museus-2026/",
-      "url_inscricao": null,
-      "url_imagem": "https://pinacoteca.org.br/wp-content/uploads/2026/11/20260704_LF_Pina_Uma-Obra_Pintura-sem-fim-113-1-520x400.jpg",
-      "modalidade": "presencial",
-      "fonte": "Pinacoteca",
       "sessoes": []
     },
     {
@@ -1513,35 +1493,6 @@
       ]
     },
     {
-      "id": "F005:anta-o-filme",
-      "nome": "ANTA - O FILME",
-      "categoria": "Vídeo",
-      "descricao": "\"Dirigido por João Marcos Rosa e produzido pela NITRO Histórias Visuais, ANTA – O FILME acompanha mais de três décadas de trabalho de Patrícia Medici na conservação da anta brasileira, espécie fundamental para o equilíbrio dos ecossistemas. À frente da Iniciativa Nacional para a Conservação da Anta Brasileira (INCAB), desenvolvida dentro do Instituto de Pesquisas Ecológicas (IPÊ), a pesquisadora construiu o mais longevo e abrangente programa de pesquisa sobre antas no mundo. Conhecida como “jardineira da floresta”, a anta desempenha um papel essencial na regeneração das paisagens brasileiras. Ao percorrer grandes territórios, o animal dispersa sementes e contribui para a manutenção da biodiversidade. A partir dessa espécie, o filme amplia seu olhar para as relações entre pessoas, territórios e natureza, revelando os desafios enfrentados pela conservação diante de ameaças como a fragmentação dos habitats, o avanço do desmatamento e os atropelamentos em rodovias. Para além de um documentário sobre uma espécie, ANTA – O FILME constrói um retrato das pessoas que dedicam suas vidas à preservação ambiental. Pesquisadores, assistentes de campo e comunidades locais aparecem na obra como parte de uma rede de cuidado e resistência que se mantém ao longo de décadas. SOBRE O IPÊ O IPÊ – Instituto de Pesquisas Ecológicas é uma organização brasileira sem fins lucrativos que trabalha pela conservação da biodiversidade do país, por meio de ciência, educação e negócios sustentáveis. Fundado em 1992, tem sede em Nazaré Paulista (São Paulo), onde também fica o seu centro de educação, a ESCAS – Escola Superior de Conservação Ambiental e Sustentabilidade. O IPÊ é responsável pelo plantio de mais de 12 milhões de árvores na Mata Atlântica, contribui diretamente para a conservação de seis espécies de fauna, promove a educação ambiental e capacita, em média, 15 mil pessoas por ano. Os projetos beneficiam mais de 200 famílias por meio de ações sustentáveis, do conhecimento sobre conservação socioambiental e da geração de renda. https://ipe.org.br SOBRE A INCAB-IPÊ A INCAB – Iniciativa Nacional para a Conservação da Anta Brasileira, é uma iniciativa nacional de longo prazo focada na pesquisa e conservação da anta brasileira em cinco biomas brasileiros onde a espécie é encontrada – Amazônia, Caatinga, Cerrado, Mata Atlântica e Pantanal. A INCAB-IPÊ é liderada pela conservacionista brasileira Dra. Patrícia Medici. Criada em 1996, a INCAB-IPÊ iniciou seus esforços na Mata Atlântica e, ao longo dos anos seguintes, expandiu suas ações para o Pantanal (2008), Cerrado (2015), Amazônia (2021) e Caatinga (2023). A INCAB-IPÊ é pioneira na pesquisa básica e aplicada voltada à ecologia, saúde e genética da anta, assim como na conservação dos habitats que esta necessita e mitigação das ameaças que afetam a conservação da espécie. Ao longo dos anos estabeleceu o maior bando de dados e biobanco do mundo sobre a anta. Além disso, a Iniciativa promove o envolvimento comunitário por meio da comunicação, do turismo científico, da educação ambiental e da ciência cidadã. SOBRE A NITRO A NITRO Histórias Visuais é uma produtora de conteúdo integrado (audiovisual, fotografia e outros conteúdos relacionados à comunicação) e a criação e execução de projetos culturais e educacionais, atuando em todo o Brasil. Um coletivo de “contadores de histórias”. Fundada em 2003, a NITRO Histórias Visuais deixou de ser uma agência de fotografia tradicional para se tornar uma produtora de conteúdo transmídia. Formado por antropólogos visuais, busca romper fronteiras e inovar no uso de técnicas, mídias, plataformas e valores para narrar visualmente histórias cotidianas e reais da sociedade. Buscamos contribuir para a construção da identidade e imagem de pessoas, empresas, organizações públicas e sociais e territórios do Brasil contemporâneo, contando histórias como forma de preservação da memória.\" (fonte: NITRO Histórias Visuais) Trailer ANTA - O FILME: https://vimeo.com/1195188109\n\n\"A exibição gratuita amplia o debate sobre a importância da conservação da biodiversidade brasileira e sobre o papel do audiovisual como ferramenta de sensibilização e educação ambiental. Ao transformar dados científicos, experiências de campo e histórias pessoais em narrativa cinematográfica, a obra aproxima o público dos desafios enfrentados por quem trabalha diariamente pela proteção da fauna e dos ecossistemas. Para João Marcos Rosa, o cinema permite revelar dimensões da conservação que muitas vezes permanecem invisíveis. Seu olhar, marcado pela experiência como fotógrafo e diretor dedicado à documentação da biodiversidade, busca aproximar o público das relações humanas construídas em torno da pesquisa e da preservação.\"(fonte: NITRO Histórias Visuais)\n\nFotógrafo e documentarista dedicado ao meio ambiente e à conservação da biodiversidade. Membro da International League of Conservation Photographers (ILCP), sócio da Nitro Histórias Visuais e colaborador da National Geographic. É diretor dos documentários “Mulheres na Conservação”, com Paulina Chamorro, e “Anta, o filme”. Autor de cinco livros, recebeu prêmios nacionais e internacionais e participou de exposições no Brasil e no exterior. Seu trabalho também integra publicações e campanhas de organizações que atuam na conservação ambiental. (fonte: https://abetasummit.com.br).\n\nConservacionista brasileira especializada na conservação da anta brasileira e seus habitats remanescentes no Brasil. É uma das fundadoras do IPÊ – Instituto de Pesquisas Ecológicas – e coordena, desde 1996, a Iniciativa Nacional para a Conservação da Anta Brasileira (INCAB). Doutora em Manejo de Biodiversidade pelo centro DICE da Universidade de Kent (Reino Unido), lidera o IUCN SSC Tapir Specialist Group desde 2000. É TED Fellow e Exploradora da National Geographic. Ao longo de sua carreira como conservacionista, foi celebrada com inúmeros prêmios internacionais. (fonte: https://abetasummit.com.br) .",
-      "data_inicio": "2026-12-10",
-      "data_encerramento": "2026-12-10",
-      "local": "UMAPAZ Ibirapuera",
-      "endereco": "Av. Quarto Centenário, 1268.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/anta-o-filme",
-      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLScGDj8BCJRiuv-l1xmzj-4Xc7juOiuHxzrUwXF0djSV75HAqw/viewform?usp=dialog",
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/35820800/10.12+-+ANTA+-+O+FILME.jpeg/6d190c65-030a-e9be-f36f-37ada1c7b81c?version=1.0&t=1792407605022&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-10T18:00:00-03:00",
-          "fim": "2026-12-10T22:00:00-03:00",
-          "local": "UMAPAZ Ibirapuera",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/anta-o-filme",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLScGDj8BCJRiuv-l1xmzj-4Xc7juOiuHxzrUwXF0djSV75HAqw/viewform?usp=dialog"
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:7638f5d5f721e134a330",
       "nome": "Criolo",
       "categoria": "Shows e espetáculos",
@@ -1579,141 +1530,6 @@
       ]
     },
     {
-      "id": "F003:27306",
-      "nome": "Movimento Imprevisto: Dança e cordas",
-      "categoria": "Concertos",
-      "descricao": "Movimento Imprevisto é o título de um encontro-celebração entre o Quarteto de Cordas e o Balé da Cidade. A ideia é que ambos Corpos Artísticos possam se encontrar poeticamente, sem preparações prévias, e produzir – ou vivenciar – uma estética de improviso e performance.\n\nPor um lado o Quarteto de Cordas se organiza com um repertório musical específico, por outro o elenco do Balé da Cidade, sob direção de Luiz Fernando Bongiovanni, organiza uma “caixa de ferramentas” de escuta, improviso e composição em tempo real. Dessa aventura, acontece Movimento Imprevisto, um lugar em que o público pode acompanhar um encontro único de artistas da música e do movimento.\n\nEntrada gratuita – Inscrição via formulário , a partir do  03 de dezembro a partir de 12h.",
-      "data_inicio": "2026-12-10",
-      "data_encerramento": "2026-12-10",
-      "local": "Praça das Artes",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://theatromunicipal.org.br/eventos/movimento-imprevisto-dialogo-entre-danca-e-cordas/",
-      "url_inscricao": null,
-      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/11/larissapaz-2-4-scaled.jpg",
-      "modalidade": "presencial",
-      "fonte": "Theatro Municipal",
-      "sessoes": [
-        {
-          "inicio": "2026-12-10T20:00:00-03:00",
-          "fim": null,
-          "local": "Praça das Artes",
-          "gratuidade": true,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/movimento-imprevisto-dialogo-entre-danca-e-cordas/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/o-ser-querido:o ser querido",
-      "nome": "O ser querido",
-      "categoria": "Cinema",
-      "descricao": "O aclamado cineasta Esteban Martínez, interpretado por Javier Bardem, é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.\n\nO longa fez parte da programação do Festival de Cannes deste ano.",
-      "data_inicio": "2026-12-10",
-      "data_encerramento": "2026-12-29",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/O-ser-querido_DSC5046_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-10T14:10:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-11T19:20:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-22T14:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-23T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-29T17:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/para-vigo-me-voy:para vigo me voy!",
-      "nome": "Para Vigo me voy!",
-      "categoria": "Cinema",
-      "descricao": "Um filme que mergulha na obra de Carlos Diegues, cineasta que retratou a história e o espírito do Brasil desde 1961. Trechos das obras são intercalados com entrevistas do diretor ao longo de 60 anos. A trajetória de seu cinema e de seu discurso é costurada com imagens inéditas da última filmagem de Diegues em Deus ainda é brasileiro , de uma sessão comentada de Bye Bye Brasil na favela do Vidigal e de um grande encontro do cineasta com companheiros de jornada.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
-      "data_inicio": "2026-12-10",
-      "data_encerramento": "2026-12-19",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Para-Vigo-me-voy_still_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-10T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-12T16:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-19T16:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:d231712a4ab74fd69930",
       "nome": "Sophia Chablau & Felipe Vaqueiro",
       "categoria": "Shows e espetáculos",
@@ -1738,120 +1554,6 @@
           "local": "Sesc 24 de Maio",
           "gratuidade": null,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=15",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F005:tintas-naturais-4",
-      "nome": "Tintas Naturais",
-      "categoria": "Oficina",
-      "descricao": "A oficina Tintas Naturais propõe uma vivência prática de educação ambiental por meio da produção artesanal de tintas utilizando pigmentos obtidos a partir de elementos vegetais, minerais e orgânicos presentes no cotidiano. A atividade busca aproximar os participantes dos processos tradicionais de obtenção de cores, estimulando a observação da natureza, a criatividade e a experimentação artística a partir de materiais simples e acessíveis. Ao longo da oficina serão apresentados exemplos de pigmentos naturais extraídos de elementos como urucum, cúrcuma, beterraba, café, terras, carvão, folhas e flores, demonstrando como diferentes materiais podem originar cores, tonalidades e texturas variadas. A proposta valoriza o aprendizado pela experiência, permitindo que os participantes produzam suas próprias tintas naturais e explorem suas possibilidades de aplicação em atividades artísticas e educativas. Além do aspecto criativo, a oficina busca despertar reflexões sobre as relações entre cultura, natureza, saberes tradicionais e os materiais utilizados em nosso cotidiano. A atividade está alinhada à linha programática Transição Agroecológica ao estimular a valorização dos recursos naturais, dos saberes populares e das práticas sustentáveis, utilizando uma linguagem acessível, participativa e adequada a diferentes públicos e faixas etárias.\n\nObjetivo Geral: Promover uma vivência prática de educação ambiental por meio da produção artesanal de tintas naturais, estimulando a criatividade, a experimentação artística, a observação da natureza e a valorização de materiais e saberes associados à produção tradicional de pigmentos. Objetivos Específicos: • Apresentar o conceito de tintas naturais e suas possibilidades de aplicação em atividades artísticas e educativas. • Demonstrar formas simples de obtenção de pigmentos a partir de elementos vegetais, minerais e orgânicos. • Produzir coletivamente tintas naturais utilizando materiais acessíveis e de baixo impacto ambiental. • Estimular a criatividade e a experimentação por meio da produção artística com tintas naturais. • Valorizar os conhecimentos tradicionais relacionados ao uso de pigmentos naturais. • Incentivar a observação das cores, formas e elementos presentes na natureza. • Promover reflexões sobre as relações entre arte, natureza, cultura e sustentabilidade. • Favorecer a convivência intergeracional e a troca de experiências por meio de uma atividade prática, colaborativa e acessível a diferentes públicos.\n\nA oficina será desenvolvida por meio de uma abordagem prática, participativa e vivencial, priorizando o aprendizado pela experiência e a experimentação artística com materiais de origem natural. A atividade terá início com uma breve apresentação dialogada sobre as tintas naturais, abordando exemplos históricos e contemporâneos de utilização de pigmentos vegetais, minerais e orgânicos, bem como suas possibilidades de aplicação em atividades artísticas, educativas e culturais. Em seguida, serão apresentados os materiais utilizados na oficina e demonstradas as etapas básicas de produção das tintas naturais, incluindo a preparação dos pigmentos, a mistura dos ingredientes e os cuidados relacionados ao armazenamento e utilização dos materiais produzidos. A maior parte da oficina será dedicada à experimentação prática, permitindo que os participantes produzam tintas naturais a partir de diferentes elementos, como urucum, cúrcuma, beterraba, café, terras, carvão, folhas e flores. Durante o processo, serão exploradas as variações de cores, tonalidades e texturas obtidas a partir de cada material. Após a produção das tintas, os participantes serão convidados a realizar experimentações artísticas livres, explorando as possibilidades expressivas dos pigmentos produzidos e compartilhando percepções sobre o processo de criação. Ao longo da atividade serão estimuladas reflexões sobre a diversidade de cores presentes na natureza, os saberes tradicionais relacionados ao uso de pigmentos naturais e as conexões entre arte, cultura e meio ambiente. A avaliação ocorrerá de forma contínua, considerando o envolvimento dos participantes nas atividades práticas, na experimentação artística e nas trocas de experiências promovidas durante a oficina. O encerramento contará com um momento de compartilhamento das produções, aprendizados e percepções construídas ao longo da atividade.\n\n• Materiais técnicos, experimentações e experiências de produção de tintas naturais utilizados pelo formador ao longo de sua trajetória em educação ambiental. • LORENZI, Harri. Plantas para Jardim no Brasil: Herbáceas, Arbustivas e Trepadeiras. • Saberes populares e tradicionais relacionados ao uso de pigmentos naturais, tinturas vegetais e materiais de origem mineral utilizados em práticas artísticas e artesanais.\n\nIvan de Araújo Soares é agroecólogo (IF-MG), educador socioambiental e articulador de projetos comunitários. Cofundador da Rede Mãos à Horta, atua há mais de uma década em iniciativas ligadas à agroecologia e à educação popular. Nos últimos anos tem desenvolvido e facilitado oficinas, cursos e formações sobre agroecologia urbana, segurança alimentar, mudanças climáticas, justiça ambiental e soluções baseadas na natureza, em parceria com instituições como FIOCRUZ, UNIFESP, UMAPAZ, Biblioteca Parque Villa-Lobos e Sesc. Sua atuação busca aproximar temas socioambientais complexos do cotidiano por meio de experiências práticas, acessíveis e participativas.",
-      "data_inicio": "2026-12-10",
-      "data_encerramento": "2026-12-10",
-      "local": "UMAPAZ Carmo",
-      "endereco": "Av. Afonso de Sampaio e Sousa, 951 – Itaquera - Parque do Carmo.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/tintas-naturais-4",
-      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdT264y-eo96_4XAsCxMcq8UdhyFfMrhDUwBOPoDfMDj9fN-w/viewform?usp=publish-editor",
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34472873/06+%281%29.08+-+tintas+naturais.png/8999e62d-a5fc-a6a9-58a1-8b840c67d781?version=1.0&t=1785932465383&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-10T13:00:00-03:00",
-          "fim": "2026-12-10T16:00:00-03:00",
-          "local": "UMAPAZ Carmo",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/tintas-naturais-4",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdT264y-eo96_4XAsCxMcq8UdhyFfMrhDUwBOPoDfMDj9fN-w/viewform?usp=publish-editor"
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/tudo-pode-ser-visto:tudo pode ser visto",
-      "nome": "Tudo pode ser visto",
-      "categoria": "Cinema",
-      "descricao": "Trinta e quatro dias antes de ser presa, Elizabeth Holmes, a famosa fundadora da empresa Theranos, do Vale do Silício, convida uma equipe de filmagem para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos.\n\nCom a promessa de realizar dezenas de exames a partir de uma única gota de sangue e um aparelho simples, a Theranos chegou a ser avaliada em cerca de US$ 9 bilhões, até ser dissolvida em 2018 após ser provado que a tecnologia não funcionava como anunciado. Em 2022, Holmes foi condenada por fraude eletrônica e conspiração para fraude.\n\nEssa é a primeira vez que a história, já retratada no documentário The Inventor (2019), de Alex Gibney, e na série The Dropout (2022), de Elizabeth Meriwether, conta com a participação da própria Elizabeth. A direção é de Nathan Fielder, da série O ensaio ( The Rehearsal ), e Lance Oppenheim, de Primetime ( 2026).",
-      "data_inicio": "2026-12-10",
-      "data_encerramento": "2026-12-29",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Tudo-pode-ser-visto_EH-TH_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-10T16:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-11T16:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-12T20:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-16T15:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T16:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-23T16:40:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-26T19:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-29T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
           "url_inscricao": null
         }
       ]
@@ -2021,6 +1723,59 @@
           "local": "Sesc Santana",
           "gratuidade": null,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=24",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/o-ser-querido:o ser querido",
+      "nome": "O ser querido",
+      "categoria": "Cinema",
+      "descricao": "O aclamado cineasta Esteban Martínez, interpretado por Javier Bardem, é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.\n\nO longa fez parte da programação do Festival de Cannes deste ano.",
+      "data_inicio": "2026-12-11",
+      "data_encerramento": "2026-12-29",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/O-ser-querido_DSC5046_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-11T19:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-22T14:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-23T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-29T17:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
           "url_inscricao": null
         }
       ]
@@ -2281,6 +2036,83 @@
           "gratuidade": false,
           "url_oficial": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
           "url_inscricao": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/tudo-pode-ser-visto:tudo pode ser visto",
+      "nome": "Tudo pode ser visto",
+      "categoria": "Cinema",
+      "descricao": "Trinta e quatro dias antes de ser presa, Elizabeth Holmes, a famosa fundadora da empresa Theranos, do Vale do Silício, convida uma equipe de filmagem para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos.\n\nCom a promessa de realizar dezenas de exames a partir de uma única gota de sangue e um aparelho simples, a Theranos chegou a ser avaliada em cerca de US$ 9 bilhões, até ser dissolvida em 2018 após ser provado que a tecnologia não funcionava como anunciado. Em 2022, Holmes foi condenada por fraude eletrônica e conspiração para fraude.\n\nEssa é a primeira vez que a história, já retratada no documentário The Inventor (2019), de Alex Gibney, e na série The Dropout (2022), de Elizabeth Meriwether, conta com a participação da própria Elizabeth. A direção é de Nathan Fielder, da série O ensaio ( The Rehearsal ), e Lance Oppenheim, de Primetime ( 2026).",
+      "data_inicio": "2026-12-11",
+      "data_encerramento": "2026-12-29",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Tudo-pode-ser-visto_EH-TH_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-11T16:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-12T20:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-16T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-18T16:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-23T16:40:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-26T19:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-29T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
         }
       ]
     },
@@ -2755,6 +2587,43 @@
           "local": "Itaú Cultural — 9º andar",
           "gratuidade": null,
           "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/para-vigo-me-voy:para vigo me voy!",
+      "nome": "Para Vigo me voy!",
+      "categoria": "Cinema",
+      "descricao": "Um filme que mergulha na obra de Carlos Diegues, cineasta que retratou a história e o espírito do Brasil desde 1961. Trechos das obras são intercalados com entrevistas do diretor ao longo de 60 anos. A trajetória de seu cinema e de seu discurso é costurada com imagens inéditas da última filmagem de Diegues em Deus ainda é brasileiro , de uma sessão comentada de Bye Bye Brasil na favela do Vidigal e de um grande encontro do cineasta com companheiros de jornada.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
+      "data_inicio": "2026-12-12",
+      "data_encerramento": "2026-12-19",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Para-Vigo-me-voy_still_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-12T16:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-19T16:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
           "url_inscricao": null
         }
       ]
@@ -4416,6 +4285,35 @@
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=20",
           "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F003:21966",
+      "nome": "Corpo Sonoro",
+      "categoria": "Música",
+      "descricao": "Sob a regência de Wagner Polistchuk, a Orquestra Experimental de Repertório apresenta Corpo Sonoro , concerto que explora as relações entre música, corpo e movimento. O programa inclui a estreia mundial de uma obra para percussão corporal e orquestra de Heri Brandino, encomendada pela OER e dedicada a Naná Vasconcelos; Mulheres de Picasso , de Alexandre Guerra, com a participação de oito bailarinas da Escola de Dança de São Paulo; e a Sinfonia nº 1, Balé para Orquestra , da compositora norte-americana Cindy McTee, marcada pela diversidade rítmica e pela expressividade instrumental.",
+      "data_inicio": "2026-12-20",
+      "data_encerramento": "2026-12-20",
+      "local": "Theatro Municipal",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": false,
+      "preco_minimo": 13.0,
+      "preco_maximo": 50.0,
+      "url_oficial": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
+      "url_inscricao": "https://theatromunicipalsp.byinti.com/#/event/orquestra-experimental-corpo-sonoro",
+      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/06/084_rafael-salvador_cr7_6435.jpg",
+      "modalidade": "presencial",
+      "fonte": "Theatro Municipal",
+      "sessoes": [
+        {
+          "inicio": "2026-12-20T11:00:00-03:00",
+          "fim": null,
+          "local": "Theatro Municipal",
+          "gratuidade": false,
+          "url_oficial": "https://theatromunicipal.org.br/eventos/corpo-sonoro/",
+          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/event/orquestra-experimental-corpo-sonoro"
         }
       ]
     },
@@ -7711,5 +7609,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-10T09:58:23.025+00:00"
+  "publicado_em": "2026-12-11T09:57:41.856+00:00"
 }
