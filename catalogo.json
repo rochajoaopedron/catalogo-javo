@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-11T09:55:41.213397+00:00",
+  "atualizado_em": "2026-12-12T10:00:30.800737+00:00",
   "eventos": [
     {
       "id": "F007:/programacao/exposicoes/beatriz-milhazes",
@@ -1617,80 +1617,6 @@
       ]
     },
     {
-      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
-      "nome": "Fiz um foguete imaginando que você vinha",
-      "categoria": "Cinema",
-      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-17",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-11T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-15T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-17T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F005:marcenaria-básica-através-de-materiais-reaproveitados-16",
-      "nome": "Marcenaria Básica Através de Materiais Reaproveitados",
-      "categoria": "Curso",
-      "descricao": "O curso tem como objetivo preparar os participantes para a prática da marcenaria a partir do reaproveitamento e da transformação de materiais descartados, como aparas de madeira, sobras de podas e madeiras descartadas em geral. Ao longo da formação, os alunos aprenderão a identificar diferentes tipos de madeira e materiais, realizar sua correta manipulação e utilizá-los na produção de novos objetos e peças. A proposta busca desenvolver conhecimentos e habilidades que possibilitem a geração de renda por meio do reaproveitamento de materiais, contribuindo simultaneamente para a redução de resíduos e a preservação do meio ambiente.\n\nCapacitar os participantes para a prática da marcenaria por meio do reaproveitamento de madeiras e outros materiais descartados, desenvolvendo habilidades de identificação, manipulação e transformação dos materiais, com foco na geração de renda e na preservação ambiental.\n\nArtesão com expertise em cortiça e sisal Tapeceiro especializado em couro. Oficial de marcenaria de 1985. Professor de Marcenaria do Centro de Proteção da Infância e Maternidade (CEPIM).",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-11",
-      "local": "UMAPAZ Previdência",
-      "endereco": "Rua Pedro Peccinini, 88.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/marcenaria-b%C3%A1sica-atrav%C3%A9s-de-materiais-reaproveitados-16",
-      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdIF-EP1YQBQUqNdqsk8GcjwGf4-uUXJb3R64g4RiWJm3wkng/viewform?usp=publish-editor",
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34472875/marcenaria_Luz+Antunes+Orlandel.jpg/7bd9781f-8a89-ab5d-dc3c-2c1dacffaec9?version=1.0&t=1788194054429&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-11T09:00:00-03:00",
-          "fim": "2026-12-11T11:45:00-03:00",
-          "local": "UMAPAZ Previdência",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/marcenaria-b%C3%A1sica-atrav%C3%A9s-de-materiais-reaproveitados-16",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSdIF-EP1YQBQUqNdqsk8GcjwGf4-uUXJb3R64g4RiWJm3wkng/viewform?usp=publish-editor"
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:a5fe4127383ab80ec4f0",
       "nome": "Migra: Os Avanços da Diversidade",
       "categoria": "Shows e espetáculos",
@@ -1728,112 +1654,6 @@
       ]
     },
     {
-      "id": "F013:/filme/o-ser-querido:o ser querido",
-      "nome": "O ser querido",
-      "categoria": "Cinema",
-      "descricao": "O aclamado cineasta Esteban Martínez, interpretado por Javier Bardem, é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.\n\nO longa fez parte da programação do Festival de Cannes deste ano.",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-29",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/O-ser-querido_DSC5046_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-11T19:20:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-22T14:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-23T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-29T17:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/os-demonios:os demônios",
-      "nome": "Os demônios",
-      "categoria": "Cinema",
-      "descricao": "Na França do século XVII, o padre Urbain Grandier entra em conflito com autoridades políticas e religiosas. Acusado de bruxaria em meio a uma crise num convento, torna-se alvo de manipulação, perseguição e violência.\n\nCondenado pelo Vaticano desde o lançamento, o filme teve as exibições no Festival de Veneza, onde Russell recebeu o prêmio de Melhor Diretor, restritas à imprensa. Depois disso, circulou em cópias mutiladas por cortes e censura. A nova restauração em 4K, na versão do diretor, estreou em 2026 no Festival de Cannes.\n\n“Na época em que fiz Os demônios , eu era um católico devoto e seguro da minha fé. Sabia que não estava fazendo um filme pornográfico. Longe disso”, declara Russell em um suplemento de 1995 sobre censura cinematográfica da revista Sight and Soun d. “Na verdade, o filme tinha a bênção dos jesuítas. Até hoje ele é ensinado na Universidade Loyola, em Chicago, como um bom filme católico. Pessoalmente, embora eu não seja um animal político, sempre vi Os demônios como o meu único filme político. Para mim, era sobre lavagem cerebral, sobre o Estado assumindo o controle. O filme se baseia inteiramente na peça The Devils , de John Whiting, e nos escritos de Aldous Huxley. Huxley não era, de forma alguma, um sensacionalista: era um historiador de certo renome.”\n\n“Quando o filme foi lançado na Grã-Bretanha, houve quem o achasse ‘repugnante’. Minha resposta era que eu sabia que aquele acontecimento era repugnante desde o início. Eu apenas o filmei. Estilizei, evidentemente, porque não acredito em filmar cidades antigas como um amontoado de pedras velhas cobertas de musgo. Para as pessoas que viviam em Loudun naquela época, a cidade não era antiga, era uma cidade moderna. Sei que a estilização desconcertou algumas pessoas, embora muitas das coisas realmente estranhas a que se opuseram, como o batom verde, fossem totalmente fiéis aos fatos. Na verdade, tivemos de colocar um aviso no início do filme, daqueles letreiros rolantes, antiquados e terríveis de A ilha do tesouro , que dizia: ‘Os acontecimentos que você está prestes a ver realmente aconteceram…’”\n\nDepoimento do diretor Ken Russell (na íntegra, em inglês) ►\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/os-demonios/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/The-devils_1920x1080_-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-11T22:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T22:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-27T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/os-demonios/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:f09d2ef43938c2257257",
       "nome": "PRAED (Suíça/Líbano)",
       "categoria": "Shows e espetáculos",
@@ -1863,35 +1683,6 @@
       ]
     },
     {
-      "id": "F005:papel-sementes-4",
-      "nome": "Papel sementes",
-      "categoria": "Oficina",
-      "descricao": "A oficina Papel Semente propõe uma vivência prática de educação ambiental por meio da produção artesanal de papel reciclado com sementes, articulando criatividade, reaproveitamento de materiais e reflexão sobre os ciclos da natureza. A atividade busca apresentar aos participantes uma alternativa simples e acessível para a reutilização de papéis descartados, demonstrando como resíduos cotidianos podem ser transformados em novos materiais com potencial educativo, artístico e ecológico. Além de conhecer o processo de fabricação do papel semente, os participantes terão contato com exemplos de aplicações utilizadas em convites, cartões, brindes, ações educativas e campanhas socioambientais, compreendendo como pequenas iniciativas podem contribuir para a redução de resíduos e para a valorização das sementes e da biodiversidade. A oficina prioriza a experimentação prática e o aprendizado pela experiência, estimulando a criatividade, a manualidade e a troca de conhecimentos entre diferentes gerações. Ao longo do processo, os participantes produzirão suas próprias folhas de papel semente utilizando papel reciclado e sementes de pequeno porte, conhecendo todas as etapas necessárias para sua confecção.\n\nComo parte da atividade, cada participante receberá exemplares de papel semente previamente preparados para levar para casa, possibilitando a continuidade da experiência após o encerramento da oficina. A proposta está alinhada à linha programática Transição Agroecológica ao promover reflexões sobre reaproveitamento de recursos, biodiversidade, sementes e relações mais sustentáveis entre sociedade e natureza, utilizando uma linguagem acessível, lúdica e participativa.\n\nObjetivo Geral: Promover uma vivência prática de educação ambiental por meio da produção artesanal de papel semente, estimulando o reaproveitamento de materiais, a criatividade, a manualidade e a reflexão sobre os ciclos da natureza e a valorização das sementes. Objetivos Específicos: • Apresentar o conceito de papel semente, sua origem, aplicações e potencial educativo. • Demonstrar possibilidades de reaproveitamento de papéis descartados por meio de processos artesanais simples e acessíveis. • Desenvolver habilidades práticas relacionadas à produção artesanal de papel reciclado. • Produzir coletivamente folhas de papel semente utilizando sementes de pequeno porte. • Estimular a criatividade e a experimentação por meio da confecção de materiais artesanais com finalidade ecológica. • Promover reflexões sobre consumo, reaproveitamento de recursos e redução da geração de resíduos. • Valorizar a importância das sementes e da biodiversidade como elementos fundamentais para a manutenção da vida. • Incentivar práticas sustentáveis que possam ser reproduzidas em ambientes domésticos, escolares, comunitários e institucionais. • Favorecer a convivência intergeracional e a troca de conhecimentos por meio de uma atividade prática, colaborativa e acessível a diferentes públicos.\n\nA oficina será desenvolvida por meio de uma abordagem prática, participativa e vivencial, priorizando o aprendizado pela experiência e a construção coletiva do conhecimento. A proposta busca demonstrar, de forma simples e acessível, como materiais que normalmente seriam descartados podem ser transformados em novos produtos com potencial educativo, artístico e ambiental. A atividade terá início com uma breve apresentação dialogada sobre o papel semente, abordando sua origem, aplicações, possibilidades de uso e exemplos inspiradores de iniciativas que utilizam a técnica em convites, cartões, materiais educativos e ações de sensibilização ambiental.\n\nApós a contextualização inicial, os participantes serão apresentados aos materiais, ferramentas e etapas necessárias para a produção artesanal do papel semente. Em seguida, será realizada uma demonstração prática do processo, permitindo a visualização das técnicas de preparo da polpa de papel, moldagem das folhas e incorporação das sementes. A maior parte da oficina será dedicada à experimentação prática, na qual os participantes produzirão coletivamente suas próprias folhas de papel semente utilizando papel reciclado e sementes de pequeno porte. Durante o processo, serão estimuladas conversas sobre reaproveitamento de materiais, redução de resíduos, biodiversidade e possibilidades de aplicação da técnica em diferentes contextos. Como o processo de secagem demanda tempo superior à duração da oficina, os participantes poderão retirar posteriormente os papéis produzidos junto à UMAPAZ Parque do Carmo. Além disso, cada participante receberá exemplares de papel semente previamente preparados, possibilitando levar a experiência para casa e realizar o plantio das sementes incorporadas ao material. A avaliação ocorrerá de forma contínua, considerando o envolvimento dos participantes nas atividades práticas, nas trocas de experiências e nas reflexões desenvolvidas ao longo da oficina. O encerramento contará com um momento de compartilhamento das produções, dúvidas, aprendizados e percepções construídas durante a atividade.\n\n• Materiais técnicos e experiências de produção artesanal de papel reciclado e papel semente utilizados pelo formador ao longo de sua trajetória em educação ambiental.",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-11",
-      "local": "UMAPAZ Carmo",
-      "endereco": "Av. Afonso de Sampaio e Sousa, 951 – Itaquera - Parque do Carmo.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/papel-sementes-4",
-      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe1KcPXFNsiP40FyHz7I-Esh1c-lBNVt_nOJS1HUdxQpEyQeQ/viewform?usp=publish-editor",
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34472873/13.08+-+Papel+Sementes.png/43cf5c15-d832-1bd5-1e30-5b98403d9bdf?version=1.0&t=1785335758512&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-11T13:00:00-03:00",
-          "fim": "2026-12-11T16:00:00-03:00",
-          "local": "UMAPAZ Carmo",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/papel-sementes-4",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe1KcPXFNsiP40FyHz7I-Esh1c-lBNVt_nOJS1HUdxQpEyQeQ/viewform?usp=publish-editor"
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:81411faa3fa90aeda9ef",
       "nome": "Preto Soul",
       "categoria": "Shows e espetáculos",
@@ -1916,35 +1707,6 @@
           "local": "Sesc Campo Limpo",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=16",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F003:28004",
-      "nome": "Quarteto na Biblioteca Brasiliana",
-      "categoria": "Música",
-      "descricao": "O Quarteto de Cordas da Cidade se apresenta no dia 9 de dezembro, às 12h, na Biblioteca Brasiliana Guita e José Mindlin, na USP. Dedicado à música brasileira, o programa reúne obras de Hercules Gomes, Silvia Goes e Márcio Giachetta, com referências a ritmos populares e à diversidade musical do país. Entre os destaques está Dos igarapés aos pampas , composição em homenagem aos 90 anos do Quarteto.",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-11",
-      "local": "Outros",
-      "endereco": null,
-      "cidade": null,
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
-      "url_inscricao": null,
-      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/12/larissapaz-2-4-scaled.jpg",
-      "modalidade": null,
-      "fonte": "Theatro Municipal",
-      "sessoes": [
-        {
-          "inicio": "2026-12-11T12:00:00-03:00",
-          "fim": null,
-          "local": "Outros",
-          "gratuidade": true,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/quarteto-na-biblioteca-brasiliana/",
           "url_inscricao": null
         }
       ]
@@ -1998,14 +1760,6 @@
       "fonte": "Theatro Municipal",
       "sessoes": [
         {
-          "inicio": "2026-12-11T20:00:00-03:00",
-          "fim": null,
-          "local": "Theatro Municipal",
-          "gratuidade": false,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
-          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
-        },
-        {
           "inicio": "2026-12-12T15:00:00-03:00",
           "fim": null,
           "local": "Theatro Municipal",
@@ -2036,112 +1790,6 @@
           "gratuidade": false,
           "url_oficial": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
           "url_inscricao": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/tudo-pode-ser-visto:tudo pode ser visto",
-      "nome": "Tudo pode ser visto",
-      "categoria": "Cinema",
-      "descricao": "Trinta e quatro dias antes de ser presa, Elizabeth Holmes, a famosa fundadora da empresa Theranos, do Vale do Silício, convida uma equipe de filmagem para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos.\n\nCom a promessa de realizar dezenas de exames a partir de uma única gota de sangue e um aparelho simples, a Theranos chegou a ser avaliada em cerca de US$ 9 bilhões, até ser dissolvida em 2018 após ser provado que a tecnologia não funcionava como anunciado. Em 2022, Holmes foi condenada por fraude eletrônica e conspiração para fraude.\n\nEssa é a primeira vez que a história, já retratada no documentário The Inventor (2019), de Alex Gibney, e na série The Dropout (2022), de Elizabeth Meriwether, conta com a participação da própria Elizabeth. A direção é de Nathan Fielder, da série O ensaio ( The Rehearsal ), e Lance Oppenheim, de Primetime ( 2026).",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-29",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Tudo-pode-ser-visto_EH-TH_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-11T16:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-12T20:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-16T15:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T16:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-23T16:40:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-26T19:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-29T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F006:visita:jesús soto",
-      "nome": "Visita mediada: Jesús Soto",
-      "categoria": "Visita mediada",
-      "descricao": "Nesta visita à exposição de Jesús Soto, a equipe do MASP convida o grupo a observar como as obras mudam conforme o visitante se desloca. O percurso abre espaço para conversar sobre movimento e percepção. O encontro acontece na entrada da exposição, mediante reserva.",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-11",
-      "local": "MASP",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://masp.org.br/visite",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "MASP",
-      "sessoes": [
-        {
-          "inicio": "2026-12-11T19:00:00-03:00",
-          "fim": null,
-          "local": "MASP",
-          "gratuidade": true,
-          "url_oficial": "https://masp.org.br/visite",
-          "url_inscricao": null
         }
       ]
     },
@@ -2653,6 +2301,75 @@
           "local": "IMS Paulista",
           "gratuidade": null,
           "url_oficial": "https://ims.com.br/filme/performance/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/tudo-pode-ser-visto:tudo pode ser visto",
+      "nome": "Tudo pode ser visto",
+      "categoria": "Cinema",
+      "descricao": "Trinta e quatro dias antes de ser presa, Elizabeth Holmes, a famosa fundadora da empresa Theranos, do Vale do Silício, convida uma equipe de filmagem para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos.\n\nCom a promessa de realizar dezenas de exames a partir de uma única gota de sangue e um aparelho simples, a Theranos chegou a ser avaliada em cerca de US$ 9 bilhões, até ser dissolvida em 2018 após ser provado que a tecnologia não funcionava como anunciado. Em 2022, Holmes foi condenada por fraude eletrônica e conspiração para fraude.\n\nEssa é a primeira vez que a história, já retratada no documentário The Inventor (2019), de Alex Gibney, e na série The Dropout (2022), de Elizabeth Meriwether, conta com a participação da própria Elizabeth. A direção é de Nathan Fielder, da série O ensaio ( The Rehearsal ), e Lance Oppenheim, de Primetime ( 2026).",
+      "data_inicio": "2026-12-12",
+      "data_encerramento": "2026-12-29",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Tudo-pode-ser-visto_EH-TH_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-12T20:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-16T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-18T16:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-23T16:40:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-26T19:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-29T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
           "url_inscricao": null
         }
       ]
@@ -3276,6 +2993,43 @@
           "local": "Sesc 24 de Maio",
           "gratuidade": null,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=15",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
+      "nome": "Fiz um foguete imaginando que você vinha",
+      "categoria": "Cinema",
+      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
+      "data_inicio": "2026-12-15",
+      "data_encerramento": "2026-12-17",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-15T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-17T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
           "url_inscricao": null
         }
       ]
@@ -3909,6 +3663,51 @@
       ]
     },
     {
+      "id": "F013:/filme/os-demonios:os demônios",
+      "nome": "Os demônios",
+      "categoria": "Cinema",
+      "descricao": "Na França do século XVII, o padre Urbain Grandier entra em conflito com autoridades políticas e religiosas. Acusado de bruxaria em meio a uma crise num convento, torna-se alvo de manipulação, perseguição e violência.\n\nCondenado pelo Vaticano desde o lançamento, o filme teve as exibições no Festival de Veneza, onde Russell recebeu o prêmio de Melhor Diretor, restritas à imprensa. Depois disso, circulou em cópias mutiladas por cortes e censura. A nova restauração em 4K, na versão do diretor, estreou em 2026 no Festival de Cannes.\n\n“Na época em que fiz Os demônios , eu era um católico devoto e seguro da minha fé. Sabia que não estava fazendo um filme pornográfico. Longe disso”, declara Russell em um suplemento de 1995 sobre censura cinematográfica da revista Sight and Soun d. “Na verdade, o filme tinha a bênção dos jesuítas. Até hoje ele é ensinado na Universidade Loyola, em Chicago, como um bom filme católico. Pessoalmente, embora eu não seja um animal político, sempre vi Os demônios como o meu único filme político. Para mim, era sobre lavagem cerebral, sobre o Estado assumindo o controle. O filme se baseia inteiramente na peça The Devils , de John Whiting, e nos escritos de Aldous Huxley. Huxley não era, de forma alguma, um sensacionalista: era um historiador de certo renome.”\n\n“Quando o filme foi lançado na Grã-Bretanha, houve quem o achasse ‘repugnante’. Minha resposta era que eu sabia que aquele acontecimento era repugnante desde o início. Eu apenas o filmei. Estilizei, evidentemente, porque não acredito em filmar cidades antigas como um amontoado de pedras velhas cobertas de musgo. Para as pessoas que viviam em Loudun naquela época, a cidade não era antiga, era uma cidade moderna. Sei que a estilização desconcertou algumas pessoas, embora muitas das coisas realmente estranhas a que se opuseram, como o batom verde, fossem totalmente fiéis aos fatos. Na verdade, tivemos de colocar um aviso no início do filme, daqueles letreiros rolantes, antiquados e terríveis de A ilha do tesouro , que dizia: ‘Os acontecimentos que você está prestes a ver realmente aconteceram…’”\n\nDepoimento do diretor Ken Russell (na íntegra, em inglês) ►\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
+      "data_inicio": "2026-12-18",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/os-demonios/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/The-devils_1920x1080_-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-18T22:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-27T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-30T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/os-demonios/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F004:emcartaz:88b8b9aa84cdfec3ba70",
       "nome": "Teago Oliveira",
       "categoria": "Shows e espetáculos",
@@ -4487,6 +4286,51 @@
           "local": "IMS Paulista",
           "gratuidade": null,
           "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/o-ser-querido:o ser querido",
+      "nome": "O ser querido",
+      "categoria": "Cinema",
+      "descricao": "O aclamado cineasta Esteban Martínez, interpretado por Javier Bardem, é uma lenda tanto por seus filmes quanto por um passado de violência e excessos. Em seu novo projeto, ele oferece um papel à filha, Emilia, sob o pretexto de tentar salvar sua carreira estagnada como atriz. A convivência no set os reaproxima após anos de afastamento, mas inevitavelmente reabre velhas feridas que nunca cicatrizaram.\n\nO longa fez parte da programação do Festival de Cannes deste ano.",
+      "data_inicio": "2026-12-22",
+      "data_encerramento": "2026-12-29",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/O-ser-querido_DSC5046_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-22T14:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-23T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-29T17:45:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-ser-querido/",
           "url_inscricao": null
         }
       ]
@@ -7609,5 +7453,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-11T09:57:41.856+00:00"
+  "publicado_em": "2026-12-12T10:02:36.678+00:00"
 }
