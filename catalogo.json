@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-12T10:00:30.800737+00:00",
+  "atualizado_em": "2026-12-13T09:58:52.795909+00:00",
   "eventos": [
     {
       "id": "F007:/programacao/exposicoes/beatriz-milhazes",
@@ -1760,22 +1760,6 @@
       "fonte": "Theatro Municipal",
       "sessoes": [
         {
-          "inicio": "2026-12-12T15:00:00-03:00",
-          "fim": null,
-          "local": "Theatro Municipal",
-          "gratuidade": false,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
-          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
-        },
-        {
-          "inicio": "2026-12-12T20:00:00-03:00",
-          "fim": null,
-          "local": "Theatro Municipal",
-          "gratuidade": false,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
-          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
-        },
-        {
           "inicio": "2026-12-13T15:00:00-03:00",
           "fim": null,
           "local": "Theatro Municipal",
@@ -1897,72 +1881,6 @@
       ]
     },
     {
-      "id": "F012:/encontro-museus-memorias-traumaticas-reparacao-2-edicao",
-      "nome": "Encontro Museus, memórias traumáticas coletivas e reparação (2ª edição)",
-      "categoria": "Atividade cultural",
-      "descricao": "No dia 12 de dezembro o Museu do Ipiranga recebe a segunda edição do encontro Museus, memórias traumáticas coletivas e reparação . A atividade dá continuidade ao processo de escuta ativa iniciado em 2025, dedicado a discutir os desafios e as possibilidades de reparação de memórias traumáticas nos museus, especialmente nas exposições do Museu do Ipiranga.\n\nA partir das contribuições de profissionais convidados das áreas de museus, artes e psicologia, o encontro convida o público a refletir sobre o papel do Museu do Ipiranga e de outras instituições museais no debate público sobre histórias de luto, dor, violência, silenciamento e direitos humanos.\n\nO evento conta com apresentações de Luiza Kumagai, técnica em museologia, que aborda os memoriais da Covid-19; Gabriel Rovadoschi Barros, psicólogo, que discute a memorialização da tragédia da Boate Kiss, em Santa Maria; e Marília Bonas, historiadora e gestora cultural, que apresenta os aspectos de ação cidadã envolvidos em iniciativas de reparação.\n\nPela manhã, os participantes dialogam com os convidados sobre o tema. À tarde, visitam livremente as exposições do Museu e, ao final, compartilham suas experiências e impressões, relacionando-as às discussões iniciais.\n\nO encontro busca fomentar trocas fundamentais para a elaboração de práticas de reparação, participe!\n\nPartilha de impressões sobre o museu, sobre os museus e sobre memórias traumáticas. Discussão sobre caminhos e iniciativas reparadoras (im)possíveis.",
-      "data_inicio": "2026-12-12",
-      "data_encerramento": "2026-12-12",
-      "local": "Museu do Ipiranga",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://museudoipiranga.org.br/encontro-museus-memorias-traumaticas-reparacao-2-edicao/",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Museu do Ipiranga",
-      "sessoes": [
-        {
-          "inicio": "2026-12-12T10:00:00-03:00",
-          "fim": "2026-12-12T17:00:00-03:00",
-          "local": "Museu do Ipiranga",
-          "gratuidade": null,
-          "url_oficial": "https://museudoipiranga.org.br/encontro-museus-memorias-traumaticas-reparacao-2-edicao/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:espaço de convivência",
-      "nome": "Espaço de convivência",
-      "categoria": null,
-      "descricao": "Espaço de convivência O Itaú Cultural conta com um espaço de convivência aberto todos os finais de semana, das 11h às 18h, no 9º andar do Itaú Cultural. Além do acolhimento, o espaço conta com exibição do Cine Curtinhas (coleção da Itau Cultural Play com curtas-metragens de animação brasileiros, produzidos por artistas de diferentes regiões do país, que apresentam às crianças histórias, personagens e universos cheios de imaginação) e com oficinas voltadas ao público infantil.",
-      "data_inicio": "2026-12-12",
-      "data_encerramento": "2026-12-13",
-      "local": "Itaú Cultural — 9º andar",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-12T11:00:00-03:00",
-          "fim": "2026-12-12T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-13T11:00:00-03:00",
-          "fim": "2026-12-13T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:c67aa5f0f43ee395b28d",
       "nome": "Habitat de Dança: Experimento Cênico",
       "categoria": "Shows e espetáculos",
@@ -1987,43 +1905,6 @@
           "local": "Sesc Santo Amaro",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=24",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/i-love-boosters:i love boosters",
-      "nome": "I Love Boosters",
-      "categoria": "Cinema",
-      "descricao": "Uma equipe especializada em furtar lojas de roupas para revender a preços mais baixos escolhe como alvo uma implacável magnata da moda. É quase um serviço comunitário.\n\nPartindo do universo da moda para fazer uma crítica surrealista ao capitalismo, à exploração e à apropriação do trabalho, o mais novo filme do cineasta, rapper e ativista norte-americano Boots Riley inclui em seu elenco nomes como Keke Palmer, Naomi Ackie, Demi Moore e LaKeith Stanfield.\n\nEste filme integra a programação do Especial Novembro Negro 2026.",
-      "data_inicio": "2026-12-12",
-      "data_encerramento": "2026-12-18",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/i-love-boosters/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/10/I-LOVE-BOOSTERS_Still_04_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-12T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/i-love-boosters/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/i-love-boosters/",
           "url_inscricao": null
         }
       ]
@@ -2145,43 +2026,6 @@
       ]
     },
     {
-      "id": "F001:2008",
-      "nome": "Natal na Sala",
-      "categoria": null,
-      "descricao": "Concerto especial de Natal reúne o Coro da Osesp, a Orquestra Acadêmica da Osesp, o Coro Acadêmico da Osesp e os Coros Infantil e Juvenil da Osesp, sob regência de Kaique Stumpf, em um programa com obras corais e instrumentais inspiradas nas tradições natalinas.",
-      "data_inicio": "2026-12-12",
-      "data_encerramento": null,
-      "local": "Sala São Paulo",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": false,
-      "preco_minimo": 50.0,
-      "preco_maximo": 50.0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2008?date=2026-12-12T23:00:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56085",
-      "url_imagem": "https://docs.osesp.net.br/2026_ESP_06_KV_Natal_Assets_Site_beb524160c.jpg",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-12T20:00:00-03:00",
-          "fim": "2026-12-12T21:20:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2008?date=2026-12-12T23:00:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56085"
-        },
-        {
-          "inicio": "2026-12-13T18:00:00-03:00",
-          "fim": "2026-12-13T19:20:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2008?date=2026-12-13T21:00:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56085"
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:cc94b6ad6b505fe76836",
       "nome": "O Grande Perigo",
       "categoria": "Shows e espetáculos",
@@ -2206,170 +2050,6 @@
           "local": "Sesc Santo André",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=22",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:oficina boneco articulado",
-      "nome": "Oficina Boneco articulado",
-      "categoria": null,
-      "descricao": "Oficina Boneco articulado Ministrada pelo artista visual, grafiteiro e arte-educador Bruno Perê, a oficina convida o público a criar um boneco de madeira todo articulado e personalizado, estimulando a criatividade com cores e cada boneco ou boneca se tornará um personagem na mão dos participantes e que levarão pra casa.",
-      "data_inicio": "2026-12-12",
-      "data_encerramento": "2026-12-12",
-      "local": "Itaú Cultural — 9º andar",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-12T16:00:00-03:00",
-          "fim": null,
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/para-vigo-me-voy:para vigo me voy!",
-      "nome": "Para Vigo me voy!",
-      "categoria": "Cinema",
-      "descricao": "Um filme que mergulha na obra de Carlos Diegues, cineasta que retratou a história e o espírito do Brasil desde 1961. Trechos das obras são intercalados com entrevistas do diretor ao longo de 60 anos. A trajetória de seu cinema e de seu discurso é costurada com imagens inéditas da última filmagem de Diegues em Deus ainda é brasileiro , de uma sessão comentada de Bye Bye Brasil na favela do Vidigal e de um grande encontro do cineasta com companheiros de jornada.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
-      "data_inicio": "2026-12-12",
-      "data_encerramento": "2026-12-19",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Para-Vigo-me-voy_still_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-12T16:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-19T16:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/performance:performance",
-      "nome": "Performance",
-      "categoria": "Cinema",
-      "descricao": "Identidade como performance; cineasta e sujeito contaminados um pelo outro: o Cinema do IMS parte da estreia de Tudo pode ser visto para chegar a outras imagens que desconfiam de si mesmas.\n\nHoje considerado um clássico cult , Performance é o primeiro filme dirigido por Nicolas Roeg, que até ali era um diretor de fotografia de prestígio, junto ao autoproclamado “pintor que por acaso faz filmes” Donald Cammell. Uma vez terminado, ficou engavetado por dois anos pelos executivos da Warner Bros., que não sabiam exatamente o que fazer com o filme.\n\nPerformance é ambientado na Londres dos anos 1960. James Fox interpreta Chas, um gângster bissexual em fuga, que tenta se disfarçar para conseguir sair da Inglaterra. Chas encontra uma enorme casa em Notting Hill ocupada por Turner (interpretado por Mick Jagger), um ex-astro do pop em declínio.\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
-      "data_inicio": "2026-12-12",
-      "data_encerramento": "2026-12-12",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/performance/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Performance3_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-12T18:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/performance/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/tudo-pode-ser-visto:tudo pode ser visto",
-      "nome": "Tudo pode ser visto",
-      "categoria": "Cinema",
-      "descricao": "Trinta e quatro dias antes de ser presa, Elizabeth Holmes, a famosa fundadora da empresa Theranos, do Vale do Silício, convida uma equipe de filmagem para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos.\n\nCom a promessa de realizar dezenas de exames a partir de uma única gota de sangue e um aparelho simples, a Theranos chegou a ser avaliada em cerca de US$ 9 bilhões, até ser dissolvida em 2018 após ser provado que a tecnologia não funcionava como anunciado. Em 2022, Holmes foi condenada por fraude eletrônica e conspiração para fraude.\n\nEssa é a primeira vez que a história, já retratada no documentário The Inventor (2019), de Alex Gibney, e na série The Dropout (2022), de Elizabeth Meriwether, conta com a participação da própria Elizabeth. A direção é de Nathan Fielder, da série O ensaio ( The Rehearsal ), e Lance Oppenheim, de Primetime ( 2026).",
-      "data_inicio": "2026-12-12",
-      "data_encerramento": "2026-12-29",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Tudo-pode-ser-visto_EH-TH_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-12T20:45:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-16T15:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T16:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-23T16:40:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-26T19:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-29T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
           "url_inscricao": null
         }
       ]
@@ -2644,6 +2324,35 @@
       ]
     },
     {
+      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:espaço de convivência",
+      "nome": "Espaço de convivência",
+      "categoria": null,
+      "descricao": "Espaço de convivência O Itaú Cultural conta com um espaço de convivência aberto todos os finais de semana, das 11h às 18h, no 9º andar do Itaú Cultural. Além do acolhimento, o espaço conta com exibição do Cine Curtinhas (coleção da Itau Cultural Play com curtas-metragens de animação brasileiros, produzidos por artistas de diferentes regiões do país, que apresentam às crianças histórias, personagens e universos cheios de imaginação) e com oficinas voltadas ao público infantil.",
+      "data_inicio": "2026-12-13",
+      "data_encerramento": "2026-12-13",
+      "local": "Itaú Cultural — 9º andar",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "Itaú Cultural",
+      "sessoes": [
+        {
+          "inicio": "2026-12-13T11:00:00-03:00",
+          "fim": "2026-12-13T18:00:00-03:00",
+          "local": "Itaú Cultural — 9º andar",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F009:parceiro:f9e4ee5f-9c7a-486f-954d-b592b01396b7:harunami & raízes do japão: a florada de ipês e cerejeiras",
       "nome": "HARUnami & Raízes do Japão: a florada de ipês e cerejeiras",
       "categoria": "Música",
@@ -2669,6 +2378,35 @@
           "gratuidade": null,
           "url_oficial": "https://www.sesisp.org.br/evento/f9e4ee5f-9c7a-486f-954d-b592b01396b7/harunami-raizes-do-japao-a-florada-de-ipes-e-cerejeiras",
           "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F001:2008",
+      "nome": "Natal na Sala",
+      "categoria": null,
+      "descricao": "Concerto especial de Natal reúne o Coro da Osesp, a Orquestra Acadêmica da Osesp, o Coro Acadêmico da Osesp e os Coros Infantil e Juvenil da Osesp, sob regência de Kaique Stumpf, em um programa com obras corais e instrumentais inspiradas nas tradições natalinas.",
+      "data_inicio": "2026-12-13",
+      "data_encerramento": null,
+      "local": "Sala São Paulo",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": false,
+      "preco_minimo": 50.0,
+      "preco_maximo": 50.0,
+      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2008?date=2026-12-13T21:00:00.000Z",
+      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56085",
+      "url_imagem": "https://docs.osesp.net.br/2026_ESP_06_KV_Natal_Assets_Site_beb524160c.jpg",
+      "modalidade": "presencial",
+      "fonte": "Sala São Paulo",
+      "sessoes": [
+        {
+          "inicio": "2026-12-13T18:00:00-03:00",
+          "fim": "2026-12-13T19:20:00-03:00",
+          "local": "Sala São Paulo",
+          "gratuidade": false,
+          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2008?date=2026-12-13T21:00:00.000Z",
+          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56085"
         }
       ]
     },
@@ -3298,6 +3036,67 @@
       ]
     },
     {
+      "id": "F013:/filme/tudo-pode-ser-visto:tudo pode ser visto",
+      "nome": "Tudo pode ser visto",
+      "categoria": "Cinema",
+      "descricao": "Trinta e quatro dias antes de ser presa, Elizabeth Holmes, a famosa fundadora da empresa Theranos, do Vale do Silício, convida uma equipe de filmagem para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos.\n\nCom a promessa de realizar dezenas de exames a partir de uma única gota de sangue e um aparelho simples, a Theranos chegou a ser avaliada em cerca de US$ 9 bilhões, até ser dissolvida em 2018 após ser provado que a tecnologia não funcionava como anunciado. Em 2022, Holmes foi condenada por fraude eletrônica e conspiração para fraude.\n\nEssa é a primeira vez que a história, já retratada no documentário The Inventor (2019), de Alex Gibney, e na série The Dropout (2022), de Elizabeth Meriwether, conta com a participação da própria Elizabeth. A direção é de Nathan Fielder, da série O ensaio ( The Rehearsal ), e Lance Oppenheim, de Primetime ( 2026).",
+      "data_inicio": "2026-12-16",
+      "data_encerramento": "2026-12-29",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Tudo-pode-ser-visto_EH-TH_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-16T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-18T16:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-23T16:40:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-26T19:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-29T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F001:1598",
       "nome": "A sinfonia da despedida de Mahler encerra a Temporada",
       "categoria": null,
@@ -3592,6 +3391,35 @@
           "local": "Sesc São Bento — Pátio Metrô São Bento – Colmeia",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=19",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/i-love-boosters:i love boosters",
+      "nome": "I Love Boosters",
+      "categoria": "Cinema",
+      "descricao": "Uma equipe especializada em furtar lojas de roupas para revender a preços mais baixos escolhe como alvo uma implacável magnata da moda. É quase um serviço comunitário.\n\nPartindo do universo da moda para fazer uma crítica surrealista ao capitalismo, à exploração e à apropriação do trabalho, o mais novo filme do cineasta, rapper e ativista norte-americano Boots Riley inclui em seu elenco nomes como Keke Palmer, Naomi Ackie, Demi Moore e LaKeith Stanfield.\n\nEste filme integra a programação do Especial Novembro Negro 2026.",
+      "data_inicio": "2026-12-18",
+      "data_encerramento": "2026-12-18",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/i-love-boosters/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/10/I-LOVE-BOOSTERS_Still_04_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-18T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/i-love-boosters/",
           "url_inscricao": null
         }
       ]
@@ -4047,6 +3875,35 @@
           "gratuidade": true,
           "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1742?date=2026-12-19T13:50:00.000Z",
           "url_inscricao": "https://tickets.oneboxtds.com/osesp/events"
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/para-vigo-me-voy:para vigo me voy!",
+      "nome": "Para Vigo me voy!",
+      "categoria": "Cinema",
+      "descricao": "Um filme que mergulha na obra de Carlos Diegues, cineasta que retratou a história e o espírito do Brasil desde 1961. Trechos das obras são intercalados com entrevistas do diretor ao longo de 60 anos. A trajetória de seu cinema e de seu discurso é costurada com imagens inéditas da última filmagem de Diegues em Deus ainda é brasileiro , de uma sessão comentada de Bye Bye Brasil na favela do Vidigal e de um grande encontro do cineasta com companheiros de jornada.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
+      "data_inicio": "2026-12-19",
+      "data_encerramento": "2026-12-19",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Para-Vigo-me-voy_still_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-19T16:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
+          "url_inscricao": null
         }
       ]
     },
@@ -7453,5 +7310,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-12T10:02:36.678+00:00"
+  "publicado_em": "2026-12-13T10:00:46.045+00:00"
 }
