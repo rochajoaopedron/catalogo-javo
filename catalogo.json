@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-13T09:58:52.795909+00:00",
+  "atualizado_em": "2026-12-14T09:58:44.683047+00:00",
   "eventos": [
     {
       "id": "F007:/programacao/exposicoes/beatriz-milhazes",
@@ -1741,43 +1741,6 @@
       ]
     },
     {
-      "id": "F003:26722",
-      "nome": "Tarsila, a brasileira",
-      "categoria": "Música",
-      "descricao": "A história tem início em 1922, quando Tarsila retorna de Paris para São Paulo e se aproxima do grupo modernista que transformaria a cultura brasileira. Entre encontros artísticos, descobertas criativas e o intenso romance com Oswald de Andrade, nasce uma das fases mais revolucionárias da arte nacional.\n\nA narrativa acompanha a vida entre São Paulo e Paris, os encontros com a vanguarda internacional, o surgimento do Movimento Antropofágico e a criação do Abaporu, obra máxima da colaboração artística entre Tarsila e Oswald.\n\nNa segunda parte, o espetáculo retrata a crise de 1929, a perda de sua fortuna, a separação de Oswald, sua viagem à União Soviética, a fase social de sua pintura e os desafios enfrentados durante o governo Vargas. Entre perdas pessoais, reinvenções e novas paixões, Tarsila encontra na arte e na espiritualidade caminhos para ressignificar sua trajetória.\n\nO resultado é um retrato emocionante de uma mulher que atravessou transformações profundas em sua vida e no Brasil, deixando uma obra que permanece viva, atual e fundamental para compreender a cultura brasileira.\n\nMais do que uma biografia musical, “Tarsila, a Brasileira” é uma celebração da criatividade nacional, da força transformadora da arte e do legado de uma mulher que ajudou a imaginar o Brasil moderno.",
-      "data_inicio": "2026-12-11",
-      "data_encerramento": "2026-12-13",
-      "local": "Theatro Municipal",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": false,
-      "preco_minimo": 30.0,
-      "preco_maximo": 420.0,
-      "url_oficial": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
-      "url_inscricao": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira",
-      "url_imagem": "https://theatromunicipal.org.br/wp-content/uploads/2026/10/creditos-paschoal-rodriguez-10-scaled.jpg",
-      "modalidade": "presencial",
-      "fonte": "Theatro Municipal",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T15:00:00-03:00",
-          "fim": null,
-          "local": "Theatro Municipal",
-          "gratuidade": false,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
-          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
-        },
-        {
-          "inicio": "2026-12-13T20:00:00-03:00",
-          "fim": null,
-          "local": "Theatro Municipal",
-          "gratuidade": false,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/tarsila-a-brasileira/",
-          "url_inscricao": "https://theatromunicipalsp.byinti.com/#/ticket/futureEvent/tarsila-a-brasileira"
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:44de2b5ec4dd18b87454",
       "nome": "Assombrinho",
       "categoria": "Shows e espetáculos",
@@ -2084,130 +2047,6 @@
       ]
     },
     {
-      "id": "F013:/eventos/paulista-cultural-2026:a cronologia feminina do choro",
-      "nome": "A cronologia feminina do choro",
-      "categoria": "Shows",
-      "descricao": "Show com Camila Silva Quinteto. Parte da Paulista Cultural. Entrada gratuita, lugares limitados.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "Centro Cultural Fiesp",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/eventos/paulista-cultural-2026/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2024/11/SELO_SOU_BLACKPNG_1200x675-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T11:00:00-03:00",
-          "fim": null,
-          "local": "Centro Cultural Fiesp",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/eventos/paulista-cultural-2026/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/alvorada-de-gloria:alvorada de glória",
-      "nome": "Alvorada de Glória",
-      "categoria": "Cinema",
-      "descricao": "Lygia e Nilo se aproximam quando ela elogia um disco gravado por ele, dando início a um romance. A relação é posta à prova quando Nilo se envolve nos conflitos militares que abalam São Paulo em 1924. Separados pelas circunstâncias históricas, é a música que mantém vivo o elo entre eles.\n\nA trilha sonora do filme pôde ser recomposta a partir de uma parceria entre a Cinemateca Brasileira, a plataforma Discografia Brasileira, do IMS, e os pesquisadores e colecionadores Heitor Victor, Edson Nogueira e Daniel Matulevicius.\n\nBlog do Cinema: Alvorada de glória , por Carlos Augusto Calil ►",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/alvorada-de-gloria/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/imagem_Alvorada-de-Gloria_1200x675-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T16:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/alvorada-de-gloria/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:ateliê com natureza: colagem com arte orgânica",
-      "nome": "Ateliê com natureza: colagem com arte orgânica",
-      "categoria": null,
-      "descricao": "Ateliê com natureza: colagem com arte orgânica Encerrando o ano, voltamos o olhar para a riqueza estética da natureza. A oficina incentiva a coleta e observação de pequenos elementos naturais — folhas secas, galhos finos e outras formas encontradas no entorno — para compor colagens que celebram textura, volume e organicidade. Mais que um exercício artístico, a atividade promove conexão com o ambiente, cuidado com o uso dos materiais e a percepção da beleza presente no que é simples. Uma forma sensível e poética de fechar o ciclo anual do Domingo em Família.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-20",
-      "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T11:00:00-03:00",
-          "fim": null,
-          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-20T11:00:00-03:00",
-          "fim": null,
-          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:ciclo de mangá infantil",
-      "nome": "Ciclo de mangá infantil",
-      "categoria": null,
-      "descricao": "Ciclo de mangá infantil A Japan House ocupa o Itaú Cultural com o Ciclo de Mangá Infantil. O projeto é um encontro de leitura coletiva e conversa livre. Um espaço de debate, troca de impressões em que as histórias em quadrinhos japonesas são analisadas, buscando falar sobre o imaginário japonês e o profundo diálogo entre o Japão de hoje e suas tradições, bem como com outras culturas.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "9º andar – Itaú Cultural",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T11:30:00-03:00",
-          "fim": null,
-          "local": "9º andar – Itaú Cultural",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
       "id": "F004:emcartaz:c5d9a8c4d722102fb533",
       "nome": "Coletivo Umoja Convida Mulheres Cantoras da Quebrada",
       "categoria": "Shows e espetáculos",
@@ -2232,381 +2071,6 @@
           "local": "Sesc Campo Limpo",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=16",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:contos da colméia - teatro lambe-lambe",
-      "nome": "Contos da Colméia - Teatro lambe-lambe",
-      "categoria": null,
-      "descricao": "Contos da Colméia - Teatro lambe-lambe O Itaú Cultural ocupa a Casa das Rosas com o espetáculo Contos da Colméia - Teatro Lambe-lambe , uma trilogia de espetáculos que aborda questões contemporâneas ligadas aos direitos humanos, à justiça social e à sustentabilidade ecológica. A colmeia simboliza um espaço coletivo, onde a cooperação, a diversidade e a interdependência são fundamentais para alcançar o equilíbrio.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "Casa das Rosas (Avenida Paulista, 37 - Bela Vista, São Paulo/SP)",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T11:30:00-03:00",
-          "fim": null,
-          "local": "Casa das Rosas (Avenida Paulista, 37 - Bela Vista, São Paulo/SP)",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/eventos/paulista-cultural-2026:cremosa vinil: um papo musical",
-      "nome": "Cremosa Vinil: Um Papo Musical",
-      "categoria": "Conversas & encontros",
-      "descricao": "Com Rafa Jazz e Julia Weck. Parte da Paulista Cultural. Entrada gratuita, lugares limitados.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/eventos/paulista-cultural-2026/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2024/11/SELO_SOU_BLACKPNG_1200x675-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T16:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/eventos/paulista-cultural-2026/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:danças do dia – dança para takao",
-      "nome": "Danças do dia – Dança para Takao",
-      "categoria": null,
-      "descricao": "Danças do dia – Dança para Takao A Japan House ocupa o Itaú Cultural com o espetáculo Danças do dia – Dança para Takao, obra da bailarina e coreógrafa Key Sawao que transforma o gesto cotidiano em matéria poética e memória afetiva. Criada como uma homenagem a Takao Kusuno, precursor da dança butô no Brasil, o espetáculo investiga a sutileza do movimento mínimo, o peso do tempo e a presença do corpo no espaço. Por meio de uma dança contida, precisa e profundamente silenciosa, Sawao evoca a herança do butô e do teatro físico para celebrar a delicadeza das pequenas ações diárias, convidando o público a desacelerar e contemplar a beleza efêmera da existência e dos afetos que permanecem.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "Teatro Itaú Cultural",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T17:00:00-03:00",
-          "fim": null,
-          "local": "Teatro Itaú Cultural",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:espaço de convivência",
-      "nome": "Espaço de convivência",
-      "categoria": null,
-      "descricao": "Espaço de convivência O Itaú Cultural conta com um espaço de convivência aberto todos os finais de semana, das 11h às 18h, no 9º andar do Itaú Cultural. Além do acolhimento, o espaço conta com exibição do Cine Curtinhas (coleção da Itau Cultural Play com curtas-metragens de animação brasileiros, produzidos por artistas de diferentes regiões do país, que apresentam às crianças histórias, personagens e universos cheios de imaginação) e com oficinas voltadas ao público infantil.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "Itaú Cultural — 9º andar",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T11:00:00-03:00",
-          "fim": "2026-12-13T18:00:00-03:00",
-          "local": "Itaú Cultural — 9º andar",
-          "gratuidade": null,
-          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F009:parceiro:f9e4ee5f-9c7a-486f-954d-b592b01396b7:harunami & raízes do japão: a florada de ipês e cerejeiras",
-      "nome": "HARUnami & Raízes do Japão: a florada de ipês e cerejeiras",
-      "categoria": "Música",
-      "descricao": "Música: às 15h, será a vez de “HARUnami & Raízes do Japão: a florada de ipês e cerejeiras”, espetáculo que promove um encontro musical entre Brasil e Japão, reunindo os artistas nipo-descendentes Ísis Akagi, Luis Haruna e Tânia Murakami. Com arranjos próprios, o repertório combina músicas tradicionais japonesas a ritmos e influências da diversidade cultural brasileira, em uma apresentação que valoriza as raízes, as vivências e a identidade nipo-brasileira.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "Japan House São Paulo",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.sesisp.org.br/evento/f9e4ee5f-9c7a-486f-954d-b592b01396b7/harunami-raizes-do-japao-a-florada-de-ipes-e-cerejeiras",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Japan House · via parceiro",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T15:00:00-03:00",
-          "fim": null,
-          "local": "Japan House São Paulo",
-          "gratuidade": null,
-          "url_oficial": "https://www.sesisp.org.br/evento/f9e4ee5f-9c7a-486f-954d-b592b01396b7/harunami-raizes-do-japao-a-florada-de-ipes-e-cerejeiras",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F001:2008",
-      "nome": "Natal na Sala",
-      "categoria": null,
-      "descricao": "Concerto especial de Natal reúne o Coro da Osesp, a Orquestra Acadêmica da Osesp, o Coro Acadêmico da Osesp e os Coros Infantil e Juvenil da Osesp, sob regência de Kaique Stumpf, em um programa com obras corais e instrumentais inspiradas nas tradições natalinas.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": null,
-      "local": "Sala São Paulo",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": false,
-      "preco_minimo": 50.0,
-      "preco_maximo": 50.0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2008?date=2026-12-13T21:00:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56085",
-      "url_imagem": "https://docs.osesp.net.br/2026_ESP_06_KV_Natal_Assets_Site_beb524160c.jpg",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T18:00:00-03:00",
-          "fim": "2026-12-13T19:20:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2008?date=2026-12-13T21:00:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56085"
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/naza:naza",
-      "nome": "Naza",
-      "categoria": "Cinema",
-      "descricao": "Filmado secretamente à noite nos telhados de Tel Aviv, o filme reúne entrevistas com 24 oficiais e soldados da inteligência militar israelense que revelam em detalhe os sistemas por trás do assassinato em massa de civis palestinos em Gaza pelo Estado de Israel.\n\nNaza é dirigido pelos israelenses Yuval Abraham e Rachel Szor, que também realizaram, junto com os palestinos Basel Adra e Hamdan Ballal, o longa Sem chão ( No Other Land ), vencedor do Oscar 2025 de Melhor Documentário. O título Naza foi retirado da sigla em hebraico usada pelas forças armadas israelenses para descrever o número de civis que poderiam morrer ao calcular a estimativa de vítimas fatais antes de um ataque.\n\nAlvo de uma forte campanha de difamação em Israel, o filme estreou em setembro no Festival de Veneza, onde foi ovacionado ao longo de 25 minutos e recebeu o Prêmio Especial do Júri. Na cerimônia de premiação Yuval Abraham declarou:\n\n“Honestamente, não é muito fácil estar aqui e pensar em todas as pessoas, políticos e jornalistas israelenses em casa que estão nesse momento atacando este filme, rejeitando-o sem sequer tê-lo visto. Muito foi feito para que não se olhasse para a realidade. A realidade é que, desde o começo deste festival, só durante esses dez dias, Israel matou pelo menos seis crianças palestinas em Gaza. Uma garota de três anos foi bombardeada em uma escola. Uma garota de sete anos com o pai dela, no carro. Duas irmãs, em casa, dormindo. Os oficiais de inteligência israelense com quem falamos nos contam que essa matança é sistêmica. Não é acidente, é projeto. Atos de assassinato e políticas baseados na total desumanização de palestinos. E eu quero ser muito claro: essa verdade tem sido documentada e é sabida desde o primeiro dia graças a jornalistas palestinos. Mais de 200 deles foram mortos por Israel em Gaza. As vozes deles foram silenciadas e negadas. Nós acreditamos que a negação de um crime ajuda-o a persistir.”\n\nDiscurso do diretor Yuval Abraham pode ser visto nas redes da distribuidora Vitrine Filmes (na íntegra, em inglês, com legendas em português) ►",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/naza/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/09/Naza_1200x675-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T14:50:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/naza/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/nosso-segredo:nosso segredo",
-      "nome": "Nosso segredo",
-      "categoria": "Cinema",
-      "descricao": "Uma família tenta reconstruir sua rotina após uma perda recente. Enquanto cada um foge do luto à sua maneira, o filho caçula guarda um segredo capaz de fazê-los enfrentar a dor.\n\nNosso segredo é o primeiro longa-metragem da cineasta, atriz e dramaturga Grace Passô, diretora também do curta República (2020, produzido no contexto do programa IMS Convida) e do média Vaga Carne (2019, codirigido com Ricardo Alves Jr.). O filme teve sua estreia mundial na edição deste ano da Berlinale e conta com participações de Mateus Aleluia, Tássia Reis e trilha de Amaro Freitas.\n\n“ Nosso segredo é uma reescritura de uma das primeiras peças de teatro que eu escrevi, que se chamava Amores surdos ”, conta a diretora a Ian Capillé para o portal Krino IFILNOVA. “Eu achei que seria uma forma de trabalhar sobre um material que eu já tinha muito afeto e muitos desejos. Essa história é uma espécie de fonte para mim. Ela é plena de metáforas, de símbolos, que eu intuí que poderiam me dar material suficiente para criar uma boa história no cinema”.\n\n“Esse filme fala sobre muitas coisas. Normalmente, a gente pensa que as criações, que as elaborações artísticas, têm sempre um assunto. Eu acredito que algumas expressões, como, por exemplo, a poesia, ou a música, nos ensinam que nem tudo é sobre um assunto. Às vezes, a gente pega uma letra de música e fala que a letra é sobre isso – mas aquela música te bate num lugar onde ela acaba te falando sobre muitas outras coisas.\n\nE eu acredito mesmo que o Nosso segredo não é sobre uma coisa só, é sobre várias coisas. E uma dessas coisas tem a ver com essa família que está tentando passar por aquela famosa etapa do luto, onde eles não conseguem se expressar. É aquela etapa do luto onde todos estão fugindo, de alguma forma, de falar sobre isso. Porque não sabem como lidar com isso. Estão fugindo do indesviável, que é a morte, o luto. No início, eles falam muito pouco sobre isso. E aí cada um ali opera de uma forma essa não-expressão, esse não saber se expressar. A forma como cada um opera esse não saber se expressar, inclusive, tem muito a ver com questões culturais, e tem muito a ver com as vidas negras também. A forma como eles operam o afeto ali dentro. Um irmão que foge através do trabalho, trabalhando muito, que tenta de alguma forma ocupar o lugar do pai, consertando as coisas da casa, resolvendo os problemas. O outro que foge, que sai de casa, ninguém sabe para onde. A outra que separa do namorado e mergulha na sua música interna”.\n\nEm setembro de 2026, o Cinema do IMS exibiu também o filme Nosso segredo junto ao curta-metragem República , ambos da diretora Grace Passô.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/08/Still-nosso-segredo_1200x675-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T20:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F009:parceiro:f9e4ee5f-9c7a-486f-954d-b592b01396b7:o kamishibai vai começar!",
-      "nome": "O Kamishibai vai começar!",
-      "categoria": "Literatura",
-      "descricao": "Literatura: às 11h, “O Kamishibai vai começar!”, espetáculo da Cia. Koi que une teatro, música e a tradicional arte japonesa de contar histórias ilustradas, reunindo quatro narrativas que exploram a relação com a natureza, a amizade, o cuidado e os aprendizados da vida, em uma viagem repleta de encanto e descobertas.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "Japan House São Paulo",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.sesisp.org.br/evento/f9e4ee5f-9c7a-486f-954d-b592b01396b7/harunami-raizes-do-japao-a-florada-de-ipes-e-cerejeiras",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Japan House · via parceiro",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T11:00:00-03:00",
-          "fim": null,
-          "local": "Japan House São Paulo",
-          "gratuidade": null,
-          "url_oficial": "https://www.sesisp.org.br/evento/f9e4ee5f-9c7a-486f-954d-b592b01396b7/harunami-raizes-do-japao-a-florada-de-ipes-e-cerejeiras",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F001:1741",
-      "nome": "Orquestra Jovem do Estado",
-      "categoria": null,
-      "descricao": "Concertos gratuitos aos finais de semana. Distribuição de ingressos 3 dias antes do matinal, a partir das 12h.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": null,
-      "local": "Sala São Paulo",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1741?date=2026-12-13T13:50:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events",
-      "url_imagem": "https://docs.osesp.net.br/2026_Fever_Site7_7caf9a8acc.png",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T10:50:00-03:00",
-          "fim": "2026-12-13T11:50:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": true,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1741?date=2026-12-13T13:50:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events"
-        }
-      ]
-    },
-    {
-      "id": "F007:/programacao/atividades/projetos/pinafamilia-e-pinapequenos",
-      "nome": "PinaFamília",
-      "categoria": "Projetos",
-      "descricao": "Atividades para grupos e famílias.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "Edifício Pina Contemporânea",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://pinacoteca.org.br/programacao/atividades/projetos/pinafamilia-e-pinapequenos/",
-      "url_inscricao": null,
-      "url_imagem": "https://pinacoteca.org.br/wp-content/uploads/2024/10/Projeto-Pinafamilia_-Pinacoteca-FT-Beto-Assem-229-520x400.jpg",
-      "modalidade": "presencial",
-      "fonte": "Pinacoteca",
-      "sessoes": []
-    },
-    {
-      "id": "F007:/programacao/atividades/projetos/pinafamilia-e-pinapequenos-pina-luz",
-      "nome": "PinaFamília e PinaPequenos",
-      "categoria": "Projetos",
-      "descricao": "Atividades criativas para famílias e crianças aproveitarem o museu de um jeito divertido.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-13",
-      "local": "Edifício Pina Luz",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://pinacoteca.org.br/programacao/atividades/projetos/pinafamilia-e-pinapequenos-pina-luz/",
-      "url_inscricao": null,
-      "url_imagem": "https://pinacoteca.org.br/wp-content/uploads/2024/10/foto_LF_PinaFamilia_abril-1-520x400.jpg",
-      "modalidade": "presencial",
-      "fonte": "Pinacoteca",
-      "sessoes": []
-    },
-    {
-      "id": "F013:/mostra/abbas-kiarostami-em-retrospectiva:shirin",
-      "nome": "Shirin",
-      "categoria": "Cinema",
-      "descricao": "A câmera de Abbas Kiarostami observa o rosto de atrizes iranianas e de Juliette Binoche na plateia. Elas reagem a uma história de amor inspirada em um poema persa. Acompanhamos a história pelo som enquanto a imagem permanece com as espectadoras.",
-      "data_inicio": "2026-12-13",
-      "data_encerramento": "2026-12-17",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/07/AbbasKiarostami_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-13T18:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-17T19:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
           "url_inscricao": null
         }
       ]
@@ -2688,14 +2152,6 @@
       "modalidade": "presencial",
       "fonte": "Museu do Ipiranga",
       "sessoes": [
-        {
-          "inicio": "2026-12-13T14:30:00-03:00",
-          "fim": null,
-          "local": "Museu do Ipiranga",
-          "gratuidade": null,
-          "url_oficial": "https://museudoipiranga.org.br/visitas-em-libras-dezembro-2026/",
-          "url_inscricao": null
-        },
         {
           "inicio": "2026-12-27T14:30:00-03:00",
           "fim": null,
@@ -3330,6 +2786,35 @@
       ]
     },
     {
+      "id": "F013:/mostra/abbas-kiarostami-em-retrospectiva:shirin",
+      "nome": "Shirin",
+      "categoria": "Cinema",
+      "descricao": "A câmera de Abbas Kiarostami observa o rosto de atrizes iranianas e de Juliette Binoche na plateia. Elas reagem a uma história de amor inspirada em um poema persa. Acompanhamos a história pelo som enquanto a imagem permanece com as espectadoras.",
+      "data_inicio": "2026-12-17",
+      "data_encerramento": "2026-12-17",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/07/AbbasKiarostami_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-17T19:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F001:2027",
       "nome": "Capinan, o poeta viramundo",
       "categoria": null,
@@ -3945,6 +3430,35 @@
       ]
     },
     {
+      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:ateliê com natureza: colagem com arte orgânica",
+      "nome": "Ateliê com natureza: colagem com arte orgânica",
+      "categoria": null,
+      "descricao": "Ateliê com natureza: colagem com arte orgânica Encerrando o ano, voltamos o olhar para a riqueza estética da natureza. A oficina incentiva a coleta e observação de pequenos elementos naturais — folhas secas, galhos finos e outras formas encontradas no entorno — para compor colagens que celebram textura, volume e organicidade. Mais que um exercício artístico, a atividade promove conexão com o ambiente, cuidado com o uso dos materiais e a percepção da beleza presente no que é simples. Uma forma sensível e poética de fechar o ciclo anual do Domingo em Família.",
+      "data_inicio": "2026-12-20",
+      "data_encerramento": "2026-12-20",
+      "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "Itaú Cultural",
+      "sessoes": [
+        {
+          "inicio": "2026-12-20T11:00:00-03:00",
+          "fim": null,
+          "local": "Bulevar do Rádio (entre o IC e o Sesc Avenida Paulista)",
+          "gratuidade": null,
+          "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F003:21966",
       "nome": "Corpo Sonoro",
       "categoria": "Música",
@@ -4320,6 +3834,35 @@
           "local": "Sesc Vila Mariana",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=25",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/nosso-segredo:nosso segredo",
+      "nome": "Nosso segredo",
+      "categoria": "Cinema",
+      "descricao": "Uma família tenta reconstruir sua rotina após uma perda recente. Enquanto cada um foge do luto à sua maneira, o filho caçula guarda um segredo capaz de fazê-los enfrentar a dor.\n\nNosso segredo é o primeiro longa-metragem da cineasta, atriz e dramaturga Grace Passô, diretora também do curta República (2020, produzido no contexto do programa IMS Convida) e do média Vaga Carne (2019, codirigido com Ricardo Alves Jr.). O filme teve sua estreia mundial na edição deste ano da Berlinale e conta com participações de Mateus Aleluia, Tássia Reis e trilha de Amaro Freitas.\n\n“ Nosso segredo é uma reescritura de uma das primeiras peças de teatro que eu escrevi, que se chamava Amores surdos ”, conta a diretora a Ian Capillé para o portal Krino IFILNOVA. “Eu achei que seria uma forma de trabalhar sobre um material que eu já tinha muito afeto e muitos desejos. Essa história é uma espécie de fonte para mim. Ela é plena de metáforas, de símbolos, que eu intuí que poderiam me dar material suficiente para criar uma boa história no cinema”.\n\n“Esse filme fala sobre muitas coisas. Normalmente, a gente pensa que as criações, que as elaborações artísticas, têm sempre um assunto. Eu acredito que algumas expressões, como, por exemplo, a poesia, ou a música, nos ensinam que nem tudo é sobre um assunto. Às vezes, a gente pega uma letra de música e fala que a letra é sobre isso – mas aquela música te bate num lugar onde ela acaba te falando sobre muitas outras coisas.\n\nE eu acredito mesmo que o Nosso segredo não é sobre uma coisa só, é sobre várias coisas. E uma dessas coisas tem a ver com essa família que está tentando passar por aquela famosa etapa do luto, onde eles não conseguem se expressar. É aquela etapa do luto onde todos estão fugindo, de alguma forma, de falar sobre isso. Porque não sabem como lidar com isso. Estão fugindo do indesviável, que é a morte, o luto. No início, eles falam muito pouco sobre isso. E aí cada um ali opera de uma forma essa não-expressão, esse não saber se expressar. A forma como cada um opera esse não saber se expressar, inclusive, tem muito a ver com questões culturais, e tem muito a ver com as vidas negras também. A forma como eles operam o afeto ali dentro. Um irmão que foge através do trabalho, trabalhando muito, que tenta de alguma forma ocupar o lugar do pai, consertando as coisas da casa, resolvendo os problemas. O outro que foge, que sai de casa, ninguém sabe para onde. A outra que separa do namorado e mergulha na sua música interna”.\n\nEm setembro de 2026, o Cinema do IMS exibiu também o filme Nosso segredo junto ao curta-metragem República , ambos da diretora Grace Passô.",
+      "data_inicio": "2026-12-30",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/08/Still-nosso-segredo_1200x675-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-30T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/nosso-segredo/",
           "url_inscricao": null
         }
       ]
@@ -7310,5 +6853,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-13T10:00:46.045+00:00"
+  "publicado_em": "2026-12-14T10:00:23.304+00:00"
 }
