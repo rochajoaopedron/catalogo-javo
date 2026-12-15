@@ -1,7 +1,27 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-14T09:58:44.683047+00:00",
+  "atualizado_em": "2026-12-15T10:01:12.116830+00:00",
   "eventos": [
+    {
+      "id": "F020:/sao-paulo/programacao/mostra-pitanga",
+      "nome": "Mostra Pitanga",
+      "categoria": "Cinema",
+      "descricao": "A Mostra Pitanga chega ao CCBB São Paulo entre 6 de janeiro e 5 de fevereiro de 2027 , com a maior retrospectiva já dedicada à trajetória do ator, diretor e dramaturgo Antonio Pitanga.\n\nUm dos nomes mais emblemáticos da história do cinema brasileiro, Pitanga teve participação fundamental no Cinema Novo e na transformação das representações da população negra nas telas, tanto como protagonista de narrativas que abriram caminhos para novos olhares e perspectivas nos cinemas negros quanto como realizador, ampliando a presença negra também nos espaços de criação audiovisual.\n\nCom curadoria de Camila Pitanga e Thiago Ortman , a retrospectiva reúne 37 filmes , entre longas, médias e curtas-metragens. O conjunto de obras percorre diferentes momentos da carreira do artista e permite acompanhar, por meio de sua filmografia, marcos do cinema brasileiro ao longo de mais de seis décadas.\n\nAlém das exibições, a programação gratuita inclui sessões comentadas, debates, um curso e o lançamento de um catálogo inédito dedicado à vida e à obra do homenageado.\n\n16h — Ganga Zumba (Cacá Diegues, 1963) — 12 anos / 102 min. / Digital\n\n18h30 — Esse mundo é meu (Sérgio Ricardo, 1964) — 12 anos / 79 min. / Digital",
+      "data_inicio": "2026-01-06",
+      "data_encerramento": "2027-02-05",
+      "local": "CCBB São Paulo",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ccbb.com.br/sao-paulo/programacao/mostra-pitanga/",
+      "url_inscricao": "https://ingressos.ccbb.com.br/cidades/sao-paulo-sp",
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "CCBB São Paulo",
+      "sessoes": []
+    },
     {
       "id": "F007:/programacao/exposicoes/beatriz-milhazes",
       "nome": "Beatriz Milhazes: gravuras do acervo da Pinacoteca de São Paulo",
@@ -3187,7 +3207,7 @@
       "categoria": "Teatro",
       "descricao": "Em cartaz desde 2016, a montagem é inspirada em Carta ao Pai , uma das obras mais pessoais de Franz Kafka. Com estética expressionista, Dionisio Neto interpreta pai e filho, explorando, por meio de gestos minimalistas e variações vocais, os conflitos, medos e memórias que permeiam as relações familiares.",
       "data_inicio": "2026-12-19",
-      "data_encerramento": "2026-12-20",
+      "data_encerramento": "2026-12-19",
       "local": "Outros",
       "endereco": null,
       "cidade": null,
@@ -3915,6 +3935,64 @@
       "modalidade": "presencial",
       "fonte": "Museu do Ipiranga",
       "sessoes": []
+    },
+    {
+      "id": "F005:estudo-de-meio-como-estratégia-de-sensibilização-ambiental-turma-3",
+      "nome": "Estudo de Meio como estratégia de sensibilização ambiental - Turma 3",
+      "categoria": "Minicurso",
+      "descricao": "Este minicurso propõe uma jornada pedagógica viva, desenhada para despertar a curiosidade, fortalecer o vínculo com o meio ambiente e resgatar o prazer de aprender. Através de uma metodologia ativa, o conhecimento é construído de forma dinâmica. Ao longo do encontro, os pilares teóricos da sensibilização ambiental são alinhados a práticas participativas, culminando em uma vivência de Estudo de Meio que demonstra, na prática, como essa estratégia se consolida como uma ferramenta poderosa para a percepção da realidade.\n\nPromover a construção ativa do conhecimento e a sensibilização ambiental por meio de uma metodologia viva, capacitando os participantes a utilizarem o estudo de meio como uma ferramenta prática de intervenção e transformação da realidade.\n\nA atividade utiliza uma metodologia ativa desenhada para provocar a curiosidade, o vínculo com o ambiente e o desejo de aprender. Focada na construção ativa do conhecimento, a jornada pedagógica é estruturada em três etapas: a Mobilização, que desperta o interesse e conecta o tema à realidade do aluno; a Construção, marcada pelo confronto direto e pela análise profunda do objeto de estudo; e a Síntese, onde o novo saber é sistematizado e expresso de forma autoral. Ao longo do encontro, combinaremos exposições dialogadas sobre os pilares da sensibilização ambiental com práticas dinâmicas, culminando em uma vivência de estudo de meio como ferramenta de intervenção ativa e transformadora.\n\nBRASIL. Lei nº 6.938 de 31 de agosto de 1981. Dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, e dá outras providências. Disponível em: https://www.planalto.gov.br/ccivil_03/Leis/L6938.htm. Acesso em 22 out. 2022. CACETE, N. H.; Durães, F. A. dos A. O potencial pedagógico do Estudo do Meio no Vale do Paraíba - Vol. 1. São Paulo: FEUSP, 2020. Disponível em: . Acesso 08 mai. 2026. CAPRA, F. et al. Alfabetização ecológica: a educação das crianças para um mundo sustentável. Tradução de Carmem Fisher. São Paulo: Cultrix, 2006. CORNELL, J. Vivências com a Natureza : guia de atividades para pais e educadores. Tradução Arianne Brianezi, Cláudia Peruso Nardi, Júlia Dojas, Rita Mendonça. 3. ed. São Paul: Aquariana, 2008. MENDONÇA, R.; NEIMAN, Z. À sombra das árvores. São Paulo: Edições Chronos Comercial Ltda., 2003. RIBEIRO, J., A., G.; CAVASSAN, O. As quatro dimensões da relação homem - meio ambiente. https://www.periodicos.rc.biblioteca.unesp.br/index.php/pesquisa/article/view/7401 acesso em 19/10/22. SÃO PAULO (Município). Lei nº 15.967 de 24 de janeiro de 2014. Dispõe sobre a Política Municipal de Educação Ambiental de São Paulo e dá outras providências. Disponível em: https://legislacao.prefeitura.sp.gov.br/leis/lei-15967-de-24-de-janeiro-de-2014. Acesso em: 02 abr. 2024. SÃO PAULO (Município). Secretaria Municipal de Educação. Coordenadoria Pedagógica. Currículo da cidade: educação ambiental: orientações pedagógicas. São Paulo: SME/COPED, 2020. Disponível em: https://acervodigital.sme.prefeitura.sp.gov.br/acervo/curriculo-da-cidade-educacao-ambiental-orientacoes-pedagogicas/. Acesso em: 08 jun. 2026. SÃO PAULO (Estado). Lei nº 12.780 de 30 de novembro de 2007. Institui a Política Estadual de Educação Ambiental. Disponível em: https://www.al.sp.gov.br/repositorio/legislacao/lei/2007/lei-12780-30.11.2007.html. Acesso em: 02 abr. 2024. SAUVÉ, L. Perspectivas curriculares para la formación de formadores en educa ción ambiental. In: Foro Nacional sobre la Incorporación de la Perspectiva Ambiental en la Formación Técnica y Profesional, 1., 2004. Disponível em: https://www.miteco.gob.es/content/dam/miteco/es/ceneam/articulos-de-opinion/2004_11sauve_tcm30-163438.pdf . Acesso em 08 jun. 2026.\n\nGraduada em Ecologia pela UNESP Rio Claro, Especialista em Educação Ambiental e Recursos Hídricos pela USP São Carlos e Mestra em Ciências pela Unifesp Diadema. É Analista de Meio Ambiente da SVMA/PMSP desde 2011, atualmente integrando a Divisão de Formação em Educação Ambiental e Cultura de Paz da UMAPAZ. Antes de ingressar na prefeitura de São Paulo, atuou por 13 anos em projetos e programas em instituições relevantes na área socioambiental brasileira. .",
+      "data_inicio": "2027-01-13",
+      "data_encerramento": "2027-01-13",
+      "local": "UMAPAZ Ibirapuera",
+      "endereco": "UMAPAZ Ibirapuera - Av. Quarto Centenário, 1268, Portão 7A.",
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/estudo-de-meio-como-estrat%C3%A9gia-de-sensibiliza%C3%A7%C3%A3o-ambiental-turma-3",
+      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSeOhwjcC8asRpfIQz3iGvyIzT2KFLa2XQBaCl7SIYa4w2I44g/viewform?usp=publish-editor",
+      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34172415/10.06+-+Estudo+de+Meio+como+estrat%C3%A9gia+de+sensibiliza%C3%A7%C3%A3o+ambiental.png/d4d3c080-f37f-90a1-4f19-81cadf9b4bfa?version=1.0&t=1779798570399&imagePreview=1",
+      "modalidade": "presencial",
+      "fonte": "UMAPAZ",
+      "sessoes": [
+        {
+          "inicio": "2027-01-13T09:00:00-03:00",
+          "fim": "2027-01-13T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/estudo-de-meio-como-estrat%C3%A9gia-de-sensibiliza%C3%A7%C3%A3o-ambiental-turma-3",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSeOhwjcC8asRpfIQz3iGvyIzT2KFLa2XQBaCl7SIYa4w2I44g/viewform?usp=publish-editor"
+        }
+      ]
+    },
+    {
+      "id": "F005:estudo-de-meio-como-estratégia-de-sensibilização-ambiental-turma-4",
+      "nome": "Estudo de Meio como estratégia de sensibilização ambiental - Turma 4",
+      "categoria": "Minicurso",
+      "descricao": "Este minicurso propõe uma jornada pedagógica viva, desenhada para despertar a curiosidade, fortalecer o vínculo com o meio ambiente e resgatar o prazer de aprender. Através de uma metodologia ativa, o conhecimento é construído de forma dinâmica. Ao longo do encontro, os pilares teóricos da sensibilização ambiental são alinhados a práticas participativas, culminando em uma vivência de Estudo de Meio que demonstra, na prática, como essa estratégia se consolida como uma ferramenta poderosa para a percepção da realidade.\n\nPromover a construção ativa do conhecimento e a sensibilização ambiental por meio de uma metodologia viva, capacitando os participantes a utilizarem o estudo de meio como uma ferramenta prática de intervenção e transformação da realidade.\n\nA atividade utiliza uma metodologia ativa desenhada para provocar a curiosidade, o vínculo com o ambiente e o desejo de aprender. Focada na construção ativa do conhecimento, a jornada pedagógica é estruturada em três etapas: a Mobilização, que desperta o interesse e conecta o tema à realidade do aluno; a Construção, marcada pelo confronto direto e pela análise profunda do objeto de estudo; e a Síntese, onde o novo saber é sistematizado e expresso de forma autoral. Ao longo do encontro, combinaremos exposições dialogadas sobre os pilares da sensibilização ambiental com práticas dinâmicas, culminando em uma vivência de estudo de meio como ferramenta de intervenção ativa e transformadora.\n\nBRASIL. Lei nº 6.938 de 31 de agosto de 1981. Dispõe sobre a Política Nacional do Meio Ambiente, seus fins e mecanismos de formulação e aplicação, e dá outras providências. Disponível em: https://www.planalto.gov.br/ccivil_03/Leis/L6938.htm. Acesso em 22 out. 2022. CACETE, N. H.; Durães, F. A. dos A. O potencial pedagógico do Estudo do Meio no Vale do Paraíba - Vol. 1. São Paulo: FEUSP, 2020. Disponível em: . Acesso 08 mai. 2026. CAPRA, F. et al. Alfabetização ecológica: a educação das crianças para um mundo sustentável. Tradução de Carmem Fisher. São Paulo: Cultrix, 2006. CORNELL, J. Vivências com a Natureza : guia de atividades para pais e educadores. Tradução Arianne Brianezi, Cláudia Peruso Nardi, Júlia Dojas, Rita Mendonça. 3. ed. São Paul: Aquariana, 2008. MENDONÇA, R.; NEIMAN, Z. À sombra das árvores. São Paulo: Edições Chronos Comercial Ltda., 2003. RIBEIRO, J., A., G.; CAVASSAN, O. As quatro dimensões da relação homem - meio ambiente. https://www.periodicos.rc.biblioteca.unesp.br/index.php/pesquisa/article/view/7401 acesso em 19/10/22. SÃO PAULO (Município). Lei nº 15.967 de 24 de janeiro de 2014. Dispõe sobre a Política Municipal de Educação Ambiental de São Paulo e dá outras providências. Disponível em: https://legislacao.prefeitura.sp.gov.br/leis/lei-15967-de-24-de-janeiro-de-2014. Acesso em: 02 abr. 2024. SÃO PAULO (Município). Secretaria Municipal de Educação. Coordenadoria Pedagógica. Currículo da cidade: educação ambiental: orientações pedagógicas. São Paulo: SME/COPED, 2020. Disponível em: https://acervodigital.sme.prefeitura.sp.gov.br/acervo/curriculo-da-cidade-educacao-ambiental-orientacoes-pedagogicas/. Acesso em: 08 jun. 2026. SÃO PAULO (Estado). Lei nº 12.780 de 30 de novembro de 2007. Institui a Política Estadual de Educação Ambiental. Disponível em: https://www.al.sp.gov.br/repositorio/legislacao/lei/2007/lei-12780-30.11.2007.html. Acesso em: 02 abr. 2024. SAUVÉ, L. Perspectivas curriculares para la formación de formadores en educa ción ambiental. In: Foro Nacional sobre la Incorporación de la Perspectiva Ambiental en la Formación Técnica y Profesional, 1., 2004. Disponível em: https://www.miteco.gob.es/content/dam/miteco/es/ceneam/articulos-de-opinion/2004_11sauve_tcm30-163438.pdf . Acesso em 08 jun. 2026.\n\nGraduada em Ecologia pela UNESP Rio Claro, Especialista em Educação Ambiental e Recursos Hídricos pela USP São Carlos e Mestra em Ciências pela Unifesp Diadema. É Analista de Meio Ambiente da SVMA/PMSP desde 2011, atualmente integrando a Divisão de Formação em Educação Ambiental e Cultura de Paz da UMAPAZ. Antes de ingressar na prefeitura de São Paulo, atuou por 13 anos em projetos e programas em instituições relevantes na área socioambiental brasileira. .",
+      "data_inicio": "2027-01-20",
+      "data_encerramento": "2027-01-20",
+      "local": "UMAPAZ Ibirapuera",
+      "endereco": "UMAPAZ Ibirapuera - Av. Quarto Centenário, 1268, Portão 7A.",
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/estudo-de-meio-como-estrat%C3%A9gia-de-sensibiliza%C3%A7%C3%A3o-ambiental-turma-4",
+      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSeTlfRhkfU2lkePO3xBdH3qDB5oNNprrqR3U8YOoyElQmJWRw/viewform?usp=publish-editor",
+      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34172415/10.06+-+Estudo+de+Meio+como+estrat%C3%A9gia+de+sensibiliza%C3%A7%C3%A3o+ambiental.png/d4d3c080-f37f-90a1-4f19-81cadf9b4bfa?version=1.0&t=1779798570399&imagePreview=1",
+      "modalidade": "presencial",
+      "fonte": "UMAPAZ",
+      "sessoes": [
+        {
+          "inicio": "2027-01-20T09:00:00-03:00",
+          "fim": "2027-01-20T16:00:00-03:00",
+          "local": "UMAPAZ Ibirapuera",
+          "gratuidade": null,
+          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/estudo-de-meio-como-estrat%C3%A9gia-de-sensibiliza%C3%A7%C3%A3o-ambiental-turma-4",
+          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSeTlfRhkfU2lkePO3xBdH3qDB5oNNprrqR3U8YOoyElQmJWRw/viewform?usp=publish-editor"
+        }
+      ]
     },
     {
       "id": "F005:parque-ibirapuera-e-a-bacia-do-córrego-do-sapateiro",
@@ -6016,19 +6094,19 @@
       ]
     },
     {
-      "id": "F007:/programacao/exposicoes/e-noite-na-america-ana-vaz",
-      "nome": "É Noite na América, Ana Vaz",
+      "id": "F007:/programacao/exposicoes/belkis-ayon",
+      "nome": "Belkis Ayón",
       "categoria": "Exposição",
-      "descricao": "Na videoinstalação, a artista brasileira costura uma narrativa sobre natureza e poder.",
+      "descricao": "Mostra dedicada à artista afro-cubana conhecida por suas gravuras de grande formato.",
       "data_inicio": "2027-08-28",
-      "data_encerramento": "2028-04-23",
-      "local": "Edifício Pina Contemporânea",
+      "data_encerramento": "2027-08-28",
+      "local": "Edifício Pina Luz",
       "endereco": null,
       "cidade": "São Paulo",
       "gratuidade": null,
       "preco_minimo": null,
       "preco_maximo": null,
-      "url_oficial": "https://pinacoteca.org.br/programacao/exposicoes/e-noite-na-america-ana-vaz/",
+      "url_oficial": "https://pinacoteca.org.br/programacao/exposicoes/belkis-ayon/",
       "url_inscricao": null,
       "url_imagem": "https://pinacoteca.org.br/wp-content/themes/pinacoteca-hub/images/thumb-padrao-pina-520x400.jpg",
       "modalidade": "presencial",
@@ -6853,5 +6931,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-14T10:00:23.304+00:00"
+  "publicado_em": "2026-12-15T10:03:02.260+00:00"
 }
