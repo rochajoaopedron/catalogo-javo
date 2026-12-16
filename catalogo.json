@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-15T10:01:12.116830+00:00",
+  "atualizado_em": "2026-12-16T10:04:36.949694+00:00",
   "eventos": [
     {
       "id": "F020:/sao-paulo/programacao/mostra-pitanga",
@@ -474,35 +474,6 @@
       "modalidade": "presencial",
       "fonte": "Itaú Cultural",
       "sessoes": []
-    },
-    {
-      "id": "F005:pense-fora-da-caixa-e-veja-como-você-foi-moldado-1",
-      "nome": "Pense Fora da Caixa e Veja como Você Foi Moldado",
-      "categoria": "Curso",
-      "descricao": "Esse curso é sobre a visão que carregamos sem saber que carregamos — e sobre como ela molda o jeito que olhamos para a natureza e para tudo o que consumimos no correr dos dias. Ninguém repara, mas o olhar tem memória. Aprendemos, cedo demais para lembrar, a pousar os olhos em certas coisas e deixar outras passarem como sombra. Esses hábitos vieram de algum lugar: da educação, da cultura, da publicidade, da própria família — mas chegam até nós já disfarçados de instinto, como se sempre tivessem sido nossos. Ao longo dos encontros, vamos desenhar, fotografar e escrever — não para ilustrar ideias, mas para flagrar o instante exato em que o olhar já escolheu por nós, antes mesmo de pensarmos. A teoria entra como lanterna, não como mapa: serve para dar nome ao que já sentíamos, sem saber dizer. Não prometemos uma resposta única, nem um jeito \"certo\" de ver. Prometemos o convite para notar, junto ao grupo, que aquilo que parecia natural em nós é, na verdade, uma construção — e que, ao enxergar essa costura, ganhamos um pouco mais de liberdade para escolher como habitar o mundo, a natureza, e o que consumimos nele.\n\nInvestigar, de forma teórica e prática, como a percepção é formada por hábitos, técnicas e estruturas sociais — e como essa formação do olhar molda nossa relação com a natureza e com o consumo. Por meio de exercícios de desenho, fotografia e escrita, o curso busca desenvolver nos participantes uma atenção mais crítica aos próprios automatismos perceptivos, tornando visível aquilo que costuma operar como natural e despercebido. Ao final, espera-se que os participantes tenham ferramentas conceituais e práticas para observar com mais consciência o próprio olhar, ampliando sua margem de escolha na relação com o ambiente e com os hábitos de consumo cotidianos.\n\nO curso combina teoria e prática: em parte dos encontros, a discussão conceitual é seguida por um exercício de desenho, fotografia ou escrita, para que os participantes experimentem no próprio olhar aquilo que os textos discutem. Os temas se constroem em sequência, do mais pessoal (o corpo, a percepção) ao mais amplo (a sociedade, o ambiente, a história) — sem respostas prontas, mas com espaço para observação e troca em grupo.\n\nPercepção, corpo e mundo Merleau-Ponty, Maurice — Fenomenologia da Percepção (Martins Fontes, 2015); O Olho e o Espírito Espinosa, Baruch — Ética (Autêntica, 3ª ed.) Hume, David — Tratado da Natureza Humana (Editora Unesp, trad. Déborah Danowski, 2ª ed.) Genealogia da razão e do sujeito Descartes, René — Discurso do Método; Meditações Metafísicas Hegel, G.W.F. — Fenomenologia do Espírito; Lições sobre a Filosofia da História Lacan, Jacques — O Estádio do Espelho Nietzsche, Friedrich — A Gaia Ciência (§ 290; trad. Paulo César de Souza, Companhia das Letras) Imagem, aparelho e mídia Baudrillard, Jean — Simulacros e Simulação Debord, Guy — A Sociedade do Espetáculo Flusser, Vilém — Filosofia da Caixa Preta McLuhan, Marshall — Os Meios de Comunicação como Extensões do Homem Poder, discurso e sociedade digital Foucault, Michel — Vigiar e Punir; Microfísica do Poder; História da Sexualidade I Han, Byung-Chul — Favor Fechar os Olhos; A Sociedade da Transparência; Infocracia (Vozes, trad. Gabriel S. Philipson, 2022); No Enxame (Vozes, trad. Lucas Machado, 2018) Rancière, Jacques — A Partilha do Sensível; O Espectador Emancipado Natureza, ambiente e decolonialidade Freire, Paulo — Pedagogia do Oprimido Krenak, Ailton — Ideias para Adiar o Fim do Mundo; A Vida Não é Útil Fontes e referências visuais Apianus, Petrus — Cosmographia (diagrama das esferas, 1524/1539) Leonardo da Vinci — Tratado da Pintura; Manuscrito Anatômico B Magritte, René — O Falso Espelho (1928, MoMA)\n\nInvestiga, por meio da fotografia e a filosofia, como as imagens constroem nossa percepção da realidade. Desenvolve trabalhos que relacionam imagem, sociedade, consumo e meio ambiente. Vencedor da II Maratona Fotográfica de São Paulo, teve fotografias publicadas na *Folha de S.Paulo*, *O Estado de S. Paulo*, *Veja São Paulo*, *Fotografe Melhor* e *IG São Paulo*. Realizou exposições na Galeria Olido e na UMAPAZ. Graduado em Filosofia e Engenharia Agronômica pela Universidade de São Paulo (USP), é pós-graduado em Administração Pública pela Escola de Contas do TCM-SP, pós-graduado em Fotografia e Arte pelo SENAC e aluno especial do Programa de Pós-Graduação da Escola de Comunicações e Artes da Universidade de São Paulo (ECA-USP). Entre 2018 e 2024 coordenou a Comunicação e o Audiovisual da UMAPAZ (Universidade Aberta do Meio Ambiente e Cultura de Paz), da Secretaria do Verde e do Meio Ambiente de São Paulo. Atualmente atua como formador da instituição, desenvolvendo cursos e experiências que investigam como as imagens influenciam nossa forma de perceber, consumir e habitar o mundo.",
-      "data_inicio": "2026-11-17",
-      "data_encerramento": "2026-12-15",
-      "local": "UMAPAZ Ibirapuera",
-      "endereco": "Av. Quarto Centenário, 1268.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/pense-fora-da-caixa-e-veja-como-voc%C3%AA-foi-moldado-1",
-      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe_OEmo9by97BF84TL-5Obr90mU5Tb-KhLL_kqckkjAx1jXyA/viewform?usp=publish-editor",
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34472875/02.09+-+Pense+Fora+da+Caixa+e+Veja+como+Voc%C3%AA+Foi+Moldado.png/05c409f8-3c94-1a37-01e6-799bae22f7f5?version=1.0&t=1786715314553&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-15T09:00:00-03:00",
-          "fim": "2026-12-15T12:00:00-03:00",
-          "local": "UMAPAZ Ibirapuera",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/pense-fora-da-caixa-e-veja-como-voc%C3%AA-foi-moldado-1",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSe_OEmo9by97BF84TL-5Obr90mU5Tb-KhLL_kqckkjAx1jXyA/viewform?usp=publish-editor"
-        }
-      ]
     },
     {
       "id": "F020:/sao-paulo/programacao/o-principio-do-mundo",
@@ -2212,160 +2183,24 @@
       ]
     },
     {
-      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
-      "nome": "Fiz um foguete imaginando que você vinha",
-      "categoria": "Cinema",
-      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
-      "data_inicio": "2026-12-15",
-      "data_encerramento": "2026-12-17",
-      "local": "IMS Paulista",
+      "id": "F010:/secoes/agenda/o-rei-do-baiao-luiz-gonzaga-e-homenageado-pelo-projeto-ocupacao",
+      "nome": "Luiz Gonzaga, o Rei do Baião, é homenageado pelo projeto \"'Ocupação\"",
+      "categoria": null,
+      "descricao": "Mostra percorre a vida e a obra do sanfoneiro por meio de discos, fotos, trajes e objetos pessoais",
+      "data_inicio": "2026-12-16",
+      "data_encerramento": "2027-04-11",
+      "local": "Itaú Cultural",
       "endereco": null,
       "cidade": "São Paulo",
       "gratuidade": null,
       "preco_minimo": null,
       "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/o-rei-do-baiao-luiz-gonzaga-e-homenageado-pelo-projeto-ocupacao",
       "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
+      "url_imagem": "https://s3.sa-east-1.amazonaws.com/prd.editor.fundacaoitau.org.br/public/image/21028/file/optimized-3076535b1ca6c4d20fec2cbd7406ef17.jpeg",
       "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-15T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-17T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto:programa 1: edvard munch",
-      "nome": "Programa 1: Edvard Munch",
-      "categoria": "Cinema",
-      "descricao": null,
-      "data_inicio": "2026-12-15",
-      "data_encerramento": "2026-12-20",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Mutual-films_Edvard-Munch-e-Simao-do-deserto_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-15T18:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-20T18:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/uma-em-mil:uma em mil",
-      "nome": "Uma em mil",
-      "categoria": "Cinema",
-      "descricao": "\"Somos dois irmãos, Jonatas, com 36 anos, e Tiago, que tem 27 anos e tem síndrome de Down. Estamos fazendo este filme para tentar entender quais são as diferenças que a deficiência intelectual faz emergir desde o ambiente familiar até a busca pela independência.\"\n\nCom farto material de arquivo e uma atenção para o cotidiano e a intimidade dos personagens, este é o primeiro longa brasileiro codirigido por uma pessoa com síndrome de Down. No Festival do Rio 2025, foi eleito o Melhor Longa da mostra Novos Rumos e, no Festival de Gramado, acumulou prêmios na Mostra Gaúcha.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
-      "data_inicio": "2026-12-15",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Uma-em-Mil_03_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-15T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-17T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-19T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F006:visita:histórias latino-americanas",
-      "nome": "Visita mediada: Histórias latino-americanas",
-      "categoria": "Visita mediada",
-      "descricao": "O percurso propõe observar em grupo as obras de Histórias latino-americanas e discutir como elas narram diferentes experiências da América Latina. A equipe do MASP conduz a conversa e convida o público a compartilhar suas interpretações. O encontro acontece na entrada da exposição, mediante reserva.",
-      "data_inicio": "2026-12-15",
-      "data_encerramento": "2026-12-15",
-      "local": "MASP",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://masp.org.br/visite",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "MASP",
-      "sessoes": [
-        {
-          "inicio": "2026-12-15T16:00:00-03:00",
-          "fim": null,
-          "local": "MASP",
-          "gratuidade": true,
-          "url_oficial": "https://masp.org.br/visite",
-          "url_inscricao": null
-        }
-      ]
+      "fonte": "Itaú Cultural",
+      "sessoes": []
     },
     {
       "id": "F004:emcartaz:8e9b8e2fdb0aaf795b56",
@@ -2424,26 +2259,6 @@
           "url_inscricao": null
         }
       ]
-    },
-    {
-      "id": "F010:mensal:confira-a-agenda-de-dezembro-no-itau-cultural:ocupação luiz gonzaga",
-      "nome": "Ocupação Luiz Gonzaga",
-      "categoria": "Exposição",
-      "descricao": "Ocupação Luiz Gonzaga de 16 de dezembro de 2026 até 11 de abril de 2027 terça a sábado, das 11h às 20h domingo e feriado, das 11h às 19h [classificação indicativa: livre, segundo autodefinição]",
-      "data_inicio": "2026-12-16",
-      "data_encerramento": "2027-04-11",
-      "local": "Itaú Cultural",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://www.itaucultural.org.br/secoes/agenda/confira-a-agenda-de-dezembro-no-itau-cultural",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Itaú Cultural",
-      "sessoes": []
     },
     {
       "id": "F001:1935",
@@ -2777,6 +2592,35 @@
       ]
     },
     {
+      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
+      "nome": "Fiz um foguete imaginando que você vinha",
+      "categoria": "Cinema",
+      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
+      "data_inicio": "2026-12-17",
+      "data_encerramento": "2026-12-17",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-17T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F005:oficina-presépio-em-palha-de-milho",
       "nome": "Oficina: Presépio em palha de milho",
       "categoria": "Oficina",
@@ -2830,6 +2674,51 @@
           "local": "IMS Paulista",
           "gratuidade": null,
           "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/uma-em-mil:uma em mil",
+      "nome": "Uma em mil",
+      "categoria": "Cinema",
+      "descricao": "\"Somos dois irmãos, Jonatas, com 36 anos, e Tiago, que tem 27 anos e tem síndrome de Down. Estamos fazendo este filme para tentar entender quais são as diferenças que a deficiência intelectual faz emergir desde o ambiente familiar até a busca pela independência.\"\n\nCom farto material de arquivo e uma atenção para o cotidiano e a intimidade dos personagens, este é o primeiro longa brasileiro codirigido por uma pessoa com síndrome de Down. No Festival do Rio 2025, foi eleito o Melhor Longa da mostra Novos Rumos e, no Festival de Gramado, acumulou prêmios na Mostra Gaúcha.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
+      "data_inicio": "2026-12-17",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Uma-em-Mil_03_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-17T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-19T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-30T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
           "url_inscricao": null
         }
       ]
@@ -2962,7 +2851,7 @@
       "id": "F003:9761",
       "nome": "Noite de Festa",
       "categoria": "Concertos",
-      "descricao": "No encerramento da temporada, a Orquestra Sinfônica Municipal se une aos corais Lírico e Paulistano , sob a regência de Roberto Minczuk , em um espetáculo grandioso. O programa abre com a Fantasia Brasileira nº 3 , de Francisco Mignone , que celebra ritmos e melodias da música popular brasileira, com Pablo Rossi ao piano. Segue a monumental Fantasia Coral , de Beethoven , precursora da Nona Sinfonia, reunindo orquestra, coro e solista em uma performance histórica. A contemporânea Frontispício , de Unsuk Chin , traz uma viagem pela história da música em moldes inovadores e envolventes. O espetáculo se encerra com a poderosa cantata A Festa de Belsazar , de William Walton , com o barítono Bongani J Kubheka , prometendo emoção e brilho até o último acorde.",
+      "descricao": "No encerramento da temporada, a Orquestra Sinfônica Municipal se une aos corais Lírico e Paulistano , sob a regência de Roberto Minczuk , em um espetáculo grandioso. O programa abre com a Fantasia Brasileira nº 3 , de Francisco Mignone , que celebra ritmos e melodias da música popular brasileira, com Pablo Rossi ao piano. Segue a monumental Fantasia Coral , de Beethoven , precursora da Nona Sinfonia, reunindo orquestra, coro e solista em uma performance histórica. A contemporânea Frontispício , de Unsuk Chin , traz uma viagem pela história da música em moldes inovadores e envolventes. O espetáculo se encerra com a poderosa cantata A Festa de Belsazar , de William Walton , com o barítono Michel de Souza , prometendo emoção e brilho até o último acorde.",
       "data_inicio": "2026-12-18",
       "data_encerramento": "2026-12-19",
       "local": "Theatro Municipal",
@@ -3566,6 +3455,35 @@
       ]
     },
     {
+      "id": "F013:/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto:programa 1: edvard munch",
+      "nome": "Programa 1: Edvard Munch",
+      "categoria": "Cinema",
+      "descricao": null,
+      "data_inicio": "2026-12-20",
+      "data_encerramento": "2026-12-20",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Mutual-films_Edvard-Munch-e-Simao-do-deserto_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-20T18:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F004:emcartaz:d0fc56ac07f99ec5959d",
       "nome": "Trio Macambira",
       "categoria": "Shows e espetáculos",
@@ -3637,7 +3555,7 @@
       "preco_minimo": 0,
       "preco_maximo": 0,
       "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2025?date=2026-12-21T22:30:00.000Z",
-      "url_inscricao": null,
+      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/63092",
       "url_imagem": "https://docs.osesp.net.br/formandos_canto_academia_2026_da86c26b57.jpg",
       "modalidade": "presencial",
       "fonte": "Sala São Paulo",
@@ -3648,7 +3566,7 @@
           "local": "Estação Motiva Cultural",
           "gratuidade": true,
           "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2025?date=2026-12-21T22:30:00.000Z",
-          "url_inscricao": null
+          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/63092"
         }
       ]
     },
@@ -3740,7 +3658,7 @@
       "preco_minimo": 0,
       "preco_maximo": 0,
       "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2026?date=2026-12-22T22:30:00.000Z",
-      "url_inscricao": null,
+      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/63091",
       "url_imagem": "https://docs.osesp.net.br/formandos_canto_academia_2026_da86c26b57.jpg",
       "modalidade": "presencial",
       "fonte": "Sala São Paulo",
@@ -3751,7 +3669,7 @@
           "local": "Estação Motiva Cultural",
           "gratuidade": true,
           "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2026?date=2026-12-22T22:30:00.000Z",
-          "url_inscricao": null
+          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/63091"
         }
       ]
     },
@@ -3954,16 +3872,7 @@
       "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34172415/10.06+-+Estudo+de+Meio+como+estrat%C3%A9gia+de+sensibiliza%C3%A7%C3%A3o+ambiental.png/d4d3c080-f37f-90a1-4f19-81cadf9b4bfa?version=1.0&t=1779798570399&imagePreview=1",
       "modalidade": "presencial",
       "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2027-01-13T09:00:00-03:00",
-          "fim": "2027-01-13T16:00:00-03:00",
-          "local": "UMAPAZ Ibirapuera",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/estudo-de-meio-como-estrat%C3%A9gia-de-sensibiliza%C3%A7%C3%A3o-ambiental-turma-3",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSeOhwjcC8asRpfIQz3iGvyIzT2KFLa2XQBaCl7SIYa4w2I44g/viewform?usp=publish-editor"
-        }
-      ]
+      "sessoes": []
     },
     {
       "id": "F005:estudo-de-meio-como-estratégia-de-sensibilização-ambiental-turma-4",
@@ -3983,16 +3892,7 @@
       "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/34172415/10.06+-+Estudo+de+Meio+como+estrat%C3%A9gia+de+sensibiliza%C3%A7%C3%A3o+ambiental.png/d4d3c080-f37f-90a1-4f19-81cadf9b4bfa?version=1.0&t=1779798570399&imagePreview=1",
       "modalidade": "presencial",
       "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2027-01-20T09:00:00-03:00",
-          "fim": "2027-01-20T16:00:00-03:00",
-          "local": "UMAPAZ Ibirapuera",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/estudo-de-meio-como-estrat%C3%A9gia-de-sensibiliza%C3%A7%C3%A3o-ambiental-turma-4",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSeTlfRhkfU2lkePO3xBdH3qDB5oNNprrqR3U8YOoyElQmJWRw/viewform?usp=publish-editor"
-        }
-      ]
+      "sessoes": []
     },
     {
       "id": "F005:parque-ibirapuera-e-a-bacia-do-córrego-do-sapateiro",
@@ -6094,19 +5994,19 @@
       ]
     },
     {
-      "id": "F007:/programacao/exposicoes/belkis-ayon",
-      "nome": "Belkis Ayón",
+      "id": "F007:/programacao/exposicoes/e-noite-na-america-ana-vaz",
+      "nome": "É Noite na América, Ana Vaz",
       "categoria": "Exposição",
-      "descricao": "Mostra dedicada à artista afro-cubana conhecida por suas gravuras de grande formato.",
+      "descricao": "Na videoinstalação, a artista brasileira costura uma narrativa sobre natureza e poder.",
       "data_inicio": "2027-08-28",
-      "data_encerramento": "2027-08-28",
-      "local": "Edifício Pina Luz",
+      "data_encerramento": "2028-04-23",
+      "local": "Edifício Pina Contemporânea",
       "endereco": null,
       "cidade": "São Paulo",
       "gratuidade": null,
       "preco_minimo": null,
       "preco_maximo": null,
-      "url_oficial": "https://pinacoteca.org.br/programacao/exposicoes/belkis-ayon/",
+      "url_oficial": "https://pinacoteca.org.br/programacao/exposicoes/e-noite-na-america-ana-vaz/",
       "url_inscricao": null,
       "url_imagem": "https://pinacoteca.org.br/wp-content/themes/pinacoteca-hub/images/thumb-padrao-pina-520x400.jpg",
       "modalidade": "presencial",
@@ -6890,6 +6790,35 @@
       ]
     },
     {
+      "id": "F001:2000",
+      "nome": "O eterno retorno: ao fim da travessia, o “Messias”",
+      "categoria": null,
+      "descricao": "Ao fim da travessia, a Osesp, o Coro da Osesp e cantores solistas, sob a regência de Thierry Fischer, celebram o fim do ano com o Messias de Händel, em montagem com direção cênica de Gringo Cardia. Do anúncio de esperança ao arrebatador coro de “Aleluia”, um ritual que encerra a Temporada em estado de júbilo.",
+      "data_inicio": "2027-12-16",
+      "data_encerramento": null,
+      "local": "Sala São Paulo",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": false,
+      "preco_minimo": 50.0,
+      "preco_maximo": 350.0,
+      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2000?date=2027-12-16T23:00:00.000Z",
+      "url_inscricao": "https://osesp.art.br/osesp/pt/assinante-osesp",
+      "url_imagem": "https://docs.osesp.net.br/site_2880x1340_72_905a5f4f08.jpg",
+      "modalidade": "presencial",
+      "fonte": "Sala São Paulo",
+      "sessoes": [
+        {
+          "inicio": "2027-12-16T20:00:00-03:00",
+          "fim": null,
+          "local": "Sala São Paulo",
+          "gratuidade": false,
+          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2000?date=2027-12-16T23:00:00.000Z",
+          "url_inscricao": "https://osesp.art.br/osesp/pt/assinante-osesp"
+        }
+      ]
+    },
+    {
       "id": "F006:/exposicoes/acervo-em-transformacao-2020",
       "nome": "Acervo em transformação",
       "categoria": "Exposição",
@@ -6931,5 +6860,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-15T10:03:02.260+00:00"
+  "publicado_em": "2026-12-16T10:06:19.689+00:00"
 }
