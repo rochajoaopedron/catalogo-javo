@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-16T10:04:36.949694+00:00",
+  "atualizado_em": "2026-12-17T09:59:00.467052+00:00",
   "eventos": [
     {
       "id": "F020:/sao-paulo/programacao/mostra-pitanga",
@@ -494,35 +494,6 @@
       "modalidade": "presencial",
       "fonte": "CCBB São Paulo",
       "sessoes": []
-    },
-    {
-      "id": "F005:comunicação-para-a-paz-modulo-ii",
-      "nome": "Comunicação para a Paz - modulo II",
-      "categoria": "Curso",
-      "descricao": "Estabelecer relacionamentos harmoniosos é fundamental em todas as áreas da vida. Muitos conflitos surgem devidos a falhas ou ruídos na comunicação. Compreender sobre comunicação consigo mesmo e com outras pessoas, o entendimento sobre estados emocionais é uma maneira de evitar ou resolver desentendimentos e contribuir para a Cultura de Paz.\n\nO curso tem como objetivo promover o desenvolvimento de habilidades da comunicação que contribuam para relacionamentos harmoniosos baseados na Cultura de Paz. Neste módulo será focalizado os estados emocionais, a relação consigo mesmo e com os outros e aprender a lidar com a ansiedade.\n\nO'Connor. J - Manual de Programação Neurolinguística: PNL - Um Guia Prático Para Alcançar os Resultados que Você Quer\n\nFonoaudióloga, Hipnoterapeuta, Arte educadora, Artista Plástica, Master Practitioner em Programação Neurolinguística, com Especialização em Arte, Ecologia e Sustentabilidade. Educadora da Universidade Aberta de Meio Ambiente e Cultura de Paz - UMAPAZ, contando com 40 anos de experiência no trabalho com grupos para o desenvolvimento da comunicação, expressão oral, corporal, plástica, escrita e da criatividade.",
-      "data_inicio": "2026-11-25",
-      "data_encerramento": "2026-12-16",
-      "local": "UMAPAZ Ibirapuera",
-      "endereco": "Av. Quarto Centenário, 1268.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/comunica%C3%A7%C3%A3o-para-a-paz-modulo-ii",
-      "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSert987hQcvLBLpZlRDTdKHUBBTF6XHKwb1iuf9q7916V--pg/viewform?usp=publish-editor",
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/33549465/17.03+-+Comunica%C3%A7%C3%A3o+para+a+Paz-+M%C3%B3dulo+1.png/753a741e-688f-5a45-4275-957f70d27e24?version=1.0&t=1767623596606&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-16T09:00:00-03:00",
-          "fim": "2026-12-16T12:00:00-03:00",
-          "local": "UMAPAZ Ibirapuera",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/comunica%C3%A7%C3%A3o-para-a-paz-modulo-ii",
-          "url_inscricao": "https://docs.google.com/forms/d/e/1FAIpQLSert987hQcvLBLpZlRDTdKHUBBTF6XHKwb1iuf9q7916V--pg/viewform?usp=publish-editor"
-        }
-      ]
     },
     {
       "id": "F020:/sao-paulo/programacao/residencia-fause-haten-um-artista-em-processo",
@@ -2184,7 +2155,7 @@
     },
     {
       "id": "F010:/secoes/agenda/o-rei-do-baiao-luiz-gonzaga-e-homenageado-pelo-projeto-ocupacao",
-      "nome": "Luiz Gonzaga, o Rei do Baião, é homenageado pelo projeto \"'Ocupação\"",
+      "nome": "Luiz Gonzaga, o Rei do Baião, é homenageado pelo projeto \"Ocupação\"",
       "categoria": null,
       "descricao": "Mostra percorre a vida e a obra do sanfoneiro por meio de discos, fotos, trajes e objetos pessoais",
       "data_inicio": "2026-12-16",
@@ -2256,133 +2227,6 @@
           "local": "Sesc Consolação",
           "gratuidade": true,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=17",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F001:1935",
-      "nome": "Outras Coisas Brasileiras | Mestre Negro convida Alaíde Costa, Andrea Ernest Dias e Teco Cardoso",
-      "categoria": null,
-      "descricao": "Em celebração ao centenário de Moacir Santos, o sexteto Mestre Negro apresenta Outras Coisas Brasileiras , encontro inédito com Alaíde Costa, Andrea Ernest Dias e Teco Cardoso. O espetáculo revisita a obra e o legado de um dos grandes nomes da música brasileira, reunindo samba jazz, ritmos afro-brasileiros e sofisticados arranjos instrumentais.",
-      "data_inicio": "2026-12-16",
-      "data_encerramento": null,
-      "local": "Estação Motiva Cultural",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": false,
-      "preco_minimo": 50.0,
-      "preco_maximo": 132.0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1935?date=2026-12-16T22:30:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56402",
-      "url_imagem": "https://docs.osesp.net.br/2026_Fever_Site3_aa585f2e94.png",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-16T19:30:00-03:00",
-          "fim": "2026-12-16T22:00:00-03:00",
-          "local": "Estação Motiva Cultural",
-          "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1935?date=2026-12-16T22:30:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/56402"
-        }
-      ]
-    },
-    {
-      "id": "F013:/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto:programa 2: las hurdes, terra sem pão + simão do deserto",
-      "nome": "Programa 2: Las Hurdes, terra sem pão + Simão do deserto",
-      "categoria": "Cinema",
-      "descricao": null,
-      "data_inicio": "2026-12-16",
-      "data_encerramento": "2026-12-20",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Mutual-films_Edvard-Munch-e-Simao-do-deserto_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-16T19:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-20T16:10:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/tudo-pode-ser-visto:tudo pode ser visto",
-      "nome": "Tudo pode ser visto",
-      "categoria": "Cinema",
-      "descricao": "Trinta e quatro dias antes de ser presa, Elizabeth Holmes, a famosa fundadora da empresa Theranos, do Vale do Silício, convida uma equipe de filmagem para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos.\n\nCom a promessa de realizar dezenas de exames a partir de uma única gota de sangue e um aparelho simples, a Theranos chegou a ser avaliada em cerca de US$ 9 bilhões, até ser dissolvida em 2018 após ser provado que a tecnologia não funcionava como anunciado. Em 2022, Holmes foi condenada por fraude eletrônica e conspiração para fraude.\n\nEssa é a primeira vez que a história, já retratada no documentário The Inventor (2019), de Alex Gibney, e na série The Dropout (2022), de Elizabeth Meriwether, conta com a participação da própria Elizabeth. A direção é de Nathan Fielder, da série O ensaio ( The Rehearsal ), e Lance Oppenheim, de Primetime ( 2026).",
-      "data_inicio": "2026-12-16",
-      "data_encerramento": "2026-12-29",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Tudo-pode-ser-visto_EH-TH_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-16T15:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-18T16:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-23T16:40:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-26T19:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-29T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
           "url_inscricao": null
         }
       ]
@@ -2512,7 +2356,7 @@
       "categoria": "Cinema",
       "descricao": "Premiado como Melhor Filme da Mostra Caleidoscópio do 57° Festival de Cinema de Brasília, Filhas da noite acompanha a trajetória de seis performers, mulheres trans travestis acima dos 50 anos, que são ícones da cena noturna pernambucana. Refletidas por um globo espelhado, elas revisitam seus passados e revivem suas mais íntimas memórias.\n\nRealizado pela produtora independente Filmes de Marte, o filme vai para além da nostalgia e olha para suas estrelas também a partir do tempo presente.",
       "data_inicio": "2026-12-17",
-      "data_encerramento": "2026-12-27",
+      "data_encerramento": "2027-01-08",
       "local": "IMS Paulista",
       "endereco": null,
       "cidade": "São Paulo",
@@ -2583,6 +2427,46 @@
         },
         {
           "inicio": "2026-12-27T14:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-02T17:10:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-03T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-05T17:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-06T20:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-08T19:00:00-03:00",
           "fim": null,
           "local": "IMS Paulista",
           "gratuidade": null,
@@ -2954,6 +2838,59 @@
           "local": "Sesc Avenida Paulista",
           "gratuidade": null,
           "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=15",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/tudo-pode-ser-visto:tudo pode ser visto",
+      "nome": "Tudo pode ser visto",
+      "categoria": "Cinema",
+      "descricao": "Trinta e quatro dias antes de ser presa, Elizabeth Holmes, a famosa fundadora da empresa Theranos, do Vale do Silício, convida uma equipe de filmagem para documentar cada um de seus passos. O que começa como um retrato íntimo de uma criminosa enigmática transforma-se em uma jornada alucinante de três anos.\n\nCom a promessa de realizar dezenas de exames a partir de uma única gota de sangue e um aparelho simples, a Theranos chegou a ser avaliada em cerca de US$ 9 bilhões, até ser dissolvida em 2018 após ser provado que a tecnologia não funcionava como anunciado. Em 2022, Holmes foi condenada por fraude eletrônica e conspiração para fraude.\n\nEssa é a primeira vez que a história, já retratada no documentário The Inventor (2019), de Alex Gibney, e na série The Dropout (2022), de Elizabeth Meriwether, conta com a participação da própria Elizabeth. A direção é de Nathan Fielder, da série O ensaio ( The Rehearsal ), e Lance Oppenheim, de Primetime ( 2026).",
+      "data_inicio": "2026-12-18",
+      "data_encerramento": "2026-12-29",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Tudo-pode-ser-visto_EH-TH_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-18T16:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-23T16:40:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-26T19:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-29T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/tudo-pode-ser-visto/",
           "url_inscricao": null
         }
       ]
@@ -3484,6 +3421,35 @@
       ]
     },
     {
+      "id": "F013:/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto:programa 2: las hurdes, terra sem pão + simão do deserto",
+      "nome": "Programa 2: Las Hurdes, terra sem pão + Simão do deserto",
+      "categoria": "Cinema",
+      "descricao": null,
+      "data_inicio": "2026-12-20",
+      "data_encerramento": "2026-12-20",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Mutual-films_Edvard-Munch-e-Simao-do-deserto_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-20T16:10:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/sessao/sessao-mutual-films-a-danca-da-vida-edvard-munch-e-simao-do-deserto/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
       "id": "F004:emcartaz:d0fc56ac07f99ec5959d",
       "nome": "Trio Macambira",
       "categoria": "Shows e espetáculos",
@@ -3804,6 +3770,339 @@
           "url_inscricao": null
         }
       ]
+    },
+    {
+      "id": "F013:/filme/a-maravilhosa-arvore-encantada:a maravilhosa árvore encantada",
+      "nome": "A maravilhosa árvore encantada",
+      "categoria": "Cinema",
+      "descricao": "Uma família deixa a vida hiperconectada da cidade grande para viver no campo vendendo molhos de tomate caseiros. Enquanto os filhos mais velhos sofrem com a distância do mundo digital, a caçula Fran tem um inesperado encontro com uma fada, que abre as portas de um novo universo mágico\n\nA exibição integra a programação Férias no Cinema , em cartaz no mês de janeiro de 2027 nos cinemas do IMS Paulista e IMS Poços.",
+      "data_inicio": "2027-01-02",
+      "data_encerramento": "2027-01-02",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/a-maravilhosa-arvore-encantada/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/a-maravilhosa-arvore-encantada-still-6_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2027-01-02T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-maravilhosa-arvore-encantada/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/a-margem-do-rio:a margem do rio",
+      "nome": "A margem do rio",
+      "categoria": "Cinema",
+      "descricao": "Num Recife entrecortado por rios e manguezais, Izaquiel, um jovem auxiliar de serviços gerais, conhece o pescador Jeremias durante uma noite de pegação. À medida que uma ameaça externa invade o lugar trazendo violência, os dois embarcam em uma jornada pelas profundezas do manguezal, onde realidade e mito se entrelaçam.\n\nO filme recebeu o Prêmio Especial do Júri no Festival de Locarno e cinco prêmios no Festival do Rio, entre eles Melhor Longa de Ficção, Melhor Fotografia e Melhor Som pelo júri oficial.\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
+      "data_inicio": "2027-01-02",
+      "data_encerramento": "2027-01-15",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2027-01-02T19:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-03T17:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-07T19:40:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-08T21:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-09T17:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-10T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-12T19:50:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-13T19:50:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-14T16:50:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-15T19:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/covarde:covarde",
+      "nome": "Covarde",
+      "categoria": "Cinema",
+      "descricao": "Em 1916, em plena Primeira Guerra Mundial, o jovem soldado belga Pierre é enviado para a brutal frente de batalha das trincheiras. Para tentar manter a sanidade, ele decide juntar-se a uma trupe de teatro improvisada atrás das linhas de frente. Lá, Pierre conhece Francis, o líder criativo do grupo, e os dois acabam desenvolvendo uma intensa e secreta história de amor.\n\nDo mesmo diretor de Close (2022), Covarde estreou no Festival de Cannes, onde recebeu o prêmio de Interpretação Masculina para a dupla de protagonistas.",
+      "data_inicio": "2027-01-02",
+      "data_encerramento": "2027-01-15",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/covarde/",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2027-01-02T21:40:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/covarde/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-03T19:40:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/covarde/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-05T19:40:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/covarde/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-06T17:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/covarde/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-07T17:10:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/covarde/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-09T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/covarde/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-12T17:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/covarde/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-13T17:20:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/covarde/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-15T21:40:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/covarde/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/o-bosque-selvagem:o bosque selvagem",
+      "nome": "O bosque selvagem",
+      "categoria": "Cinema",
+      "descricao": "Depois que seu irmãozinho é raptado por um bando de corvos, uma adolescente inicia uma missão desesperada de resgate em uma floresta encantada. Acompanhada por um colega de classe azarado, ela arrisca tudo ao navegar por um mundo cheio de bandidos, animais falantes e figuras poderosas.\n\nDo mesmo estúdio de Coraline e o mundo secreto , O bosque selvagem é o mais longo filme de animação em stop-motion já feito e demorou 16 anos para ser concluído.\n\nA exibição integra a programação Férias no Cinema , em cartaz no mês de janeiro de 2027 nos cinemas do IMS Paulista e IMS Poços.",
+      "data_inicio": "2027-01-05",
+      "data_encerramento": "2027-01-14",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/o-bosque-selvagem/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/O-Bosque-selvagem_Wildwood_Still_4_1200x675-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2027-01-05T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-bosque-selvagem/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-08T16:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-bosque-selvagem/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-13T14:50:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-bosque-selvagem/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-14T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/o-bosque-selvagem/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/amadeo-e-o-hipotetico-mundo-novo:amadeo e o hipotético mundo novo",
+      "nome": "Amadeo e o hipotético mundo novo",
+      "categoria": "Cinema",
+      "descricao": "Em 1830, no Brasil escravista, o jovem africano Amadeo inventa a câmera fotográfica antes dos europeus. Disfarçado para não ser escravizado, ele usa a invenção para ajudar a libertar as pessoas mantidas em cativeiro na fazenda de um poderoso barão. Nesse percurso, aproxima-se de Linda, filha do proprietário, uma jovem idealista apaixonada por ciência e arte, com quem vive um romance proibido. Uma aventura hipotética sobre o Novo Mundo.\n\nA exibição integra a programação Férias no Cinema , em cartaz no mês de janeiro de 2027 nos cinemas do IMS Paulista e IMS Poços.",
+      "data_inicio": "2027-01-06",
+      "data_encerramento": "2027-01-15",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/amadeo-e-o-hipotetico-mundo-novo/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/Amadeo-e-o-hipotetico-mundo-novo_f01cor_21920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2027-01-06T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/amadeo-e-o-hipotetico-mundo-novo/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-15T15:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/amadeo-e-o-hipotetico-mundo-novo/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F020:/sao-paulo/programacao/15-anos-lamira",
+      "nome": "15 Anos Lamira",
+      "categoria": "Teatro",
+      "descricao": "A companhia tocantinense Lamira Artes Cênicas chega ao CCBB São Paulo para celebrar seus 15 anos nos palcos. De 7 de janeiro a 13 de fevereiro de 2027, o projeto 15 ANOS LAMIRA reúne três espetáculos de seu repertório: Luna de Miel , voltado ao público adulto; A Jornada de Kokoro , para espectadores a partir de 10 anos; e Gibi , destinado às crianças. São 24 apresentações com propostas para diferentes gerações e experiências com as artes cênicas.\n\nCriada em 2010, a Lamira Artes Cênicas construiu uma identidade artística própria a partir do diálogo entre diferentes linguagens. Em suas produções, a dança funciona como eixo estruturante, mas não se limita ao movimento, já que bailarinos também atuam, atores dançam e os artistas exploram suas possibilidades expressivas em uma construção cênica que combina elementos da dramaturgia teatral, da comicidade, da música e das artes visuais. Sob direção geral de Carolina Galgane e direção artística e coreográfica de João Vicente , a companhia desenvolve uma pesquisa autoral que busca aproximar diferentes campos artísticos e estabelecer uma comunicação direta com o público.\n\nEm Luna de Miel , a pesquisa em Dança&Clown dá origem a uma comédia física sobre as aventuras de um casal de palhaços recém-casados. Criado a partir de uma investigação autoral desenvolvida por Carolina Galgane, João Vicente e o diretor chileno Oscar Zimmermann, o espetáculo combina dança e palhaçaria para contar, sem recorrer às palavras, uma história sobre amor, convivência e as surpresas da vida a dois.\n\nDe 7 a 17 de janeiro, quinta-feira a domingo, às 11h. 10 anos | 50 minutos Sessão acessível em Libras e audiodescrição – 16 de janeiro, sábado, 11h Ação especial com Henrique Rochelle – 16 de janeiro, sábado, 10h30 (vivência) e 12h (mediação)\n\nA Jornada de Kokoro aproxima dança e formas animadas em uma narrativa poética sobre autoconhecimento e transformação. A história acompanha um boneco cujo coração, aflito e desesperado, precisa ser retirado por seus manipuladores para que ele possa iniciar uma jornada de cura e sabedoria. Bonecos, objetos e movimento constroem o universo visual da montagem, que convida o público a refletir sobre sentimentos e descobertas.\n\nSessão acessível em Libras e audiodescrição – 30 de janeiro, sábado, 15h",
+      "data_inicio": "2027-01-07",
+      "data_encerramento": "2027-02-13",
+      "local": "CCBB São Paulo",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ccbb.com.br/sao-paulo/programacao/15-anos-lamira/",
+      "url_inscricao": "https://ingressos.ccbb.com.br/cidades/sao-paulo-sp",
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "CCBB São Paulo",
+      "sessoes": []
     },
     {
       "id": "F005:mostra-umapaz-fabiano-apce-o-que-permanece-1",
@@ -6815,6 +7114,14 @@
           "gratuidade": false,
           "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2000?date=2027-12-16T23:00:00.000Z",
           "url_inscricao": "https://osesp.art.br/osesp/pt/assinante-osesp"
+        },
+        {
+          "inicio": "2027-12-17T20:00:00-03:00",
+          "fim": null,
+          "local": "Sala São Paulo",
+          "gratuidade": false,
+          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2000?date=2027-12-17T23:00:00.000Z",
+          "url_inscricao": "https://osesp.art.br/osesp/pt/assinante-osesp"
         }
       ]
     },
@@ -6860,5 +7167,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-16T10:06:19.689+00:00"
+  "publicado_em": "2026-12-17T10:01:40.236+00:00"
 }
