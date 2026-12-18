@@ -1,6 +1,6 @@
 {
   "fuso": "America/Sao_Paulo",
-  "atualizado_em": "2026-12-17T09:59:00.467052+00:00",
+  "atualizado_em": "2026-12-18T10:02:54.317469+00:00",
   "eventos": [
     {
       "id": "F020:/sao-paulo/programacao/mostra-pitanga",
@@ -2232,51 +2232,6 @@
       ]
     },
     {
-      "id": "F001:1598",
-      "nome": "A sinfonia da despedida de Mahler encerra a Temporada",
-      "categoria": null,
-      "descricao": "A Temporada 2026 encerra-se com a Sinfonia nº 9 de Mahler, sob regência de Thierry Fischer.",
-      "data_inicio": "2026-12-17",
-      "data_encerramento": null,
-      "local": "Sala São Paulo",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": false,
-      "preco_minimo": 50.0,
-      "preco_maximo": 330.0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1598?date=2026-12-17T23:00:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/48913?hl=pt-PT",
-      "url_imagem": "https://docs.osesp.net.br/2026_temporada_osesp_ssp27_a98fba5153.jpeg",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-17T20:00:00-03:00",
-          "fim": "2026-12-17T21:30:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1598?date=2026-12-17T23:00:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/48913?hl=pt-PT"
-        },
-        {
-          "inicio": "2026-12-18T20:00:00-03:00",
-          "fim": "2026-12-18T21:30:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1598?date=2026-12-18T23:00:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/48913?hl=pt-PT"
-        },
-        {
-          "inicio": "2026-12-19T16:30:00-03:00",
-          "fim": "2026-12-19T18:00:00-03:00",
-          "local": "Sala São Paulo",
-          "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1598?date=2026-12-19T19:30:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/48913?hl=pt-PT"
-        }
-      ]
-    },
-    {
       "id": "F003:27781",
       "nome": "Balé da Cidade no CCSP – Adeus, deus",
       "categoria": "Dança",
@@ -2296,14 +2251,6 @@
       "fonte": "Theatro Municipal",
       "sessoes": [
         {
-          "inicio": "2026-12-17T20:30:00-03:00",
-          "fim": null,
-          "local": "Outros",
-          "gratuidade": true,
-          "url_oficial": "https://theatromunicipal.org.br/eventos/bale-da-cidade-no-ccsp-adeus-deus/",
-          "url_inscricao": null
-        },
-        {
           "inicio": "2026-12-18T20:30:00-03:00",
           "fim": null,
           "local": "Outros",
@@ -2322,31 +2269,105 @@
       ]
     },
     {
-      "id": "F001:1767",
-      "nome": "Ensaio aberto: A sinfonia da despedida de Mahler encerra a Temporada",
+      "id": "F001:1598",
+      "nome": "A sinfonia da despedida de Mahler encerra a Temporada",
       "categoria": null,
       "descricao": "A Temporada 2026 encerra-se com a Sinfonia nº 9 de Mahler, sob regência de Thierry Fischer.",
-      "data_inicio": "2026-12-17",
+      "data_inicio": "2026-12-18",
       "data_encerramento": null,
       "local": "Sala São Paulo",
       "endereco": null,
       "cidade": "São Paulo",
       "gratuidade": false,
-      "preco_minimo": 25.0,
-      "preco_maximo": 25.0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1767?date=2026-12-17T13:00:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/50922?hl=pt-PT",
-      "url_imagem": "https://docs.osesp.net.br/000_capa_ega_2026_084ecb0951.png",
+      "preco_minimo": 50.0,
+      "preco_maximo": 330.0,
+      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1598?date=2026-12-18T23:00:00.000Z",
+      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/48913?hl=pt-PT",
+      "url_imagem": "https://docs.osesp.net.br/2026_temporada_osesp_ssp27_a98fba5153.jpeg",
       "modalidade": "presencial",
       "fonte": "Sala São Paulo",
       "sessoes": [
         {
-          "inicio": "2026-12-17T10:00:00-03:00",
-          "fim": "2026-12-17T11:30:00-03:00",
+          "inicio": "2026-12-18T20:00:00-03:00",
+          "fim": "2026-12-18T21:30:00-03:00",
           "local": "Sala São Paulo",
           "gratuidade": false,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1767?date=2026-12-17T13:00:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/50922?hl=pt-PT"
+          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1598?date=2026-12-18T23:00:00.000Z",
+          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/48913?hl=pt-PT"
+        },
+        {
+          "inicio": "2026-12-19T16:30:00-03:00",
+          "fim": "2026-12-19T18:00:00-03:00",
+          "local": "Sala São Paulo",
+          "gratuidade": false,
+          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/1598?date=2026-12-19T19:30:00.000Z",
+          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/48913?hl=pt-PT"
+        }
+      ]
+    },
+    {
+      "id": "F001:2027",
+      "nome": "Capinan, o poeta viramundo",
+      "categoria": null,
+      "descricao": "Desde 1963, José Carlos Capinan escreve versos que viraram clássicos nas vozes e nos violões de Gilberto Gil, Caetano Veloso, Edu Lobo e Paulinho da Viola. Seu cancioneiro ganha agora sua primeira revisão extensa, em disco independente do selo Circus. Na noite de lançamento, o próprio Capinan é o mestre de cerimônias e conduz um encontro com convidados de peso para celebrar seis décadas de canção brasileira.",
+      "data_inicio": "2026-12-18",
+      "data_encerramento": null,
+      "local": "Estação Motiva Cultural",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": true,
+      "preco_minimo": 0,
+      "preco_maximo": 0,
+      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2027?date=2026-12-18T23:30:00.000Z",
+      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/61558",
+      "url_imagem": "https://docs.osesp.net.br/Capinan_Concha_por_Rodrigo_Sombra_2_9c97772772.jpg",
+      "modalidade": "presencial",
+      "fonte": "Sala São Paulo",
+      "sessoes": [
+        {
+          "inicio": "2026-12-18T20:30:00-03:00",
+          "fim": "2026-12-18T21:45:00-03:00",
+          "local": "Estação Motiva Cultural",
+          "gratuidade": true,
+          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2027?date=2026-12-18T23:30:00.000Z",
+          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/61558"
+        },
+        {
+          "inicio": "2026-12-19T19:30:00-03:00",
+          "fim": "2026-12-19T20:45:00-03:00",
+          "local": "Estação Motiva Cultural",
+          "gratuidade": true,
+          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2027?date=2026-12-19T22:30:00.000Z",
+          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/61558"
+        }
+      ]
+    },
+    {
+      "id": "F004:emcartaz:68a26e4a808097f379bf",
+      "nome": "Coral Harmona",
+      "categoria": "Shows e espetáculos",
+      "descricao": "Grupo apresenta arranjos vocais inéditos que percorrem diferentes estilos da música negra brasileira, do rap à MPB.",
+      "data_inicio": "2026-12-18",
+      "data_encerramento": null,
+      "local": "Sesc São Bento — Pátio Metrô São Bento – Colmeia",
+      "endereco": null,
+      "cidade": null,
+      "gratuidade": true,
+      "preco_minimo": 0,
+      "preco_maximo": 0,
+      "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=19",
+      "url_inscricao": null,
+      "url_imagem": null,
+      "modalidade": "presencial",
+      "fonte": "Destaques do Sesc",
+      "sessoes": [
+        {
+          "inicio": "2026-12-18T12:30:00-03:00",
+          "fim": null,
+          "local": "Sesc São Bento — Pátio Metrô São Bento – Colmeia",
+          "gratuidade": true,
+          "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=19",
+          "url_inscricao": null
         }
       ]
     },
@@ -2355,8 +2376,8 @@
       "nome": "Filhas da noite",
       "categoria": "Cinema",
       "descricao": "Premiado como Melhor Filme da Mostra Caleidoscópio do 57° Festival de Cinema de Brasília, Filhas da noite acompanha a trajetória de seis performers, mulheres trans travestis acima dos 50 anos, que são ícones da cena noturna pernambucana. Refletidas por um globo espelhado, elas revisitam seus passados e revivem suas mais íntimas memórias.\n\nRealizado pela produtora independente Filmes de Marte, o filme vai para além da nostalgia e olha para suas estrelas também a partir do tempo presente.",
-      "data_inicio": "2026-12-17",
-      "data_encerramento": "2027-01-08",
+      "data_inicio": "2026-12-18",
+      "data_encerramento": "2027-01-06",
       "local": "IMS Paulista",
       "endereco": null,
       "cidade": "São Paulo",
@@ -2369,14 +2390,6 @@
       "modalidade": "presencial",
       "fonte": "IMS Paulista",
       "sessoes": [
-        {
-          "inicio": "2026-12-17T17:20:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
-          "url_inscricao": null
-        },
         {
           "inicio": "2026-12-18T19:50:00-03:00",
           "fim": null,
@@ -2463,212 +2476,6 @@
           "local": "IMS Paulista",
           "gratuidade": null,
           "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2027-01-08T19:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/filhas-da-noite/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/fiz-um-foguete-imaginando-que-voce-vinha:fiz um foguete imaginando que você vinha",
-      "nome": "Fiz um foguete imaginando que você vinha",
-      "categoria": "Cinema",
-      "descricao": "Durante um exame de ressonância magnética, Rosa, uma mulher de 50 anos, é convidada a recordar um momento feliz. Embarca, então, em uma fuga delirante pelo próprio inconsciente, onde reencontra sua mãe, Dalva. Juntas, atravessam paisagens reais e imaginárias, reinventando memórias, afetos e possibilidades de reconciliação.\n\nApós estrear no Festival de Berlim deste ano, o filme foi premiado com o Tagesspiegel Readers Jury Award da seção Fórum, concedido por leitores do jornal alemão Tagesspiegel .",
-      "data_inicio": "2026-12-17",
-      "data_encerramento": "2026-12-17",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Fiz-um-foguete-imaginando-que-voce-vinha_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-17T15:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/fiz-um-foguete-imaginando-que-voce-vinha/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F005:oficina-presépio-em-palha-de-milho",
-      "nome": "Oficina: Presépio em palha de milho",
-      "categoria": "Oficina",
-      "descricao": "A Mudança Climática tem obrigado a sociedade a procurar alternativas para a questão do consumo de bens mais sustentáveis e naturais. O curso aqui proposto vem em atendimento a esta demanda, sendo um canal facilitador na divulgação das técnicas de produção de manufatura sustentável, trabalhando com matérias primas naturais, de fácil acesso e que possam gerar renda ao artesão. A oficina pretende promover um espaço de troca de experiências, reflexão e fomento da cultura popular, trazendo conceitos de sustentabilidade propiciando a reflexão sobre consumo e bem estar pelo convívio e trocas entre os participantes.\n\nInserir conceitos sobre sustentabilidade, refletir sobre consumo e bem estar mental trazendo técnicas de manufatura de confecção de um presépio em palha de milho\n\nESMANHOTO, Elis; FONTANA, Lisiane Pancotti Fio de fibra de bananeira Instituto de Tecnologia do Paraná – TECPAR 17/11/2009 em https://sebrae.com.br/Sebrae/Portal%20Sebrae/SBRT/pdfs/15755_40720.pdf acesso em 18/06/24 BERARDI, Patricia Calicchio e ECCARD, Wilson Danilo de Carvalho. Economia Circular: Princípios e Conceitos.https://educacao-executiva.fgv.br/cursos/online/curta-media-duracao-online/economia-circular-principios-e-conceitos acesso em 29/05/24. FGV, São Paulo BAUDRILLARD, Jean. A Sociedade de Consumo. Lisboa, Portugal: Edições 70, LDA, 2019. BAUMAN, Zygmunt. Vida para Consumo: A Transformação das Pessoas em Mercadoria. 1a Edição. Rio de Janeiro: Zahar, 2022. UNITED NATIONS. UN Report: Time to Seize Opportunity, Tackle Challenge of e-Waste. 2019.https://www.unep.org/news-and-stories/press-release/un-report-time-seize-opportunity-tackle-challenge-e-waste acesso em 17/04/2024 GARCIA, Gisela. Economia Circular: Um Convite Urgente para a Transformação do Planeta. 2021. https://vidasimples.co/dinheiro/economia-circular-um-convite-urgente-para-a-transformacao-do-planeta/#:~:text=transforma%C3%A7%C3%A3o%20do%20planeta-,Economia%20circular%3A%20um%20convite%20urgente%20para%20a%20transforma%C3%A7%C3%A3o%20do%20planeta,para%20um%20planeta%20mais%20sustent%C3%A1vel. Acesso em 11/07/24 GEBRIM, Patricia. Palavra de Criança: Coisas que Você Pode Aprender com a sua Criança Interior. 2a Edição. São Paulo: Editora Pensamento Cultrix, 2021. GUGGENHEIM, Davis, Uma Verdade Inconveniente 2006, Documentário disponível em https://www.youtube.com/watch?v=MwxMrnDkbPU acesso em 05/02/2024. BECK, Ceres Grehs, As múltiplas faces da comodificação e a constituição da crítica acerca das práticas de consumo contemporâneas, Ciências Sociais Unisinos, vol. 53, núm. 1, pp. 136-147, 2017 acesso https://www.redalyc.org/journal/938/93851195015/html/ em 05/02/2023 OSTROWER, Fayga. Criatividade e Processos de Criação. 30 Edição. Petrópolis: Vozes, 2014. PORFÍRIO, Francisco. Modernidade Líquida. https://mundoeducacao.uol.com.br/sociologia/modernidade-liquida.htm , acesso em 11/07/24 ALLESSANDRINI, Cristina Dias. Tramas Criadoras na Construção do “ser si mesmo”. São Paulo: Casa do Psicólogo, 1999. ALLESSANDRINI, Cristina Dias. Oficina Criativa e Psicopedagogia. São Paulo. Casa do Psicólogo, 1996. CAMPANHARO, C. V., de Oliveira, L. H. G., Zatta, A. C. C., Alvarenga, F. dos S., Vieira, I. M. C., Pires, M. R., Santos, G. B. R., & Meira, D. D. (2022). Fatores Causais de Estados Depressivos e Ansiosos em uma Sociedade Líquida editor: Europub Jounal of Health Research, Portugal, pag 183, nov. 2022. https://doi.org/10.54747/ejhrv3n4-ed.esp.031 acesso em 17/04/2024 NICOLETTA, Monica Barreto Sterza. A Arteterapia como Recurso no Processo de Aprendizagem e Autoconhecimento. Revista de Arteterapia da AATESP, vol.7,N.2. São Paulo. 2016. Obtido pelo site https://www.aatesp.com.br/arquivos/revistas/revista_v07_n02.pdf acesso em 17/04/2024 LEITE, E. Dinâmica Evolutiva da Processo Criativo. In: VIRGOLIM, A. e Alencar, E. (Org.) Criatividade. Petrópolis: Vozes, 1994 Números Surpreendentes de como Usamos os Recursos Naturais. Obtido em https://exame.com/negocios/numeros-surpreendentes-de-como-usamos-os-recursos-naturais/ acesso em 08/04/24. Economia Circular: Uma Abordagem Geral no Contexto da Indústria 4.0. Obtido em https://www.portaldaindustria.com.br/publicacoes/2018/11/economia-circular-uma-abordagem-geral-no-contexto-da-industria-40/ acesso em 01/04/2024 WATSON, Carolyn Boyes, BRETON, Denise, PRANIS, KAY. Círculos em Movimento, Construindo uma Comunidade Escolar Restaurativa, Versão WEB, Bloco II/V https://www.circulosemmovimento.org.br/_files/ugd/e7dad6_ae023f8cc1b34d9fb010388dcd00076f.pdf WORLD HEALTH ORGANIZATION. Depression and Other Common Mental Disorders: Global Health Estimates. Geneva: World Health Organization; 2017. Licence: CC BY-NC-SA 3.0 IGO https://iris.who.int/bitstream/handle/10665/254610/WHO-MSD-MER-2017.2-eng.pdf;jsessionid=B6A50C84FE25D6553BE\n\nOficineira Mestra Artesã em fibras naturais. Sempre fazendo eventos nacionais pelo Brasil, como fenearte, fenacce, salão do artesanato de São Paulo e Brasília e outras. Gosta de tirar do lixo material e transformar em luxo! Tem 69 anos e faz artesanato desde 5 anos de idade quando aprendeu com suas tias a arte de fazer bonecas de sabugo de milho. Desde então vem aprimorando e repassando os saberes ancestrais para perpetuar o conhecimento. Muito ativa, adora aprender novas técnicas. Já fez várias exposições e workshop como oficineira.",
-      "data_inicio": "2026-12-17",
-      "data_encerramento": "2026-12-17",
-      "local": "UMAPAZ Ibirapuera",
-      "endereco": "Av. Quarto Centenário, 1268.",
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/oficina-pres%C3%A9pio-em-palha-de-milho",
-      "url_inscricao": null,
-      "url_imagem": "https://prefeitura.sp.gov.br/documents/7085003/35820800/17.10+-+Oficina+Pres%C3%A9pio+em+palha+de+milho.jpg/9e97c7b7-7649-9e4d-0f96-4b8e37f02bae?version=1.0&t=1793188242774&imagePreview=1",
-      "modalidade": "presencial",
-      "fonte": "UMAPAZ",
-      "sessoes": [
-        {
-          "inicio": "2026-12-17T13:00:00-03:00",
-          "fim": "2026-12-17T17:00:00-03:00",
-          "local": "UMAPAZ Ibirapuera",
-          "gratuidade": null,
-          "url_oficial": "https://prefeitura.sp.gov.br/web/meio_ambiente/w/oficina-pres%C3%A9pio-em-palha-de-milho",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/mostra/abbas-kiarostami-em-retrospectiva:shirin",
-      "nome": "Shirin",
-      "categoria": "Cinema",
-      "descricao": "A câmera de Abbas Kiarostami observa o rosto de atrizes iranianas e de Juliette Binoche na plateia. Elas reagem a uma história de amor inspirada em um poema persa. Acompanhamos a história pelo som enquanto a imagem permanece com as espectadoras.",
-      "data_inicio": "2026-12-17",
-      "data_encerramento": "2026-12-17",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/07/AbbasKiarostami_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-17T19:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/mostra/abbas-kiarostami-em-retrospectiva/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F013:/filme/uma-em-mil:uma em mil",
-      "nome": "Uma em mil",
-      "categoria": "Cinema",
-      "descricao": "\"Somos dois irmãos, Jonatas, com 36 anos, e Tiago, que tem 27 anos e tem síndrome de Down. Estamos fazendo este filme para tentar entender quais são as diferenças que a deficiência intelectual faz emergir desde o ambiente familiar até a busca pela independência.\"\n\nCom farto material de arquivo e uma atenção para o cotidiano e a intimidade dos personagens, este é o primeiro longa brasileiro codirigido por uma pessoa com síndrome de Down. No Festival do Rio 2025, foi eleito o Melhor Longa da mostra Novos Rumos e, no Festival de Gramado, acumulou prêmios na Mostra Gaúcha.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
-      "data_inicio": "2026-12-17",
-      "data_encerramento": "2026-12-30",
-      "local": "IMS Paulista",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": null,
-      "preco_minimo": null,
-      "preco_maximo": null,
-      "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-      "url_inscricao": null,
-      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Uma-em-Mil_03_1920x1080-640x360.jpg",
-      "modalidade": "presencial",
-      "fonte": "IMS Paulista",
-      "sessoes": [
-        {
-          "inicio": "2026-12-17T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-19T14:30:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        },
-        {
-          "inicio": "2026-12-30T14:00:00-03:00",
-          "fim": null,
-          "local": "IMS Paulista",
-          "gratuidade": null,
-          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
-          "url_inscricao": null
-        }
-      ]
-    },
-    {
-      "id": "F001:2027",
-      "nome": "Capinan, o poeta viramundo",
-      "categoria": null,
-      "descricao": "Desde 1963, José Carlos Capinan escreve versos que viraram clássicos nas vozes e nos violões de Gilberto Gil, Caetano Veloso, Edu Lobo e Paulinho da Viola. Seu cancioneiro ganha agora sua primeira revisão extensa, em disco independente do selo Circus. Na noite de lançamento, o próprio Capinan é o mestre de cerimônias e conduz um encontro com convidados de peso para celebrar seis décadas de canção brasileira.",
-      "data_inicio": "2026-12-18",
-      "data_encerramento": null,
-      "local": "Estação Motiva Cultural",
-      "endereco": null,
-      "cidade": "São Paulo",
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2027?date=2026-12-18T23:30:00.000Z",
-      "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/61558",
-      "url_imagem": "https://docs.osesp.net.br/Capinan_Concha_por_Rodrigo_Sombra_2_9c97772772.jpg",
-      "modalidade": "presencial",
-      "fonte": "Sala São Paulo",
-      "sessoes": [
-        {
-          "inicio": "2026-12-18T20:30:00-03:00",
-          "fim": "2026-12-18T21:45:00-03:00",
-          "local": "Estação Motiva Cultural",
-          "gratuidade": true,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2027?date=2026-12-18T23:30:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/61558"
-        },
-        {
-          "inicio": "2026-12-19T19:30:00-03:00",
-          "fim": "2026-12-19T20:45:00-03:00",
-          "local": "Estação Motiva Cultural",
-          "gratuidade": true,
-          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2027?date=2026-12-19T22:30:00.000Z",
-          "url_inscricao": "https://tickets.oneboxtds.com/osesp/events/61558"
-        }
-      ]
-    },
-    {
-      "id": "F004:emcartaz:68a26e4a808097f379bf",
-      "nome": "Coral Harmona",
-      "categoria": "Shows e espetáculos",
-      "descricao": "Grupo apresenta arranjos vocais inéditos que percorrem diferentes estilos da música negra brasileira, do rap à MPB.",
-      "data_inicio": "2026-12-18",
-      "data_encerramento": null,
-      "local": "Sesc São Bento — Pátio Metrô São Bento – Colmeia",
-      "endereco": null,
-      "cidade": null,
-      "gratuidade": true,
-      "preco_minimo": 0,
-      "preco_maximo": 0,
-      "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=19",
-      "url_inscricao": null,
-      "url_imagem": null,
-      "modalidade": "presencial",
-      "fonte": "Destaques do Sesc",
-      "sessoes": [
-        {
-          "inicio": "2026-12-18T12:30:00-03:00",
-          "fim": null,
-          "local": "Sesc São Bento — Pátio Metrô São Bento – Colmeia",
-          "gratuidade": true,
-          "url_oficial": "https://www.sescsp.org.br/wp-content/uploads/2026/11/V11_Em-Cartaz_2026_dezembro_13-web.pdf#page=19",
           "url_inscricao": null
         }
       ]
@@ -3234,6 +3041,43 @@
           "local": "IMS Paulista",
           "gratuidade": null,
           "url_oficial": "https://ims.com.br/filme/para-vigo-me-voy/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/filme/uma-em-mil:uma em mil",
+      "nome": "Uma em mil",
+      "categoria": "Cinema",
+      "descricao": "\"Somos dois irmãos, Jonatas, com 36 anos, e Tiago, que tem 27 anos e tem síndrome de Down. Estamos fazendo este filme para tentar entender quais são as diferenças que a deficiência intelectual faz emergir desde o ambiente familiar até a busca pela independência.\"\n\nCom farto material de arquivo e uma atenção para o cotidiano e a intimidade dos personagens, este é o primeiro longa brasileiro codirigido por uma pessoa com síndrome de Down. No Festival do Rio 2025, foi eleito o Melhor Longa da mostra Novos Rumos e, no Festival de Gramado, acumulou prêmios na Mostra Gaúcha.\n\nContém recursos de acessibilidade: em Libras, legendas descritivas e audiodescrição. Para retirar o equipamento com recursos, consulte a bilheteria do IMS Paulista. Em caso de dúvidas, entrar em contato pelo telefone (11) 2842-9120 ou pelo e-mail [email protected]",
+      "data_inicio": "2026-12-19",
+      "data_encerramento": "2026-12-30",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/11/Uma-em-Mil_03_1920x1080-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2026-12-19T14:30:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2026-12-30T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/uma-em-mil/",
           "url_inscricao": null
         }
       ]
@@ -3806,7 +3650,7 @@
       "categoria": "Cinema",
       "descricao": "Num Recife entrecortado por rios e manguezais, Izaquiel, um jovem auxiliar de serviços gerais, conhece o pescador Jeremias durante uma noite de pegação. À medida que uma ameaça externa invade o lugar trazendo violência, os dois embarcam em uma jornada pelas profundezas do manguezal, onde realidade e mito se entrelaçam.\n\nO filme recebeu o Prêmio Especial do Júri no Festival de Locarno e cinco prêmios no Festival do Rio, entre eles Melhor Longa de Ficção, Melhor Fotografia e Melhor Som pelo júri oficial.\n\nClassificação indicativa Este filme não é recomendado para menores de 18 anos.",
       "data_inicio": "2027-01-02",
-      "data_encerramento": "2027-01-15",
+      "data_encerramento": "2027-01-16",
       "local": "IMS Paulista",
       "endereco": null,
       "cidade": "São Paulo",
@@ -3815,7 +3659,7 @@
       "preco_maximo": null,
       "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
       "url_inscricao": null,
-      "url_imagem": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/AMDR_Quadro164_1920x1080px-640x360.jpg",
       "modalidade": "presencial",
       "fonte": "IMS Paulista",
       "sessoes": [
@@ -3898,6 +3742,14 @@
           "gratuidade": null,
           "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
           "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-16T14:50:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-margem-do-rio/",
+          "url_inscricao": null
         }
       ]
     },
@@ -3916,7 +3768,7 @@
       "preco_maximo": null,
       "url_oficial": "https://ims.com.br/filme/covarde/",
       "url_inscricao": null,
-      "url_imagem": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/COWARD_Still_5_©theReunion_1920x1080px-640x360.jpg",
       "modalidade": "presencial",
       "fonte": "IMS Paulista",
       "sessoes": [
@@ -4103,6 +3955,80 @@
       "modalidade": "presencial",
       "fonte": "CCBB São Paulo",
       "sessoes": []
+    },
+    {
+      "id": "F013:/filme/a-ilha-esquecida:a ilha esquecida",
+      "nome": "A ilha esquecida",
+      "categoria": "Cinema",
+      "descricao": "Jo e Raissa, recém-formadas no ensino médio e melhores amigas desde a infância, estão prestes a seguir caminhos distintos. Enquanto celebram a sua última noite juntas, elas encontram um portal misterioso que as transporta para a fantástica ilha de Nakali, repleta de criaturas mágicas e mitológicas sobre as quais cresceram ouvindo histórias contadas por suas famílias filipinas.\n\nA exibição integra a programação Férias no Cinema , em cartaz no mês de janeiro de 2027 nos cinemas do IMS Paulista e IMS Poços.",
+      "data_inicio": "2027-01-07",
+      "data_encerramento": "2027-01-12",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/filme/a-ilha-esquecida/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/A-ilha-esquecida_1200x675-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2027-01-07T15:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-ilha-esquecida/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-12T14:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/filme/a-ilha-esquecida/",
+          "url_inscricao": null
+        }
+      ]
+    },
+    {
+      "id": "F013:/sessao/era-uma-vez-diversiones-filhas-da-noite:era uma vez diversiones + filhas da noite",
+      "nome": "Era uma vez Diversiones + Filhas da noite",
+      "categoria": "Cinema",
+      "descricao": null,
+      "data_inicio": "2027-01-08",
+      "data_encerramento": "2027-01-16",
+      "local": "IMS Paulista",
+      "endereco": null,
+      "cidade": "São Paulo",
+      "gratuidade": null,
+      "preco_minimo": null,
+      "preco_maximo": null,
+      "url_oficial": "https://ims.com.br/sessao/era-uma-vez-diversiones-filhas-da-noite/",
+      "url_inscricao": null,
+      "url_imagem": "https://ims.com.br/wp-content/uploads/2026/12/filhas-da-noitediversione_1920x1080px-640x360.jpg",
+      "modalidade": "presencial",
+      "fonte": "IMS Paulista",
+      "sessoes": [
+        {
+          "inicio": "2027-01-08T19:00:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/sessao/era-uma-vez-diversiones-filhas-da-noite/",
+          "url_inscricao": null
+        },
+        {
+          "inicio": "2027-01-16T17:10:00-03:00",
+          "fim": null,
+          "local": "IMS Paulista",
+          "gratuidade": null,
+          "url_oficial": "https://ims.com.br/sessao/era-uma-vez-diversiones-filhas-da-noite/",
+          "url_inscricao": null
+        }
+      ]
     },
     {
       "id": "F005:mostra-umapaz-fabiano-apce-o-que-permanece-1",
@@ -7122,6 +7048,14 @@
           "gratuidade": false,
           "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2000?date=2027-12-17T23:00:00.000Z",
           "url_inscricao": "https://osesp.art.br/osesp/pt/assinante-osesp"
+        },
+        {
+          "inicio": "2027-12-18T16:30:00-03:00",
+          "fim": null,
+          "local": "Sala São Paulo",
+          "gratuidade": false,
+          "url_oficial": "https://salasaopaulo.com.br/salasp/pt/concerto/2000?date=2027-12-18T19:30:00.000Z",
+          "url_inscricao": "https://osesp.art.br/osesp/pt/assinante-osesp"
         }
       ]
     },
@@ -7167,5 +7101,5 @@
     }
   ],
   "versao": 1,
-  "publicado_em": "2026-12-17T10:01:40.236+00:00"
+  "publicado_em": "2026-12-18T10:04:37.406+00:00"
 }
